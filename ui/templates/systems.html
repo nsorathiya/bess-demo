@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="h1">Systems (Battery / Racks / Inverter / Network / Assets)</h1>
+
+<div class="grid">
+  <div class="card">
+    <div class="kpi-title">Container Avg Temp</div>
+    <div class="kpi-value">{{ "%.2f"|format(container.avg_temp) }}</div>
+  </div>
+  <div class="card">
+    <div class="kpi-title">Container Max Temp</div>
+    <div class="kpi-value">{{ "%.2f"|format(container.max_temp) }}</div>
+  </div>
+  <div class="card">
+    <div class="kpi-title">Min Voltage</div>
+    <div class="kpi-value">{{ "%.3f"|format(container.min_v) }}</div>
+  </div>
+  <div class="card">
+    <div class="kpi-title">Δ Temp</div>
+    <div class="kpi-value">{{ "%.2f"|format(container.delta_temp) }}</div>
+  </div>
+  <div class="card">
+    <div class="kpi-title">Δ Voltage</div>
+    <div class="kpi-value">{{ "%.3f"|format(container.delta_v) }}</div>
+  </div>
+</div>
+
+<div class="dash-main mt">
+
+  <div class="card table-scroll">
+    <div class="card-title">Rack Averages (latest)</div>
+    <table class="tbl">
+      <tr><th>Rack</th><th>Avg Temp</th><th>Min V</th><th>Max V</th><th>SOC</th><th>SOH</th><th>Current AC</th><th>Time</th></tr>
+      {% for r in racks %}
+      <tr>
+        <td>R{{ r.rack_no }}</td>
+        <td>{{ "%.2f"|format(r.avg_temp or 0) }}</td>
+        <td>{{ "%.3f"|format(r.min_v or 0) }}</td>
+        <td>{{ "%.3f"|format(r.max_v or 0) }}</td>
+        <td>{{ "%.1f"|format(r.soc or 0) }}</td>
+        <td>{{ "%.1f"|format(r.soh or 0) }}</td>
+        <td>{{ "%.1f"|format(r.current_ac or 0) }}</td>
+        <td class="muted">{{ r.ts }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+
+  <div>
+    <div class="card">
+      <div class="card-title">PCS / Inverter</div>
+      {% if inverter %}
+      <div class="muted">{{ inverter.name }} | {{ inverter.ts }}</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px;">
+        <div>DC Bus V: <b>{{ "%.1f"|format(inverter.dc_bus_v) }}</b></div>
+        <div>DC I: <b>{{ "%.1f"|format(inverter.dc_current) }}</b></div>
+        <div>AC V: <b>{{ "%.1f"|format(inverter.ac_voltage) }}</b></div>
+        <div>AC I: <b>{{ "%.1f"|format(inverter.ac_current) }}</b></div>
+        <div>Freq: <b>{{ "%.2f"|format(inverter.frequency) }}</b></div>
+        <div>Temp: <b>{{ "%.1f"|format(inverter.temp) }}</b></div>
+      </div>
+      {% else %}
+      <div class="muted">No inverter telemetry yet.</div>
+      {% endif %}
+    </div>
+
+    <div class="card mt">
+      <div class="card-title">Network / Grid</div>
+      {% if network %}
+      <div class="muted">{{ network.name }} | {{ network.ts }}</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px;">
+        <div>Grid V: <b>{{ "%.1f"|format(network.grid_voltage) }}</b></div>
+        <div>Freq: <b>{{ "%.2f"|format(network.frequency) }}</b></div>
+      </div>
+      {% else %}
+      <div class="muted">No network telemetry yet.</div>
+      {% endif %}
+    </div>
+
+    <div class="card mt">
+      <div class="card-title">Assets (PV / Wind / Consumer)</div>
+      <table class="tbl">
+        <tr><th>Kind</th><th>Name</th><th>Power (kW)</th><th>Time</th></tr>
+        {% for a in assets %}
+        <tr>
+          <td>{{ a.kind }}</td>
+          <td>{{ a.name }}</td>
+          <td>{{ "%.1f"|format(a.p_kw or 0) }}</td>
+          <td class="muted">{{ a.ts }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+
+    <div class="card mt">
+      <div class="card-title">Filter Cells (Threshold)</div>
+      <form method="get" action="/ui/systems">
+        <input type="hidden" name="container_id" value="1" />
+        Temp &gt; <input name="temp_gt" value="{{ temp_gt or '' }}" style="width:90px;">
+        Voltage &lt; <input name="volt_lt" value="{{ volt_lt or '' }}" style="width:90px;">
+        <button type="submit">Apply</button>
+      </form>
+
+      {% if filtered and filtered|length > 0 %}
+      <table class="tbl mt">
+        <tr><th>Cell</th><th>Temp</th><th>Voltage</th><th>Time</th></tr>
+        {% for r in filtered %}
+        <tr>
+          <td><a href="/ui/cell/{{ r.cell_code }}">{{ r.cell_code }}</a></td>
+          <td>{{ "%.2f"|format(r.temperature) }}</td>
+          <td>{{ "%.3f"|format(r.voltage) }}</td>
+          <td class="muted">{{ r.ts }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      {% else %}
+      <div class="muted" style="margin-top:10px;">No filtered results (or filter not applied).</div>
+      {% endif %}
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}

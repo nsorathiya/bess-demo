@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="h1">Rules Engine (Nelson rules) + Roadmap</h1>
+
+<div class="card">
+  <div class="card-title">Implemented Demo Rules</div>
+  <ul>
+    <li><b>Nelson R1</b>: point beyond 3σ from mean (avg temp)</li>
+    <li><b>Nelson R2</b>: 9 consecutive points on same side of mean</li>
+    <li><b>Nelson R3</b>: 6-point trend up/down</li>
+  </ul>
+  <div class="muted">These are “capability demo” rules. Final thresholds/rules will be tuned with customer data.</div>
+</div>
+
+<div class="card mt">
+  <div class="card-title">Recent Nelson Events</div>
+  <table class="tbl">
+    <tr><th>Time</th><th>Severity</th><th>Rule</th><th>Message</th></tr>
+    {% for r in rows %}
+    <tr>
+      <td class="muted">{{ r.ts }}</td>
+      <td>{{ r.severity }}</td>
+      <td>{{ r.rule }}</td>
+      <td>{{ r.message }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card mt">
+  <div class="card-title">Future Possibilities (Degradation / Comparison)</div>
+  <ul>
+    <li>Capacity fade tracking vs theoretical model</li>
+    <li>Internal resistance increase over time</li>
+    <li>Compare cell strings / racks / containers / installations</li>
+    <li>Warranty analytics + predictive alerts</li>
+  </ul>
+  <div class="muted">This section is shown as roadmap: “we can do it”.</div>
+</div>
+
+{% endblock %}

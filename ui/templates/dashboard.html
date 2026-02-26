@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="h1">BESS Dashboard</h1>
+
+<!-- KPI Row -->
+<div class="grid kpi-row">
+  <div class="card kpi">
+    <div class="kpi-title">Max Temp (°C)</div>
+    <div class="kpi-value">{{ kpi.max_temp }}</div>
+  </div>
+  <div class="card kpi">
+    <div class="kpi-title">Min Voltage (V)</div>
+    <div class="kpi-value">{{ kpi.min_v }}</div>
+  </div>
+  <div class="card kpi">
+    <div class="kpi-title">Δ Temp (°C)</div>
+    <div class="kpi-value">{{ kpi.delta_temp }}</div>
+  </div>
+  <div class="card kpi">
+    <div class="kpi-title">Δ Voltage (V)</div>
+    <div class="kpi-value">{{ kpi.delta_v }}</div>
+  </div>
+  <div class="card kpi">
+    <div class="kpi-title">Events (last 1h)</div>
+    <div class="kpi-value">{{ kpi.events_1h }}</div>
+  </div>
+</div>
+
+<!-- Main layout: LEFT tables, RIGHT chart -->
+<div class="dash-2col mt">
+
+  <!-- LEFT: two separate widgets -->
+  <div class="dash-left" id="liveTables">
+
+    <div class="card widget">
+      <div class="widget-head">
+        <div class="widget-title">Hottest Cells (Top 10)</div>
+        <div class="widget-sub">Click a cell to open trend</div>
+      </div>
+      <div class="table-scroll-sm">
+        <table class="tbl">
+          <tr><th>Cell</th><th>Temp</th><th>Voltage</th><th>Time</th></tr>
+          {% for r in hottest %}
+          <tr>
+            <td><a href="/ui/cell/{{ r.cell_code }}">{{ r.cell_code }}</a></td>
+            <td>{{ "%.2f"|format(r.temperature) }}</td>
+            <td>{{ "%.3f"|format(r.voltage) }}</td>
+            <td class="muted">{{ r.ts }}</td>
+          </tr>
+          {% endfor %}
+        </table>
+      </div>
+    </div>
+
+    <div class="card widget mt">
+      <div class="widget-head">
+        <div class="widget-title">Lowest Voltage Cells (Top 10)</div>
+        <div class="widget-sub">Click a cell to open trend</div>
+      </div>
+      <div class="table-scroll-sm">
+        <table class="tbl">
+          <tr><th>Cell</th><th>Voltage</th><th>Temp</th><th>Time</th></tr>
+          {% for r in lowv %}
+          <tr>
+            <td><a href="/ui/cell/{{ r.cell_code }}">{{ r.cell_code }}</a></td>
+            <td>{{ "%.3f"|format(r.voltage) }}</td>
+            <td>{{ "%.2f"|format(r.temperature) }}</td>
+            <td class="muted">{{ r.ts }}</td>
+          </tr>
+          {% endfor %}
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: chart widget -->
+  <div class="dash-right">
+    <div class="card widget chart-card">
+      <div class="widget-head">
+        <div class="widget-title">Avg Temp Trend (last 60 minutes)</div>
+        <div class="widget-sub">Auto-refresh every 10 seconds</div>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="tempChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // Chart init
+  const ctx = document.getElementById('tempChart');
+  const tempChart = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: {{ chart.labels | tojson }},
+      datasets: [{
+        label: 'Avg Temp',
+        data: {{ chart.avg_temp | tojson }},
+        borderWidth: 2,
+        pointRadius: 1,
+        tension: 0.25
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: true } },
+      scales: {
+        y: { suggestedMin: 15, suggestedMax: 60 },
+        x: { ticks: { maxRotation: 0 } }
+      }
+    }
+  });
+
+  // Refresh tables only (no full page reload)
+  async function refreshTables(){
+    const y = window.scrollY;
+    const r = await fetch("/ui/partials/dashboard_data");
+    if(r.ok){
+      const html = await r.text();
+      document.getElementById("liveTables").innerHTML = html;
+      window.scrollTo(0, y);
+    }
+  }
+
+  // Refresh chart data
+  async function refreshChart(){
+    const r = await fetch("/api/dashboard/chart?container_id=1");
+    if(!r.ok) return;
+    const d = await r.json();
+    tempChart.data.labels = d.labels;
+    tempChart.data.datasets[0].data = d.avg_temp.map(Number);
+    tempChart.update();
+  }
+
+  setInterval(refreshTables, 10000);
+  setInterval(refreshChart, 10000);
+</script>
+
+{% endblock %}

@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="h1">Heatmap (Container → Rack → Module)</h1>
+
+<div class="hm-controls card">
+  <div>
+    Level:
+    <select id="level">
+      <option value="container">Container</option>
+      <option value="rack">Rack</option>
+      <option value="module">Module</option>
+    </select>
+  </div>
+
+  <div>
+    Metric:
+    <select id="metric">
+      <option value="temp">Temperature</option>
+      <option value="volt">Voltage</option>
+    </select>
+  </div>
+
+  <div>
+    Rack:
+    <input id="rack_no" placeholder="1" style="width:70px;">
+  </div>
+
+  <div>
+    Module:
+    <input id="module_no" placeholder="1" style="width:80px;">
+  </div>
+
+  <button type="button" onclick="loadHeatmap()">Load</button>
+
+  <div class="muted">
+    Tip: Container → click rack → click module → click cell trend
+  </div>
+</div>
+
+<div id="hmArea" class="mt"></div>
+
+<script>
+  let hmBusy = false;
+
+  function setVal(id, v){
+    const el = document.getElementById(id);
+    if(el) el.value = v;
+  }
+
+  // ✅ safe read
+  function qs(id){
+    const el = document.getElementById(id);
+    return el ? el.value : "";
+  }
+
+  async function loadHeatmap(){
+    if(hmBusy) return;
+    hmBusy = true;
+
+    try{
+      const level = qs("level");
+      const metric = qs("metric");
+      const rack_no = qs("rack_no");
+      const module_no = qs("module_no");
+
+      let url = `/ui/partials/heatmap?level=${encodeURIComponent(level)}&metric=${encodeURIComponent(metric)}&container_id=1`;
+      if(level !== "container" && rack_no) url += `&rack_no=${encodeURIComponent(rack_no)}`;
+      if(level === "module" && module_no) url += `&module_no=${encodeURIComponent(module_no)}`;
+
+      const r = await fetch(url);
+      const html = await r.text();
+      const area = document.getElementById("hmArea");
+      if(area) area.innerHTML = html;
+
+    } catch(e){
+      // ignore errors during reload/network hiccups
+    } finally {
+      hmBusy = false;
+    }
+  }
+
+  // ✅ init from URL params (drill-down works)
+  (function initFromUrl(){
+    const p = new URLSearchParams(window.location.search);
+    setVal("level", p.get("level") || "container");
+    setVal("metric", p.get("metric") || "temp");
+    setVal("rack_no", p.get("rack_no") || "");
+    setVal("module_no", p.get("module_no") || "");
+    loadHeatmap();
+  })();
+
+  // ✅ auto refresh tiles every 10 seconds
+  setInterval(() => { loadHeatmap(); }, 10000);
+</script>
+
+{% endblock %}

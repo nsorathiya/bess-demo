@@ -1,0 +1,33 @@
+<div class="card">
+
+  <!-- Header row: breadcrumb + legend + last updated -->
+  <div class="hm-legend" style="justify-content:space-between; align-items:flex-end;">
+    <div class="hm-legend-left" style="gap:14px;">
+      <div>
+        <div class="hm-legend-title">{{ breadcrumb }}</div>
+        <div class="hm-legend-meta">
+          {% if back_link %}
+            <a href="{{ back_link }}" style="color:var(--accent); font-weight:800; text-decoration:none;">← Back</a>
+          {% endif %}
+          <span style="margin-left:10px;">Min: <b>{{ vmin }}</b> | Max: <b>{{ vmax }}</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; align-items:flex-end; gap:6px;">
+      <div class="hm-legend-meta">Last updated: <b>{{ last_ts }}</b></div>
+      <div class="hm-bar" style="background: {{ legend_gradient }};"></div>
+    </div>
+  </div>
+
+  <div class="hm-grid" style="grid-template-columns: repeat({{ grid_cols }}, 1fr);">
+    {% for t in tiles %}
+    <div class="hm-tile" style="{{ t.style }}" onclick="window.location='{{ t.link }}'">
+      <div class="hm-badge {{ t.badge_class }}">{{ t.badge_text }}</div>
+      <div class="hm-title">{{ t.title }}</div>
+      <div class="hm-sub">{{ t.sub }}</div>
+      <div class="hm-val">{{ t.value }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</div>

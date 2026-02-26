@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="h1">Cell {{ cell_code }}</h1>
+
+<div class="card big-chart">
+  <div class="card-title">Voltage & Temperature Trend</div>
+  <div class="chart-wrap">
+    <canvas id="cellChart"></canvas>
+  </div>
+</div>
+
+<script>
+  const labels = {{ labels | tojson }};
+  const voltages = {{ voltages | tojson }};
+  const temps = {{ temps | tojson }};
+
+  const ctx = document.getElementById("cellChart");
+  new Chart(ctx, {
+    type: "line",
+    data: {
+      labels,
+      datasets: [
+        { label: "Voltage (V)", data: voltages, yAxisID: "yV", borderWidth: 2, pointRadius: 1, tension: 0.25 },
+        { label: "Temp (°C)", data: temps, yAxisID: "yT", borderWidth: 2, pointRadius: 1, tension: 0.25 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        yV: { position: "left", suggestedMin: 2.8, suggestedMax: 3.5 },
+        yT: { position: "right", suggestedMin: 15, suggestedMax: 60, grid: { drawOnChartArea: false } }
+      }
+    }
+  });
+</script>
+
+{% endblock %}

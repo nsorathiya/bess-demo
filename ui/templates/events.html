@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h1">Events</h1>
+
+<div class="card">
+  <table class="tbl">
+    <tr><th>Time</th><th>Severity</th><th>Scope</th><th>Rule</th><th>Message</th></tr>
+    {% for r in rows %}
+    <tr>
+      <td class="muted">{{ r.ts }}</td>
+      <td>{{ r.severity }}</td>
+      <td>{{ r.scope_type }}</td>
+      <td>{{ r.rule }}</td>
+      <td>{{ r.message }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}

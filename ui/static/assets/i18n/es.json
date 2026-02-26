@@ -1,0 +1,4626 @@
+{
+  "ACCESS-DENIED": {
+      "MESSAGE-CANT-VIEW-PAGE": "No tienes permiso para ver esta página",
+      "MESSAGE-CHECK-CREDENTIALS": "Verifique sus credenciales y vuelva a intentarlo..."
+  },
+  "ADMIN-GROUP": {
+      "DIALOG": {
+          "DELETE-GROUP": {
+              "ERROR": {
+                  "DELETE": "Error al eliminar el grupo"
+              },
+              "MSG": "¿Está seguro de que desea eliminar el grupo: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Grupo eliminado correctamente"
+              }
+          },
+          "EDIT-GROUP": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "ADD": "Error al añadir el grupo",
+                  "CHANGE-STATUS": "Error al cambiar el estado del grupo",
+                  "EDIT": "Error al editar el grupo",
+                  "FETCH-ROLES": "Error al recuperar roles"
+              },
+              "SUCCESS": {
+                  "ADD": "Grupo agregado correctamente",
+                  "EDIT": "Grupo editado correctamente"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ENABLE": {
+                          "ERROR-REQUIRED": "¡Debes seleccionar el estado del grupo!",
+                          "NAME": "Estado del grupo"
+                      },
+                      "NAME": {
+                          "ERROR-REQUIRED": "¡Debes rellenar el nombre!",
+                          "NAME": "Nombre"
+                      },
+                      "ROLE": {
+                          "HEADERS": {
+                              "NAME": "Nombre",
+                              "STATUS": "Estado"
+                          },
+                          "NAME": "Roles",
+                          "NO-DATA": "No hay roles para mostrar"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Añadir grupo",
+                  "EDIT": "Editar grupo"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-GROUPS": "Error al recuperar grupos"
+      },
+      "PERMISSION": {
+          "ADD": "¡No tienes permiso para agregar un grupo!",
+          "CHANGE-STATUS": "¡No tienes permiso para cambiar el estado del grupo!",
+          "DELETE": "¡No tienes permiso para borrar el grupo!",
+          "EDIT": "¡No tienes permiso para editar el grupo!",
+          "PAGE": "¡No tienes permiso para la sección de grupos!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Agregar nuevo grupo",
+              "DELETE": "Borrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nombre",
+              "OPTIONS": "Opciones",
+              "ROLES": "Roles",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "No hay grupos para mostrar"
+      }
+  },
+  "ADMIN-MENU": {
+      "ERROR": {
+          "CHANGE-STATUS": "Error durante el cambio de estado del menú",
+          "FETCH-MENUS": "Error al recuperar menús"
+      },
+      "MENU": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado del menú!",
+          "PAGE": "¡No tienes permiso para la sección de menús!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nombre",
+              "PARENT-NAME": "Elemento padre",
+              "STATUS": "Estado",
+              "URL": "URL"
+          },
+          "NO-DATA": "No hay menús para mostrar"
+      }
+  },
+  "ADMIN-PERMISSION": {
+      "ERROR": {
+          "CHANGE-STATUS": "Error durante el cambio de permiso del estado",
+          "FETCH-PERMISSIONS": "Error al obtener los permisos"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el permiso del estado!",
+          "PAGE": "¡No tienes permiso para la sección de permisos!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "FRIENDLY-NAME": "Nombre corto",
+              "LP": "#",
+              "NAME": "Nombre",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "Sin permisos para mostrar"
+      }
+  },
+  "ADMIN-PRODUCTION": {
+      "ERROR": {
+          "CHANGE-STATUS": "Se produjo un error al cambiar el estado del rol",
+          "FETCH-PRODUCTION-ROLES": "Se produjo un error al obtener roles de producción.",
+          "FETCH-PRODUCTION-USERS": "Se produjo un error al buscar usuarios de producción.",
+          "FETCH-ROLE-STATIONS": "Se produjo un error al buscar roles para la estación",
+          "FETCH-ROLES": "Se produjo un error al obtener roles de producción.",
+          "FETCH-USER-ROLES": "Se produjo un error al buscar roles para los usuarios",
+          "FETCH-USER-STATIONS": "Se produjo un error al buscar estaciones para los usuarios."
+      },
+      "HEADER": {
+          "LP": "#",
+          "NAME": "Nombre",
+          "ROLE": {
+              "ENGINEER": "Ingeniero",
+              "MAINTENANCE": "Mantenimiento",
+              "OPERATOR": "Operador",
+              "QUALITY": "Calidad",
+              "TEARDOWN 1": "Teardown 1",
+              "TEARDOWN 2": "Teardown 2",
+              "TEARDOWN 3": "Teardown 3",
+              "TITLE": "Rol"
+          }
+      },
+      "NO-DATA": "No hay datos para mostrar"
+  },
+  "ADMIN-ROLE": {
+      "DIALOG": {
+          "DELETE-ROLE": {
+              "ERROR": {
+                  "DELETE": "Error borrando rol"
+              },
+              "MSG": "Seguro que quiere borrar el rol: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Rol borrado correctamente"
+              }
+          },
+          "EDIT-ROLE": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "ADD": "Error al agregar rol",
+                  "CHANGE-STATUS": "Error al cambiar el estado del rol",
+                  "EDIT": "Error al editar el rol",
+                  "FETCH-PERMISSIONS": "Error al obtener los permisos"
+              },
+              "SUCCESS": {
+                  "ADD": "Rol agregado correctamente",
+                  "EDIT": "Rol editado correctamente"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ENABLE": {
+                          "ERROR-REQUIRED": "¡Debes seleccionar el estado del rol!",
+                          "NAME": "Estado del rol"
+                      },
+                      "NAME": {
+                          "ERROR-REQUIRED": "¡Debes rellenar el nombre!",
+                          "NAME": "Nombre"
+                      },
+                      "PERMISSION": {
+                          "HEADERS": {
+                              "NAME": "Nombre",
+                              "STATUS": "Estado"
+                          },
+                          "NAME": "Permisos",
+                          "NO-DATA": "Sin permisos para mostrar"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Añadir rol",
+                  "EDIT": "Editar rol"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-ROLES": "Error obteniendo roles"
+      },
+      "PERMISSION": {
+          "ADD": "¡No tienes permiso para agregar rol!",
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado del rol!",
+          "DELETE": "¡No tienes permiso para borrar el rol!",
+          "EDIT": "¡No tienes permiso para editar el rol!",
+          "PAGE": "¡No tiene permiso para acceder a la sección de roles!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Añadir nuevo rol",
+              "DELETE": "Borrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nombre",
+              "OPTIONS": "Opciones",
+              "PERMISSIONS": "Permisos",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "Sin roles que mostrar"
+      }
+  },
+  "ADMIN-USER": {
+      "DIALOG": {
+          "DELETE-USER": {
+              "ERROR": {
+                  "DELETE": "Error borrando usuario"
+              },
+              "MSG": "Seguro que quiere borrar el usuario: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Usuario borrado correctamente"
+              }
+          },
+          "EDIT-USER": {
+              "BUTTON": {
+                  "BACK": "Atrás",
+                  "NEXT": "Próximo",
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "ADD": "Error añadiendo usario",
+                  "CHANGE-STATUS": "Error al cambiar el estado del usuario",
+                  "EDIT": "Error editando usuario",
+                  "EQUAL-PASSWORDS": "¡Las dos contraseñas deben ser iguales!",
+                  "FETCH-GROUPS": "Error al recuperar grupos",
+                  "FETCH-PAGES": "Error al recuperar páginas",
+                  "FETCH-ROLE-STATIONS": "Se produjo un error al buscar roles para la estación",
+                  "FETCH-ROLES": "Se produjo un error al buscar roles."
+              },
+              "SUCCESS": {
+                  "ADD": "Usuario añadido correctamente",
+                  "EDIT": "Usuario editado correctamente"
+              },
+              "TABLE": {
+                  "ACTION": {
+                      "SELECT-ALL": "Seleccionar todo",
+                      "UNSELECT-ALL": "Deselecciona todo"
+                  },
+                  "INPUT": {
+                      "BADGE-NUMBER": {
+                          "ERROR-REQUIRED": "¡Debes completar el número de placa!",
+                          "NAME": "Numero de placa"
+                      },
+                      "EMAIL": {
+                          "ERROR-PATTERN": "¡Debe completar el correo electrónico en el formato correcto!",
+                          "ERROR-REQUIRED": "¡Debes llenar el correo electrónico!",
+                          "NAME": "E-mail"
+                      },
+                      "FIRST-NAME": {
+                          "ERROR-REQUIRED": "¡Debes rellenar el nombre!",
+                          "NAME": "Nombre"
+                      },
+                      "LAST-NAME": {
+                          "ERROR-REQUIRED": "¡Debes rellenar el apellido!",
+                          "NAME": "Apellido"
+                      },
+                      "PASSWORD": {
+                          "ERROR-PATTERN": "¡La contraseña debe tener el formato correcto!",
+                          "ERROR-REQUIRED": "¡Debes rellenar la contraseña!",
+                          "NAME": "Contraseña"
+                      },
+                      "PASSWORD-CONFIRM": {
+                          "ERROR-CONFIRM": "¡Las dos contraseñas deben ser iguales!",
+                          "ERROR-PATTERN": "¡La contraseña debe tener el formato correcto!",
+                          "ERROR-REQUIRED": "¡Debe completar la contraseña de confirmación!",
+                          "NAME": "Confirmar Contraseña"
+                      },
+                      "PHONE-NUMBER": {
+                          "NAME": "Número de teléfono"
+                      },
+                      "ROLE": {
+                          "ENGINEER": "Ingeniero",
+                          "MAINTENANCE": "Mantenimiento",
+                          "NO-DATA": "No hay papel que mostrar",
+                          "OPERATOR": "Operador",
+                          "QUALITY": "Calidad",
+                          "TEARDOWN 1": "Desmontaje 1",
+                          "TEARDOWN 2": "Desmontaje 2",
+                          "TEARDOWN 3": "Desmontaje 3",
+                          "TITLE": "Role"
+                      },
+                      "STATION": {
+                          "NAME": "Estación",
+                          "NO-DATA": "No hay estación para mostrar"
+                      },
+                      "USER-DEFAULT-PAGE": {
+                          "NAME": "Página predeterminada del usuario",
+                          "NO-DATA": "--- Sin páginas ---",
+                          "NONE": "--- Sin página predeterminada ---"
+                      },
+                      "USER-ENABLE": {
+                          "ERROR-REQUIRED": "¡Debes seleccionar el estado de usuario!",
+                          "NAME": "Estado del usuario"
+                      },
+                      "USER-GROUP": {
+                          "NAME": "Grupo del usuario",
+                          "NO-DATA": "--- Sin grupos ---",
+                          "NONE": "--- Sin grupo ---"
+                      },
+                      "USER-ID": {
+                          "ERROR-REQUIRED": "¡Debes completar la identificación de usuario!",
+                          "NAME": "identificación de usuario"
+                      },
+                      "USER-NAME": {
+                          "ERROR-REQUIRED": "¡Debes completar el nombre de usuario!",
+                          "NAME": "Nombre de usuario"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Añadir usuario",
+                  "EDIT": "Editar usuario"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-USERS": "Error obteniendo usuarios"
+      },
+      "PERMISSION": {
+          "ADD": "¡No tiene permiso para agregar usuario!",
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado de usuario!",
+          "DELETE": "¡No tiene permiso para eliminar usuario!",
+          "EDIT": "¡No tienes permiso para editar usuario!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Añadir nuevo usuario",
+              "DELETE": "Borrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "DEFAULT-PAGE": "Página por defecto",
+              "EMAIL": "E-mail",
+              "FULL-NAME": "Nombre completo",
+              "GROUP": "Grupo",
+              "LOGIN": "Iniciar Sesión",
+              "LP": "#",
+              "OPTIONS": "Opciones",
+              "PHONE-NUMBER": "Número de teléfono",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "Sin usuarios que mostrar"
+      }
+  },
+  "ADVANCED-FILTERS": {
+      "BUTTONS": {
+          "ADAPT-NORMAL-FILTERS": "Adaptar a los filtros normales"
+      },
+      "CATEGORIES": {
+          "CONDITION": "Condición",
+          "FILTERS-SCHEMA": "Filtros Guardados",
+          "NORMAL-FILTERS": "Filtros normales",
+          "OPERATION": "Operación",
+          "TRASH": "Basura"
+      },
+      "TRASH-MSG": "¿Quieres eliminar todos los elementos?",
+      "VALUES": {
+          "BOOL-VALUE": "Valor booleano",
+          "CRITERIA": "Criterios",
+          "DATE-TIME-VALUE": "Fecha & hora",
+          "DATE-VALUE": "Valor de la fecha",
+          "DOUBLE-ARRAY": "Matriz de valores dobles",
+          "DOUBLE-VALUE": "Valor de tipo doble",
+          "INTEGER-ARRAY": "Matriz de valores enteros",
+          "INTEGER-VALUE": "Valor entero",
+          "LOGIC-ARRAY": "Matriz de valores lógicos",
+          "LOGIC-VALUE": "Valor lógico",
+          "MODEL-ARRAY": "Matriz de modelos",
+          "MODEL-VALUE": "Modelo",
+          "PROCESS-STATUS-ARRAY": "Matriz de estados de procesos",
+          "PROCESS-STATUS-VALUE": "Estado del proceso",
+          "PROCESS-TYPE-ARRAY": "Matriz de tipos de procesos",
+          "PROCESS-TYPE-VALUE": "Tipo de proceso",
+          "RES-DEF-ARRAY": "Matriz de definiciones de resultados",
+          "RES-DEF-VALUE": "Definición de resultado",
+          "SHIFT-ARRAY": "Matriz de turnos",
+          "SHIFT-VALUE": "Turno",
+          "STATION-ARRAY": "Matriz de estaciones",
+          "STATION-TYPE-ARRAY": "Matriz de tipos de estaciones",
+          "STATION-TYPE-VALUE": "Tipo de estacion",
+          "STATION-VALUE": "Estación",
+          "TIME-VALUE": "Valor del tiempo",
+          "VALUE": "Valor",
+          "VALUE-ARRAY": "Matriz de valores"
+      }
+  },
+  "ALERT": {
+      "CUSTOM-OPTIONS": {
+          "BUTTON": {
+              "CONFIRM-ALL": "Confirmar todas las alertas"
+          },
+          "TITLE": "Opciones personalizadas"
+      },
+      "DIALOG": {
+          "ACKNOWLEDGE-ALERT": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Confirmar"
+              },
+              "INPUT": {
+                  "ALERT-OBJECT": {
+                      "NAME": "Objeto de alerta:"
+                  },
+                  "ALERT-TYPE": {
+                      "NAME": "Tipo de alerta:"
+                  }
+              },
+              "MSG": {
+                  "ALL": "Seguro que quiere confrimar todas las alertas?",
+                  "SINGLE": "Seguro que quiere confirmar la alerta?"
+              },
+              "TITLE": "Confirmar alerta"
+          }
+      },
+      "ERROR": {
+          "CONFIRM-ALERT": "Error confirmando alerta",
+          "FETCH-ALERTS": "Error obteniendo alertas"
+      },
+      "FILTER-OPTIONS": {
+          "INPUT": {
+              "ALERT-TYPE": {
+                  "NAME": "Buscar objeto de alerta"
+              }
+          },
+          "TITLE": "Opciones de filtro"
+      },
+      "MANAGEMENT": {
+          "ALERT-TYPES": {
+              "TABLE": {
+                  "HEADER": {
+                      "ALERT-TYPE": "Tipo de alerta",
+                      "ALERT-TYPE-OBJECT": "Objeto de tipo de alerta",
+                      "DESC": "Descripción",
+                      "LP": "#",
+                      "STATUS": "Estado"
+                  },
+                  "NO-DATA": "No hay tipos de alertas para mostrar"
+              }
+          },
+          "BUTTON": {
+              "CANCEL": "Cancelar cambios",
+              "SAVE": "Guardar cambios"
+          },
+          "CHANGED-IGNORE": {
+              "MSG": "¿Quiere salir de la página cuando no ha guardado los cambios?",
+              "NO": "No",
+              "TITLE": "Cambiado ignorar",
+              "YES": "sí"
+          },
+          "DIALOG": {
+              "CANCEL-CHANGES": "¿Quieres calcel todos los cambios?",
+              "SAVE-CHANGES": "¿Quieres guardar todos los cambios?"
+          },
+          "ERROR": {
+              "CHANGE-STATUS": "Se produjo un error al cambiar el estado del tipo de alerta",
+              "FETCH-ALERTS-IGNORE": "Se produjo un error al recuperar las alertas ignorando los datos",
+              "SAVE-NEW-DATA": "Ocurrió un error al guardar estados"
+          },
+          "LOADING": {
+              "CHANGE-STATUS": "Cambio de estado...",
+              "FETCH-ALERTS-IGNORE": "La obtención de alertas ignora los datos",
+              "SAVE-NEW-DATA": "Guardando datos..."
+          },
+          "PERMISSION": {
+              "CHANGE": "No tienes permiso para ignorar las alertas de cambio"
+          },
+          "SCREEN": {
+              "ALERT-TYPES": "Tipos de alerta",
+              "STATION-RESULTS": "Estaciones"
+          },
+          "STATION-RESULTS": {
+              "TABLE": {
+                  "HEADER": {
+                      "RESULT": "Resultado",
+                      "STATION": "Estación"
+                  },
+                  "NO-DATA": "Sin tipos de estaciones",
+                  "TOOLTIP": {
+                      "RES-DEF": "Estación: {{stationTypeName}}\nDefinición de resultado: {{resDefName}}",
+                      "RES-DEF-AND-ALERT-TYPE": "Estación: {{stationTypeName}}\nDefinición de resultado: {{resDefName}}\nTipo de alerta: {{alertTypeName}}",
+                      "STATION-TYPE": "Estación: {{stationTypeName}}",
+                      "STATION-TYPE-AND-ALERT-TYPE": "Estación: {{stationTypeName}}\nTipo de alerta: {{alertTypeName}}"
+                  }
+              }
+          },
+          "TITLE": "Seleccionar pantalla"
+      },
+      "PERMISSION": {
+          "CONFIRM-ALERT": "¡No tiene permiso para confirmar la alerta!",
+          "CONFIRM-ALERT-ALL": "¡No tiene permisos para comfirmar las alertas!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "REDIRECT": {
+          "ERROR": {
+              "BAD-PARAMETER-FORMAT": "Formato incorrecto para el parámetro: {{value}}",
+              "FETCH-ALERTS-HISTORY-DATA": "Se produjo un error al obtener los datos del historial de alertas",
+              "UNDEFINED-ACTION": "La acción para el ID del historial de alertas no está definida",
+              "WRONG-HISTORY-ID": "ID de elemento de historial incorrecto!"
+          },
+          "LOADING": {
+              "FETCH-ALERTS-HISTORY-DATA": "Obteniendo datos del historial de alertas..."
+          },
+          "MSG": "Redirigiendo para analizar la página del elemento del historial de alertas..."
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancelar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CONFIRM-ALERT": "Confirmar alerta"
+          },
+          "HEADER": {
+              "ALER-TYPE": "Tipo de alerta",
+              "ALERT-CONFIRM-DATETIME": "Alerta confirmada fecha y hora",
+              "ALERT-CONFIRM-USER": "Alerta confirmada usuario",
+              "ALERT-DETECT-DATETIME": "Alerta detectada fecha y hora",
+              "ALERT-OBJECT": "Objeto de alerta",
+              "ALERT-STATION": "Alerta en estación",
+              "ALERT-TYPE-OBJECT": "Objeto de tipo de alerta"
+          },
+          "NO-DATA": "No hay alertas que mostrar"
+      },
+      "TOOLTIP": {
+          "SHOW": "Mostrar información para el tipo de alerta: {{alertType}}"
+      }
+  },
+  "ANDON": {
+      "AVAILABILITY": "Disponibilidad",
+      "AVG-CT": "Promedio tiempo de ciclo",
+      "CHART": {
+          "PRODUCTION": {
+              "AXIS-Y-0": "Producción [pcs]",
+              "AXIS-Y-1": "Promedio TC [s]",
+              "SERIES-0": "NOK",
+              "SERIES-1": "OK",
+              "SERIES-2": "Total",
+              "SERIES-3": "Objetivo",
+              "SERIES-4": "PROM TC"
+          },
+          "STATION": {
+              "NAME": "Nombre de estación"
+          }
+      },
+      "DOWNTIME": "Tiempo de inactividad",
+      "IN-CT": "Dentro de tiempo de ciclo",
+      "MODEL-FORMAT": "Model: {{value}}",
+      "NOK": "NOK",
+      "OEE": "OEE",
+      "OK": "OK",
+      "OUT-CT": "Fuera de tiempo de ciclo",
+      "QUALITY": "Calidad",
+      "SHIFTS-0": "Turno actual",
+      "SHIFTS-1": "Turno - 1",
+      "SHIFTS-2": "Turno - 2",
+      "TIME-FORMAT": "{{value}} min",
+      "USAGE": "Uso",
+      "WORKING-TIME": "Tiempo de activitat"
+  },
+  "CHANGEOVER": {
+      "ERROR": {
+          "FETCH-MODELS": "Error obteniendo modelos",
+          "FETCH-STATIONS": "Error obteniendo estaciones"
+      },
+      "INPUT": {
+          "SEARCH": {
+              "NAME": "Buscar estación..."
+          }
+      },
+      "PERMISSION": {
+          "CHANGEOVER": "¡No tiene permiso para ejecutar el cambio de modelo!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SUCCESS": {
+          "CHANGEOVER": "Cambio de model hecho correctamente"
+      },
+      "TABLE": {
+          "ALL": {
+              "STATION-DESC": "Todas las estaciones en línia",
+              "STATION-NAME": "Todos",
+              "STATION-TYPE": "Todos"
+          },
+          "BUTTON": {
+              "ALL": "Establece nuevo modelo",
+              "SINGLE": "Establece nuevo modelo"
+          },
+          "HEADER": {
+              "CURRENT-MODEL": "Modelo actual",
+              "MODEL-STATUS": "Estado del modelo",
+              "OPTIONS": "Opciones",
+              "REQUESTED-MODEL": "Modelo solicitado",
+              "STATION-DESC": "Descripción de la estación",
+              "STATION-NAME": "Nombre de la estación",
+              "STATION-TYPE": "Tipo de estación"
+          },
+          "INPUT": {
+              "LINE": {
+                  "NAME": "Revisión de línia",
+                  "NO-DATA": "--- Sin revisiones ---"
+              },
+              "STATION": {
+                  "NAME": "Revisión de estación",
+                  "NO-DATA": "--- Sin revisiones ---"
+              }
+          },
+          "NO-DATA": "Sin estaciones que mostrar",
+          "PLC-ONLY": "Solo el PLC puede cambiar de modelo en esta estación"
+      }
+  },
+  "CONFIGURATOR": {
+      "COMPONENTS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar componentes"
+          },
+          "SUCCESS": {
+              "SAVE": "Componentes guardados correctamente"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo componente"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del componente",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los componentes de la línea",
+                  "NAME": "Nombre del componente"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones"
+              },
+              "NO-DATA": "No hay componentes para mostrar"
+          },
+          "TITLE": "Componentes"
+      },
+      "DOWNTIMES": {
+          "ERROR": {
+              "SAVE": "Se produjo un error al guardar los tiempos de inactividad"
+          },
+          "SUCCESS": {
+              "SAVE": "Tiempos de inactividad guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo tiempo de inactividad"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del tiempo de inactividad",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir los posibles tiempos muertos de la línea",
+                  "NAME": "Nombre del tiempo de inactividad",
+                  "NUMBER": "Número del tiempo de inactividad",
+                  "PLANNED": "Define si el tiempo de inactividad está planificado o no",
+                  "STATION-TYPE": "Nombre de la estación que puede enviar el tiempo de inactividad"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opciones",
+                  "PLANNED": "Esta planeado",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay tiempos de inactividad para mostrar"
+          },
+          "TITLE": "Tiempos de inactividad"
+      },
+      "FAULTS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar fallas"
+          },
+          "SUCCESS": {
+              "SAVE": "Averías guardadas con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva falla"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción de la falla",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir las posibles fallas de la línea",
+                  "NAME": "Nombre de la falla",
+                  "NUMBER": "Número de la falla",
+                  "STATION-TYPE": "Nombre de la estación que puede enviar el fallo"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opciones",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay fallas que mostrar"
+          },
+          "TITLE": "fallas"
+      },
+      "FEEDERS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los alimentadores"
+          },
+          "SUCCESS": {
+              "SAVE": "Alimentador guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo alimentador"
+              },
+              "DESCRIPTION": {
+                  "COMPONENT": "Nombre del componente",
+                  "DESC": "Descripción del alimentador",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los alimentadores de la línea",
+                  "ENABLE": "Define si el alimentador está habilitado",
+                  "EXT-ID": "Identificación externa",
+                  "EXT-NAME": "Nombre externo",
+                  "NAME": "Nombre del alimentador",
+                  "STATION": "Nombre de la estación",
+                  "STATION-TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "COMPONENT": "Componente",
+                  "DESC": "Descripción",
+                  "ENABLE": "Habilitar",
+                  "EXT-ID": "Identificación externa",
+                  "EXT-NAME": "Nombre externo",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "STATION": "Estación",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay comederos para mostrar"
+          },
+          "TITLE": "Comederos"
+      },
+      "GLOBAL": {
+          "BUTTON": {
+              "DELETE": "Borrar",
+              "DISCARD-CHANGES": "Descartar los cambios",
+              "EXPORT": "Exportar",
+              "EXPORT-ALL": "Exportar todos los datos",
+              "IMPORT": "Importar",
+              "NEXT": "próximo",
+              "OK": "OK",
+              "PREV": "Anterior",
+              "RESTORE": "Restaurar",
+              "SAVE-CHANGES": "Guardar cambios"
+          },
+          "INPUT": {
+              "NEW": "[NUEVO]"
+          },
+          "MSG": {
+              "CHANGED-DATA": {
+                  "BUTTON": {
+                      "CANCEL": "Cancelar",
+                      "DISCARD": "Descartar y salir",
+                      "SAVE": "Guardar y Salir"
+                  },
+                  "MSG": "¿Quiere cancelar y no cambiar de página, descartar los cambios y salir o guardar y salir?",
+                  "TITLE": "¡Se cambiaron los datos!"
+              }
+          }
+      },
+      "MAIN": {
+          "TABLE": {
+              "HEADER": {
+                  "ID": "#",
+                  "NAME": "Nombre",
+                  "NUMBER": "Número"
+              },
+              "NO-DATA": "No hay elementos del configurador para mostrar",
+              "TYPE": {
+                  "BIG": "Grande",
+                  "SMALL": "Cambiar a mesa pequeña"
+              }
+          }
+      },
+      "MODELS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar modelos"
+          },
+          "SUCCESS": {
+              "SAVE": "Modelos guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo modelo"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del modelo",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir los modelos del proyecto",
+                  "ENABLED": "Define si el modelo puede atravesar la línea o no",
+                  "ID": "Número del modelo",
+                  "NAME": "Nombre del modelo",
+                  "NUMBER": "Número del modelo"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opciones"
+              },
+              "NO-DATA": "No hay modelos para mostrar"
+          },
+          "TITLE": "Modelos"
+      },
+      "PARAMETERS-BIT": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar el bit de parámetros"
+          },
+          "SUCCESS": {
+              "SAVE": "Bit de parámetros guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo bit de parámetro"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor por defecto del parámetro",
+                  "DESC": "Descripción del parámetro",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir la configuración de los parámetros singulares",
+                  "EDITABLED": "Define si el parámetro se puede modificar",
+                  "ENABLED": "Define si el parámetro está habilitado",
+                  "NAME": "Nombre del parámetro",
+                  "PARAMETERS-GROUP": "Nombre del grupo de parámetros al que pertenece el parámetro",
+                  "PLC-ORDER": "Posición de la matriz de parámetros donde el resultado es enviado por el PLC",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "UNIT": "Unidad del parámetro"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor por defecto",
+                  "DESC": "Descripción",
+                  "EDITABLED": "Editado",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PARAMETERS-GROUP": "Grupo de parámetros",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "No hay bits de parámetros para mostrar"
+          },
+          "TITLE": "Parámetros (bit)"
+      },
+      "PARAMETERS-DEC": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los parámetros decimales"
+          },
+          "SUCCESS": {
+              "SAVE": "Parámetros decimal guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo parámetro decimal"
+              },
+              "DESCRIPTION": {
+                  "COEFFICIENT": "Coeficiente que se debe aplicar al parámetro",
+                  "DEFAULT-VALUE": "Valor por defecto del parámetro",
+                  "DESC": "Descripción del parámetro",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir la configuración de los parámetros singulares",
+                  "EDITABLED": "Define si el parámetro se puede modificar",
+                  "ENABLED": "Define si el parámetro está habilitado",
+                  "MAX-VALUE": "Valor máximo aceptado para el parámetro",
+                  "MIN-VALUE": "Valor mínimo aceptado para el parámetro",
+                  "NAME": "Nombre del parámetro",
+                  "OFFSET": "Compensación que se debe aplicar al parámetro",
+                  "PARAMETERS-GROUP": "Nombre del grupo de parámetros al que pertenece el parámetro",
+                  "PLC-ORDER": "Posición de la matriz de parámetros donde el resultado es enviado por el PLC",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "UNIT": "Unidad del parámetro"
+              },
+              "HEADER": {
+                  "COEFFICIENT": "Coeficiente",
+                  "DEFAULT-VALUE": "Valor por defecto",
+                  "DESC": "Descripción",
+                  "EDITABLED": "Editado",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "MAX-VALUE": "valor máximo",
+                  "MIN-VALUE": "Valor mínimo",
+                  "NAME": "Nombre",
+                  "OFFSET": "Compensar",
+                  "OPTIONS": "Opciones",
+                  "PARAMETERS-GROUP": "Grupo de parámetros",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "No hay parámetros decimales para mostrar"
+          },
+          "TITLE": "Parámetros (decimales)"
+      },
+      "PARAMETERS-ENUM": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar la enumeración de parámetros"
+          },
+          "SUCCESS": {
+              "SAVE": "Enumeración de parámetros guardada con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva enumeración de parámetros"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor por defecto del parámetro",
+                  "DESC": "Descripción del parámetro",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir la configuración de los parámetros singulares",
+                  "EDITABLED": "Define si el parámetro se puede modificar",
+                  "ENABLED": "Define si el parámetro está habilitado",
+                  "ENUM-DEF": "Definición del parámetro enum",
+                  "NAME": "Nombre del parámetro",
+                  "PARAMETERS-GROUP": "Nombre del grupo de parámetros al que pertenece el parámetro",
+                  "PLC-ORDER": "Posición de la matriz de parámetros donde el resultado es enviado por el PLC",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "UNIT": "Unidad del parámetro"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor por defecto",
+                  "DESC": "Descripción",
+                  "EDITABLED": "Editado",
+                  "ENABLED": "Activado",
+                  "ENUM-DEF": "definición de enumeración",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PARAMETERS-GROUP": "Grupo de parámetros",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "No hay enumeración de parámetros para mostrar",
+              "TOGGLE": {
+                  "DISABLE": "Ocultar valores int",
+                  "ENABLE": "Mostrar valores enteros"
+              }
+          },
+          "TITLE": "Parámetros (enumeración)"
+      },
+      "PARAMETERS-GROUPS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar grupos de parámetros"
+          },
+          "SUCCESS": {
+              "SAVE": "Grupos de parámetros guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo grupo de parámetros"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del grupo de parámetros.",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir grupos de parámetros",
+                  "ENABLED": "Define si el grupo de parámetros está habilitado",
+                  "NAME": "Nombre del grupo de parámetros",
+                  "STATION-TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay grupos de parámetros para mostrar"
+          },
+          "TITLE": "Grupos de parámetros"
+      },
+      "PARAMETERS-INT": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los parámetros enteros"
+          },
+          "SUCCESS": {
+              "SAVE": "Entero de parámetros guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo parámetro entero"
+              },
+              "DESCRIPTION": {
+                  "COEFFICIENT": "Coeficiente que se debe aplicar al parámetro",
+                  "DEFAULT-VALUE": "Valor por defecto del parámetro",
+                  "DESC": "Descripción del parámetro",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir la configuración de los parámetros singulares",
+                  "EDITABLED": "Define si el parámetro se puede modificar",
+                  "ENABLED": "Define si el parámetro está habilitado",
+                  "MAX-VALUE": "Valor máximo aceptado para el parámetro",
+                  "MIN-VALUE": "Valor mínimo aceptado para el parámetro",
+                  "NAME": "Nombre del parámetro",
+                  "OFFSET": "Compensación que se debe aplicar al parámetro",
+                  "PARAMETERS-GROUP": "Nombre del grupo de parámetros al que pertenece el parámetro",
+                  "PLC-ORDER": "Posición de la matriz de parámetros donde el resultado es enviado por el PLC",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "UNIT": "Unidad del parámetro"
+              },
+              "HEADER": {
+                  "COEFFICIENT": "Coeficiente",
+                  "DEFAULT-VALUE": "Valor por defecto",
+                  "DESC": "Descripción",
+                  "EDITABLED": "Editado",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "MAX-VALUE": "valor máximo",
+                  "MIN-VALUE": "Valor mínimo",
+                  "NAME": "Nombre",
+                  "OFFSET": "Compensar",
+                  "OPTIONS": "Opciones",
+                  "PARAMETERS-GROUP": "Grupo de parámetros",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "No hay parámetros enteros para mostrar",
+              "TOGGLE": {
+                  "DISABLE": "Ocultar valores de enumeración",
+                  "ENABLE": "Mostrar valores de enumeración"
+              }
+          },
+          "TITLE": "Parámetros (entero)"
+      },
+      "PARAMETERS-STR": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar la cadena de parámetros"
+          },
+          "SUCCESS": {
+              "SAVE": "Cadena de parámetros guardada con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva cadena de parámetros"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor por defecto del parámetro",
+                  "DESC": "Descripción del parámetro",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir la configuración de los parámetros singulares",
+                  "EDITABLED": "Define si el parámetro se puede modificar",
+                  "ENABLED": "Define si el parámetro está habilitado",
+                  "MAX-VALUE": "Valor máximo aceptado para el parámetro",
+                  "MIN-VALUE": "Valor mínimo aceptado para el parámetro",
+                  "NAME": "Nombre del parámetro",
+                  "PARAMETERS-GROUP": "Nombre del grupo de parámetros al que pertenece el parámetro",
+                  "PLC-ORDER": "Posición de la matriz de parámetros donde el resultado es enviado por el PLC",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "UNIT": "Unidad del parámetro"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor por defecto",
+                  "DESC": "Descripción",
+                  "EDITABLED": "Editado",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "MAX-VALUE": "valor máximo",
+                  "MIN-VALUE": "Valor mínimo",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PARAMETERS-GROUP": "Grupo de parámetros",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "No hay cadena de parámetros para mostrar"
+          },
+          "TITLE": "Parámetros (cadena)"
+      },
+      "PROCESS-TYPES": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los tipos de proceso"
+          },
+          "SUCCESS": {
+              "SAVE": "Tipos de procesos guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo tipo de proceso"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir los diferentes tipos de procesos que pueden realizar las estaciones de la línea",
+                  "NAME": "Nombre del tipo de proceso"
+              },
+              "HEADER": {
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones"
+              },
+              "NO-DATA": "No hay tipos de procesos para mostrar"
+          },
+          "TITLE": "Tipos de proceso"
+      },
+      "PROCESSES": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar procesos"
+          },
+          "SUCCESS": {
+              "SAVE": "Procesos guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo proceso"
+              },
+              "DESCRIPTION": {
+                  "BIT-NUMBER": "Número de bit del proceso",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los procesos de la línea",
+                  "NAME": "Nombre del proceso",
+                  "PLC-ORDER": "Orden del proceso",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBSTATION": "Nombre de la subestación"
+              },
+              "HEADER": {
+                  "BIT-NUMBER": "número de bit",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBSTATION": "subestación"
+              },
+              "NO-DATA": "No hay procesos para mostrar"
+          },
+          "TITLE": "Procesos"
+      },
+      "RESULT-ATT-PARAM-DEFS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar las definiciones de los parámetros att del resultado"
+          },
+          "SUCCESS": {
+              "SAVE": "Resultado Las definiciones de parámetros att se guardaron correctamente"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva definición de parámetro att de resultado"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir atributos para los resultados. \nPor atributos entendemos límites",
+                  "HIGH-CONTROL-LIMIT": "Parámetro que es el HCL del resultado",
+                  "HIGH-CONTROL-LIMIT-GROUP": "Grupo de parámetros que es el HCL del resultado.",
+                  "HIGH-LIMIT": "Parámetro que es el límite superior del resultado",
+                  "HIGH-LIMIT-GROUP": "Grupo de parámetros que es el límite superior del resultado.",
+                  "LOW-CONTROL-LIMIT": "Parámetro que es el LCL del resultado",
+                  "LOW-CONTROL-LIMIT-GROUP": "Grupo de parámetros que es el LCL del resultado.",
+                  "LOW-LIMIT": "Parámetro que es el límite inferior del resultado",
+                  "LOW-LIMIT-GROUP": "Grupo de parámetros que es el límite inferior del resultado.",
+                  "PROCESS": "Nombre del proceso para el resultado.",
+                  "RES-DEF": "Nombre del resultado",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "SUBSTATION": "Nombre de la subestación"
+              },
+              "HEADER": {
+                  "HIGH-CONTROL-LIMIT": "Límite de control alto",
+                  "HIGH-CONTROL-LIMIT-GROUP": "Grupo de límite de control alto",
+                  "HIGH-LIMIT": "Limite alto",
+                  "HIGH-LIMIT-GROUP": "Grupo de límite alto",
+                  "ID": "Identificación",
+                  "LOW-CONTROL-LIMIT": "Límite de control bajo",
+                  "LOW-CONTROL-LIMIT-GROUP": "Grupo de límite de control bajo",
+                  "LOW-LIMIT": "Limite bajo",
+                  "LOW-LIMIT-GROUP": "Grupo de límite bajo",
+                  "OPTIONS": "Opciones",
+                  "PROCESS": "Proceso",
+                  "RES-DEF": "Definición de resultado",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBSTATION": "Subestación"
+              },
+              "NO-DATA": "No hay definiciones de parámetros de att de resultado para mostrar"
+          },
+          "TITLE": "Resultados con parámetros"
+      },
+      "RESULT-DEFS": {
+          "ERROR": {
+              "SAVE": "Se produjo un error al guardar las definiciones de resultados"
+          },
+          "SUCCESS": {
+              "SAVE": "Definiciones de resultados guardadas con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva definición de resultado"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del resultado",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los resultados de la línea",
+                  "LIMIT-TYPE": "Define de dónde vienen los límites del resultado",
+                  "NAME": "Nombre del resultado",
+                  "PLC-ORDER": "Posición de la matriz de resultados donde el resultado es enviado por el PLC",
+                  "PROCESS": "Proceso donde se genera el resultado",
+                  "PROCESS-TYPE": "Tipo de proceso donde se genera el resultado",
+                  "STATION-TYPE": "Tipo de estación donde se genera el resultado",
+                  "SUBSTATION": "Subestación donde se genera el resultado.",
+                  "UNIT": "Unidad del resultado",
+                  "VALUE-TYPE": "Tipo del resultado"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ID": "Identificación",
+                  "LIMIT-TYPE": "Tipo de límite",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PLC-ORDER": "Orden de PLC",
+                  "PROCESS": "Proceso",
+                  "PROCESS-TYPE": "Tipo de proceso",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBSTATION": "Subestación",
+                  "UNIT": "Unidad",
+                  "VALUE-TYPE": "Tipo de valor"
+              },
+              "NO-DATA": "No hay definiciones de resultados para mostrar"
+          },
+          "TITLE": "Definiciones de resultados"
+      },
+      "REWORK-DEF-PROCESSES": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los procesos de definición de reelaboración"
+          },
+          "SUCCESS": {
+              "SAVE": "Procesos de definición de reelaboración guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo proceso de definición de reelaboración"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir diferentes procesos de reproceso que se pueden realizar cuando se reprocesa una pieza",
+                  "PROCESS": "Nombre del proceso para el retrabajo",
+                  "REWORK-DEF": "Nombre de la reelaboración",
+                  "REWORK-DEF-PROCESS-TYPE": "Define cómo usar el proceso en la definición de reelaboración",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "SUBSTATION": "Nombre de la subestación"
+              },
+              "HEADER": {
+                  "ID": "Identificación",
+                  "OPTIONS": "Opciones",
+                  "PROCESS": "Proceso",
+                  "REWORK-DEF": "Definición de reelaboración",
+                  "REWORK-DEF-PROCESS-TYPE": "Tipo de proceso de definición de reelaboración",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBSTATION": "Subestación"
+              },
+              "NO-DATA": "No hay procesos de definición de reelaboración para mostrar"
+          },
+          "TITLE": "Procesos de definición de reelaboración"
+      },
+      "REWORK-DEFS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar las definiciones de reelaboración"
+          },
+          "SUCCESS": {
+              "SAVE": "Definiciones de reelaboración guardadas con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva definición de reelaboración"
+              },
+              "DESCRIPTION": {
+                  "AUTOREWORK": "Durante la descarga, el sistema detecta si hay un trabajo automático disponible, por lo que el operador no tiene que realizar ninguna acción (no es necesario sacar la pieza de la línea)",
+                  "DESC": "Descripción de la reelaboración",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir los diferentes retrabajos que puede tener en la línea",
+                  "ENABLED": "Define si el retrabajo está habilitado o deshabilitado",
+                  "NAME": "Nombre de la reelaboración",
+                  "STATION-TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "AUTOREWORK": "Autoretrabajo",
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay definiciones de reelaboración para mostrar"
+          },
+          "TITLE": "Definiciones de reelaboración"
+      },
+      "SHIFTS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar el turno"
+          },
+          "SUCCESS": {
+              "SAVE": "Turno guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo turno"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del turno",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los turnos de la línea",
+                  "END-TIME": "Hora de finalización del turno",
+                  "NAME": "Nombre del turno",
+                  "START-TIME": "Hora de inicio del turno",
+                  "WEEKEND": "Define si el turno está habilitado en fin de semana"
+              },
+              "HEADER": {
+                  "END-TIME": "Hora de finalización",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "START-TIME": "Hora de inicio",
+                  "WEEKEND": "Fin de semana"
+              },
+              "NO-DATA": "No hay turnos para mostrar"
+          },
+          "TITLE": "Turnos"
+      },
+      "STATION-TYPES": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los tipos de estación"
+          },
+          "SUCCESS": {
+              "SAVE": "Tipos de estación guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo tipo de estación"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del tipo de estación",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir grupos de estaciones con el fin de agrupar estaciones con las mismas características",
+                  "ENABLED": "Habilitar/Deshabilitar tipo de estación",
+                  "FUNCTION": "Define si la estación es para prueba o para montaje",
+                  "IS-LAST-ON-THE-LINE": "Define si una estación es la última de la línea. \nEsto se usa para contar las partes que salieron de la línea",
+                  "IS-LOAD-REQUIRED": "Se requiere cargar antes de descargar",
+                  "NAME": "Nombre del tipo de estación",
+                  "SOURCE": "Fuente del tipo de estación"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "FUNCTION": "Función",
+                  "ID": "Identificación",
+                  "IS-LAST-ON-THE-LINE": "es el último en la línea",
+                  "IS-LOAD-REQUIRED": "¿Se requiere carga?",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "SOURCE": "Fuente"
+              },
+              "NO-DATA": "No hay tipos de estación para mostrar"
+          },
+          "TITLE": "Tipos de estación"
+      },
+      "STATIONS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar estaciones"
+          },
+          "SUCCESS": {
+              "SAVE": "Estaciones guardadas con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva estación"
+              },
+              "DESCRIPTION": {
+                  "BLOCKED": "Define si la estación está bloqueada",
+                  "CHANGEOVER-TYPE": "Nombre del tipo de cambio",
+                  "CYCLE-NUMBER": "Número de ciclo de la estación",
+                  "DESC": "Descripción de la estación",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir estaciones singulares",
+                  "ENABLED": "Habilitar/Deshabilitar estación",
+                  "EXT-ID": "Identificación externa de la estación",
+                  "EXT-NAME": "Nombre externo de la estación",
+                  "NAME": "Nombre de la estación",
+                  "TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "BLOCKED": "Obstruido",
+                  "CHANGEOVER-TYPE": "Tipo de cambio",
+                  "CYCLE-NUMBER": "Número de ciclo",
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "EXT-ID": "Identificación externa",
+                  "EXT-NAME": "Nombre externo",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "TYPE": "Escribe"
+              },
+              "NO-DATA": "No hay estaciones para mostrar"
+          },
+          "TITLE": "Estaciones"
+      },
+      "STATIONS-CHANGEOVER-ORDER": {
+          "DELETE": "¿Está seguro de que desea eliminar la fila de orden de cambio de estación?",
+          "ERROR": {
+              "DELETE": "Ocurrió un error al eliminar la orden de cambio de estación",
+              "SAVE": "Ocurrió un error al guardar la orden de cambio de estación"
+          },
+          "SUCCESS": {
+              "DELETE": "Orden de cambio de estación eliminada con éxito",
+              "SAVE": "Orden de cambio de estación guardada con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva orden de cambio de estación"
+              },
+              "DESCRIPTION": {
+                  "CHANGEOVER-STATION": "Nombre de la estación de cambio",
+                  "CHANGEOVER-STATION-TYPE": "Nombre del tipo de estación de cambio",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir el orden de cambio de todas las estaciones de la línea",
+                  "STATION": "Nombre de la estación",
+                  "STATION-TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "CHANGEOVER-STATION": "Estación de cambio",
+                  "CHANGEOVER-STATION-TYPE": "Tipo de estación de cambio",
+                  "ID": "Identificación",
+                  "OPTIONS": "Opciones",
+                  "STATION": "Estación",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay orden de cambio de estaciones para mostrar"
+          },
+          "TITLE": "Orden de cambio de estaciones"
+      },
+      "STATIONS-ORDER": {
+          "DELETE": "¿Está seguro de que desea eliminar la fila de orden de estaciones?",
+          "ERROR": {
+              "DELETE": "Ocurrió un error al eliminar el orden de las estaciones",
+              "SAVE": "Ocurrió un error al guardar el orden de las estaciones"
+          },
+          "SUCCESS": {
+              "DELETE": "El orden de las estaciones se eliminó con éxito",
+              "SAVE": "El orden de las estaciones se guardó con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Añadir nuevo orden de estaciones"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los procesos de la línea",
+                  "NEXT-STATION": "Estación que va después",
+                  "NEXT-STATION-TYPE": "Tipo de estación que sigue",
+                  "PREV-STATION": "Estación que va antes",
+                  "PREV-STATION-TYPE": "Tipo de estación que va antes"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "NEXT-STATION": "Siguiente estacion",
+                  "NEXT-STATION-TYPE": "Siguiente tipo de estación",
+                  "OPTIONS": "Opciones",
+                  "PREV-STATION": "Estación anterior",
+                  "PREV-STATION-TYPE": "Tipo de estación anterior"
+              },
+              "NO-DATA": "No hay orden de estaciones para mostrar"
+          },
+          "TITLE": "Orden de las estaciones"
+      },
+      "SUBBARCODES": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar los subcódigos de barras"
+          },
+          "SUCCESS": {
+              "SAVE": "Subcódigos de barras guardados con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo código de barras secundario"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción del componente",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir componentes que están vinculados a una carcasa en estaciones de montaje",
+                  "ENABLED": "Define si el componente está habilitado o no",
+                  "NAME": "Nombre del componente",
+                  "PLC-ORDER": "Posición de la matriz donde se envía la solicitud del componente",
+                  "REQUEST-TYPE": "Solicitud del componente",
+                  "STATION-TYPE": "Nombre del tipo de estación",
+                  "SUBBARCODE-TYPE": "Tipo de subcódigo de barras"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PLC-ORDER": "Orden de PLC",
+                  "REQUEST-TYPE": "Tipo de solicitud",
+                  "STATION-TYPE": "Tipo de estación",
+                  "SUBBARCODE-TYPE": "Tipo de código de barras secundario"
+              },
+              "NO-DATA": "No hay subcódigos de barras para mostrar"
+          },
+          "TITLE": "Códigos de barras secundarios"
+      },
+      "SUBSTATIONS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar las subestaciones"
+          },
+          "SUCCESS": {
+              "SAVE": "Subestaciones guardadas con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Añadir nueva subestación"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción de la subestación",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir subestaciones de una estación",
+                  "ENABLED": "Define si el componente está habilitado o no",
+                  "NAME": "Nombre de la subestación",
+                  "PLC-ORDER": "Orden de la subestación",
+                  "STATION-TYPE": "Nombre del tipo de estación"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLED": "Activado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones",
+                  "PLC-ORDER": "Orden de PLC",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "NO-DATA": "No hay subestaciones para mostrar"
+          },
+          "TITLE": "Subestaciones"
+      },
+      "UNITS": {
+          "ERROR": {
+              "SAVE": "Ocurrió un error al guardar la unidad"
+          },
+          "SUCCESS": {
+              "SAVE": "Unidad guardada con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nueva unidad"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripción de la unidad",
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todas las unidades de la línea",
+                  "ENABLE-STATUS": "Define si la unidad está habilitada o no",
+                  "NAME": "Nombre de la unidad"
+              },
+              "HEADER": {
+                  "DESC": "Descripción",
+                  "ENABLE-STATUS": "Habilitar estado",
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones"
+              },
+              "NO-DATA": "No hay unidades para mostrar"
+          },
+          "TITLE": "Unidades"
+      },
+      "VALUES-TYPE-ENUM-DEF": {
+          "DELETE": "¿Está seguro de que desea eliminar la fila de definición de enumeración de tipo de valor?",
+          "ERROR": {
+              "DELETE": "Ocurrió un error al eliminar la definición de enumeración del tipo de valor",
+              "SAVE": "Ocurrió un error al guardar el tipo de valor enum def"
+          },
+          "SUCCESS": {
+              "DELETE": "Definición de enumeración de tipo de valor eliminada correctamente",
+              "SAVE": "Tipo de valor enum def guardado con éxito"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo tipo de valor enum def"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los valores tipo enum def de la línea y sus valores",
+                  "NAME": "Valor tipo enumeración def nombre"
+              },
+              "HEADER": {
+                  "ID": "Identificación",
+                  "NAME": "Nombre",
+                  "OPTIONS": "Opciones"
+              },
+              "NO-DATA": "Sin valores, escriba enum def para mostrar"
+          },
+          "TITLE": "Valores tipo enumeración def"
+      },
+      "VALUES-TYPE-ENUM-DEF-VALUE": {
+          "DELETE": "¿Está seguro de que desea eliminar la fila de valor de enumeración del tipo de valor?",
+          "ERROR": {
+              "DELETE": "Se produjo un error al eliminar el valor de enumeración del tipo de valor",
+              "SAVE": "Se produjo un error al guardar el valor de enumeración del tipo de valor"
+          },
+          "SUCCESS": {
+              "DELETE": "Valor de enumeración del tipo de valor eliminado correctamente",
+              "SAVE": "Valor de enumeración del tipo de valor guardado correctamente"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Agregar nuevo valor de enumeración de tipo de valor"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Esta hoja se utiliza para definir todos los valores tipo valores de enumeración.",
+                  "INT": "Valor de tipo Int",
+                  "NAME": "Nombre de definición de enumeración",
+                  "STR": "Valor de tipo Str"
+              },
+              "HEADER": {
+                  "ID": "Identificación",
+                  "INT": "valor interno",
+                  "NAME": "Definición de enumeración",
+                  "OPTIONS": "Opciones",
+                  "STR": "valor de cadena"
+              },
+              "NO-DATA": "No hay valores, escriba el valor de enumeración para mostrar"
+          },
+          "TITLE": "Valores tipo valor de enumeración"
+      }
+  },
+  "CONNECTION-ERROR": {
+      "BUTTON": "Intentar de nuevo",
+      "MSG": "Error de conexión al servidor..."
+  },
+  "CT": {
+      "CHART": {
+          "PIE": {
+              "NAME": "Suma",
+              "SERIES-0": "Total dentro del tiempo",
+              "SERIES-1": "Total fuera de tiempo",
+              "SERIES-2": "Ninguno"
+          },
+          "PRODUCTION": {
+              "NAME": "Producción [pcs]",
+              "SERIES-0": "Tiempo de ciclo",
+              "SERIES-1": "Esperar inicio",
+              "SERIES-2": "Tiempo de máquina",
+              "SERIES-3": "Esperar finalización",
+              "SERIES-4": "Objetivo",
+              "TITLE": "Análisis de tiempo de ciclo"
+          }
+      },
+      "ERROR": {
+          "FETCH-CT": "Error obteniendo datos de tiempo de ciclo"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "¿Quiere restaurar los filtros originales?",
+          "OPTIONS": {
+              "FIRST": "Restaurar filtros originales antes del cambio de página",
+              "SECOND": "Mantener los filtros cambiados en la siguiente página"
+          },
+          "TITLE": "Filtros cambiados"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Buscar opciones de tiempo de ciclo"
+      },
+      "TABLE": {
+          "HEADER": {
+              "CYCLE-TIME": "Tiempo de ciclo",
+              "DEVIATION": "Desviación",
+              "GROUP": "Nombre de grupo",
+              "IN-TIME-COUNT": "Durante el ciclo",
+              "MACHINE-TIME": "Tiempo de máquina",
+              "OUT-TIME-COUNT": "Fora de cicle",
+              "TARGET": "Objetivo",
+              "TOTAL-COUNT": "Recuento total",
+              "WAIT-IN-TIME": "Esperar inicio",
+              "WAIT-OUT-TIME": "Esperar finalización"
+          },
+          "NO-DATA": "Sin datos de tiempo de ciclo que mostrar"
+      }
+  },
+  "DASHBOARD": {
+      "ACTION": {
+          "DOWNLOAD": {
+              "TITLE": "Haga clic para descargar datos o informe"
+          }
+      },
+      "BAR-CHART": {
+          "SUBTITLE": "Media: {{value}}",
+          "SUBTITLE-2": "Objetivo: {{value}}",
+          "TITLE": {
+              "LINE": "Tiempo Ciclo Línea"
+          }
+      },
+      "ERROR": {
+          "FETCH-BAR-CHART": "Error al obtener los datos del gráfico de barras",
+          "FETCH-BARCODE-LIST": "Error en obtener la lista de códigos de barras de la parte",
+          "FETCH-HISTORY": "Error en obtener los resultados del dashboard",
+          "FETCH-PIE-CHART": "Error en obtener los datos del gráfico de sectores"
+      },
+      "PIE-CHART": {
+          "SERIES-0": "Porcentaje",
+          "SUBTITLE": "Total {{value}}",
+          "TITLE": {
+              "LINE": "Rendimiento de la línea",
+              "STATION": "Rendimiento de la estación"
+          }
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CHANGE-FILTER-TYPE": "Cambiar el tipo de filtro",
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "BARCODE-DATA": "Mostrar datos de código de barras",
+              "PART-DATA": "Haga clic para mostrar los datos de la pieza",
+              "STATION-DATA": "Haga clic para mostrar los datos de la estación"
+          },
+          "HEADER": {
+              "BARCODE": "Código de barras",
+              "DATE-TIME": "Fecha y Hora",
+              "GLOBAL-RESULT": "Resultado global",
+              "MODEL": "Model",
+              "OPTION": "Opción",
+              "S-NO": "Num.",
+              "STATION": "Estación"
+          },
+          "INTERRUPTION-CAUSE": "Causa de la interrupción: {{value}}",
+          "NO-DATA": "No hay historial de producción que mostrar",
+          "RESULT-ERROR": "Error de resultado: {{value}}"
+      }
+  },
+  "DASHBOARD-PART": {
+      "ERROR": {
+          "FETCH-BARCODE-LIST": "Error obteniendo la lista de códigos de barras de piezas",
+          "FETCH-RESULT-LIST": "Error obteniendo los resultados de la pieza",
+          "WRONG-PART": "ID de parte inválida"
+      },
+      "INTERRUPTION-CAUSE": "Causa de la interrupción",
+      "MULTIBARCODE": {
+          "DESC": "Descripción",
+          "NAME": "Código de barras"
+      },
+      "TABLE": {
+          "HEADER": {
+              "HIGH-LIMIT": "Limite superior",
+              "LOGIC-RESULT": "Resultado lógico",
+              "LOW-LIMIT": "Límite inferior",
+              "PROCESS-VARIABLE": "Variable de proceso",
+              "RESULT": "Resultado",
+              "S-NO": "Num.",
+              "UNIT": "Unidad"
+          },
+          "NO-DATA": "No hay resultados que mostrar"
+      },
+      "TOOLBAR": {
+          "SHOW-BARCODE-DATA": "Haga clic para mostrar los datos del código de barras",
+          "SHOW-STATION-DATA": "Haga clic para mostrar los datos de la estación"
+      }
+  },
+  "DASHBOARD-STATION": {
+      "ACTION": {
+          "RESULT-TYPE": {
+              "ALL": "Haga clic para mostrar todos los resultados",
+              "PASS": "Haga clic para mostrar solo los resultados aprobados"
+          }
+      },
+      "CHART": {
+          "BOX": {
+              "NAME": "Box plot"
+          },
+          "BOX-PLOT-FOR-TIME-GROUPS": {
+              "SERIES-0": "Rango de columna",
+              "SERIES-1": "diagrama de caja",
+              "TITLE": "Diagrama de caja para grupos de tiempo",
+              "X-AXIS-0": "Grupo",
+              "Y-AXIS-0": "Rango"
+          },
+          "CYCLE-TIME": {
+              "NAME": "Análisis de tiempo de ciclo",
+              "TABLE": {
+                  "HEADER": {
+                      "F2F": "Floor to floor"
+                  }
+              }
+          },
+          "HISTOGRAM": {
+              "PLOTS-0": "Límite inferior",
+              "PLOTS-1": "Límite superior",
+              "PLOTS-2": "Media",
+              "SERIES-0": "Datos",
+              "SERIES-1": "Histograma",
+              "SERIES-2": "Gauss",
+              "TITLE": "Histograma",
+              "X-AXIS-0": "Histograma",
+              "X-AXIS-1": "Datos",
+              "Y-AXIS-0": "Datos",
+              "Y-AXIS-1": "Histograma",
+              "Y-AXIS-2": "Campana de Gauss"
+          },
+          "LAST-50": {
+              "SERIES-0": "Resultado",
+              "SERIES-1": "Limite bajo",
+              "SERIES-2": "Limite alto"
+          },
+          "PARETO": {
+              "SERIES-0": "Recuento total",
+              "TITLE": "Gráfico de pareto de piezas fallidas"
+          },
+          "PROCESS-VARIABLE": {
+              "SERIES-0": "Valor del resultado",
+              "SERIES-1": "Límite inferior",
+              "SERIES-2": "Límite superior",
+              "SERIES-3": "Límite de control inferior",
+              "SERIES-4": "Límite de control superior",
+              "SERIES-5": "Media móvil ({{value}})",
+              "TITLE": "Gráfico de variable de proceso (nombre: {{name}}, unidad: {{unit}})"
+          },
+          "STATISTIC-VARIABLE": {
+              "SERIES-0": "Valor del resultado",
+              "SERIES-1": "Valor promedio",
+              "SERIES-2": "-3σ",
+              "SERIES-3": "-2σ",
+              "SERIES-4": "-1σ",
+              "SERIES-5": "1σ",
+              "SERIES-6": "2σ",
+              "SERIES-7": "3σ",
+              "TITLE": "Gráfico estadístico del proceso (nombre: {{name}}, unidad: {{unit}})"
+          },
+          "VIOLIN": {
+              "NAME": "Gráfico de violín"
+          }
+      },
+      "DIALOG": {
+          "MOVING-AVERAGE": {
+              "BUTTON": {
+                  "NO": "Cerca",
+                  "YES": "Cambio"
+              },
+              "TITLE": "Media móvil"
+          }
+      },
+      "ERROR": {
+          "FETCH-PARETO-DATA": "Error obteniendo los datos de pareto",
+          "FETCH-RESULTS-DEF": "Se ha producido un error en obtener la lista de definición de resultados",
+          "FETCH-SEQUENCE-DATA": "Error al obtener los tiempos de las secuencias",
+          "FETCH-STATION-RESULTS": "Se ha producido un error al obtener los datos del resultado de la estación",
+          "WRONG-STATION": "El identificador de la estación no es válido!"
+      },
+      "SCREEN": {
+          "STATION-CYCLE-TIME": "Tiempo de ciclo de secuencia",
+          "STATION-DATA": "Datos de la estación",
+          "STATION-DATA-GROUP": "Datos de la estación agrupados",
+          "STATION-PARETO": "Pareto de la estación",
+          "STATION-STATISTIC": "Estadística de la estación"
+      },
+      "SEQUENCE": {
+          "TABLE": {
+              "AVG-TIME": "Tiempo medio",
+              "MAX-TIME": "Tiempo máximo",
+              "MED-TIME": "Mediana",
+              "MIN-TIME": "Tiempo mínimo",
+              "S-NO": "#",
+              "STEP-NAME": "Nombres de pasos"
+          }
+      },
+      "STATISTIC": {
+          "CG": "Cg",
+          "CGK": "Cgk",
+          "CP": "Cp",
+          "CPK": "Cpk",
+          "FIRST-QUARTILE": "1er cuartil",
+          "HIGH-CONTROL-LIMIT": "Límite de control alto",
+          "LOW-CONTROL-LIMIT": "Límite de control bajo",
+          "MAX": "Máximo",
+          "MEAN": "Valor medio",
+          "MEDIAN": "Valor madiano",
+          "MIN": "Mínimo",
+          "NUMBER-OF-SAMPLES": "Número de muestras",
+          "STD-DEV": "Desviación Estándar",
+          "THIRD-QUARTILE": "3er cuartil",
+          "TITLE": "Datos estadísticos"
+      },
+      "TABLE": {
+          "HEADER": {
+              "LAST-50-CHART": "Últimos 50 [gráfico]",
+              "LAST-50-PERCENTAGE": "Últimos 50 [%]",
+              "LAST-50-RESULTS": "Últimos 50 [P/F]",
+              "PARAMETER": "Parámetro",
+              "S-NO": "Num."
+          },
+          "NO-DATA": "No hay resultados que mostrar"
+      }
+  },
+  "DIALOG": {
+      "CONFIRM": {
+          "BUTTON-NO": "No",
+          "BUTTON-YES": "Sí",
+          "MESSAGE": "Confirmar última operación",
+          "TITLE": "Confirmación de la operación"
+      },
+      "ERROR": {
+          "BUTTON": "Confirmar",
+          "MESSAGE": "Se ha producido un error al comunicarse con la base de datos!",
+          "TITLE": "Error de operación"
+      },
+      "MULTI-DECISION": {
+          "BUTTON-FIRST": "No",
+          "BUTTON-SECOND": "Puede",
+          "BUTTON-THIRD": "Si",
+          "MESSAGE": "Debe seleccionar su decisión",
+          "TITLE": "Seleccione el paso siguiente"
+      },
+      "SUCCESS": {
+          "BUTTON": "OK",
+          "MESSAGE": "Comunicación establecida con éxito con la base de datos!",
+          "TITLE": "Operación realizada correctamente"
+      },
+      "WAITING": {
+          "MESSAGE": "Conectando con la base de datos...",
+          "TITLE": "Espere, por favor"
+      }
+  },
+  "DOWNTIME": {
+      "CHART": {
+          "COUNT-GRAPH": {
+              "SERIES-0": "Recuento total",
+              "TITLE": "Gráfico de pareto de recuento de ocurrencias de tiempo de inactividad"
+          },
+          "DURATION-GRAPH": {
+              "SERIES-0": "Tiempo de duración total",
+              "TITLE": "Gráfico de pareto de duración de tiempos de inactividad"
+          }
+      },
+      "ERROR": {
+          "FETCH-DOWNTIMES": "Error en obtener el historial de tiempo de inactividad"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancelar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "SELECT-SCREEN": {
+          "SCREEN": {
+              "DATA": "Pantalla de datos",
+              "PARETO-COUNT": "Gráfico de Pareto por recuento",
+              "PARETO-DURATION-TIME": "Gráfico de Pareto por tiempo de duración"
+          },
+          "TITLE": "Seleccione la pantalla"
+      },
+      "TABLE": {
+          "DESC": "Descripción:",
+          "HEADER": {
+              "DOWNTIME-ACTIVE": "Activo",
+              "DOWNTIME-DURATION": "Duración",
+              "DOWNTIME-INACTIVE": "Inactivo",
+              "DOWNTIME-NAME": "Nombre del tiempo de inactividad",
+              "MODEL": "Modelo",
+              "PLANNED": "Planificado",
+              "SOURCE": "Fuente",
+              "STATION": "Estación"
+          },
+          "NO-DATA": "No hay tiempo de inactividad que mostrar"
+      }
+  },
+  "EXPORT-DATA": {
+      "ERROR": {
+          "BAD-EXCEL-TEMPLATE": "Debe seleccionar la plantilla de Excel",
+          "BAD-EXPORT-FILE-TYPE": "Debe seleccionar el tipo de archivo de exportación",
+          "BAD-REPORT-TYPE": "Debe seleccionar el tipo de informe",
+          "EXPORT-CSV": "Ocurrió un error al generar el archivo CSV",
+          "EXPORT-CSV-NO-DATA": "No hay datos para exportar en el tiempo seleccionado",
+          "EXPORT-EXCEL": "Ocurrió un error al generar el archivo de Excel",
+          "EXPORT-REPORT": "Se produjo un error al generar el archivo de informe",
+          "GENERATE-FILE": "Ocurrió un error al exportar datos",
+          "UNDEFINED-ACTION": "Tipo de datos de exportación no definido"
+      },
+      "SECTION": {
+          "EXPORT-DATA-CONFIGURATION": {
+              "BUTTON": {
+                  "NEXT": "Exportar datos",
+                  "PREV": "Atrás"
+              },
+              "INPUT": {
+                  "EXCEL-TEMPLATE": {
+                      "DESC": "Descripción de la plantilla: {{value}}",
+                      "ERROR": "Elija una plantilla de excel",
+                      "NAME": "Seleccionar plantilla de archivo de excel",
+                      "NO-DATA": "--- Sin plantillas de excel ---",
+                      "SELECT": "--- Seleccionar plantilla de excel ---"
+                  },
+                  "EXPORT-FILE-TYPE": {
+                      "ERROR": "Elija un tipo de archivo de exportación",
+                      "NAME": "Seleccione el tipo de archivo de exportación",
+                      "SELECT": "--- Seleccione el tipo de archivo de exportación ---",
+                      "TYPE-CSV": "CSV",
+                      "TYPE-EXCEL": "Excel",
+                      "TYPE-PDF": "PDF"
+                  },
+                  "REPORT-TEMPLATE": {
+                      "DESC": "Descripción de la plantilla: {{value}}",
+                      "ERROR": "Elija una plantilla de informe",
+                      "NAME": "Seleccionar plantilla de informe",
+                      "NO-DATA": "--- No hay plantillas de informes ---",
+                      "SELECT": "--- Seleccionar plantilla de informe ---"
+                  }
+              },
+              "TITLE": "Exportar configuración de datos"
+          },
+          "SETTING-FILTERS": {
+              "ADVANCED-FILTERS": {
+                  "MSG": "(Información importante: ¡los filtros avanzados pueden no funcionar para algunos informes!)"
+              },
+              "BUTTON": {
+                  "CHANGE-FILTER-TYPE": "Cambiar tipo de filtro",
+                  "NEXT": "Próximo"
+              },
+              "TITLE": "Configuración de filtros"
+          }
+      },
+      "STEP": {
+          "EXPORT-DATA-CONFIGURATION": "Exportar configuración de datos",
+          "SETTING-FILTERS": "Configuración de filtros"
+      },
+      "WAITING": {
+          "CLOSE": "Ocultar cuadro de diálogo",
+          "MSG": "Generando archivo en progreso...<br/>Espere o cierre el cuadro de diálogo de espera y cuando el archivo ya esté, se descargará automáticamente"
+      }
+  },
+  "FAULT": {
+      "CHART": {
+          "COUNT-GRAPH": {
+              "SERIES-0": "Recuento total",
+              "TITLE": "Gráfico de Pareto de recuento de fallos"
+          },
+          "DURATION-GRAPH": {
+              "SERIES-0": "Tiempo de duración total",
+              "TITLE": "Gráfico de Pareto de duración de fallos"
+          }
+      },
+      "ERROR": {
+          "FETCH-FAULTS": "Se ha producido un error al obtener el historial de errores"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancelar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "SELECT-SCREEN": {
+          "SCREEN": {
+              "DATA": "Pantalla de datos",
+              "PARETO-COUNT": "Gráfico de Pareto por recuento",
+              "PARETO-DURATION-TIME": "Gráfico de Pareto por tiempo de duración"
+          },
+          "TITLE": "Seleccione la pantalla"
+      },
+      "TABLE": {
+          "DESC": "Descripción:",
+          "HEADER": {
+              "FAULT-ACTIVE": "Activo",
+              "FAULT-DURATION": "Duración",
+              "FAULT-INACTIVE": "Inactivo",
+              "FAULT-NAME": "Nombre de falla",
+              "FAULT-NUMBER": "Número de fallo",
+              "MODEL": "Modelo",
+              "SOURCE": "Fuente",
+              "STATION": "Estación"
+          },
+          "NO-DATA": "No hay ningún error que mostrar"
+      }
+  },
+  "FILTER-BOX": {
+      "ALERT-TYPE": {
+          "NAME-LM": "Tipo de alerta",
+          "NO-DATA": "--- Sin tipo de alerta ---"
+      },
+      "BARCODE": {
+          "CLEAR": "Borrar",
+          "NAME-LP": "Código de barras"
+      },
+      "DATE-FROM": {
+          "NAME": "Fecha de inicio"
+      },
+      "DATE-TO": {
+          "NAME": "Fecha de finalización"
+      },
+      "DOWNTIME": {
+          "NAME-LM": "Tiempo de inactividad",
+          "NAME-LP": "Tiempo de inactividad",
+          "NO-DATA": "--- Sin tiempo de inactividad ---"
+      },
+      "FAULT": {
+          "NAME-LM": "Fallos",
+          "NAME-LP": "Fallo",
+          "NO-DATA": "--- Sin fallos ---"
+      },
+      "FILTER-DATE-TYPE": {
+          "NAME-LP": "Tipo de fecha para filtrar",
+          "NO-DATA": "--- Sin tipo fecha para filtrar ---"
+      },
+      "FILTER-SCHEMA": {
+          "ADD": "Agregar nuevo esquema de filtros",
+          "APPLY": "Aplicar el esquema de filtros seleccionado",
+          "DELETE": "Eliminar el esquema de filtros seleccionado",
+          "DIALOG": {
+              "ADD": {
+                  "BUTTON": {
+                      "NO": "Cancelar",
+                      "YES": "Guardar"
+                  },
+                  "ERROR": {
+                      "ADD": "Error al agregar el esquema de filtro",
+                      "FILTERS": "Error en la entrada de los filtros"
+                  },
+                  "SUCCESS": "¡Esquema de filtro agregado correctamente!",
+                  "TABLE": {
+                      "INPUT": {
+                          "NAME": {
+                              "ERROR-REQUIRED": "¡Debe rellenar el nombre!",
+                              "NAME": "Nombre"
+                          },
+                          "PUBLIC": {
+                              "ERROR-REQUIRED": "¡Debe seleccionar el modo del esquema de filtros!",
+                              "NAME": "Modo de esquema de filtros"
+                          }
+                      }
+                  },
+                  "TITLE": "Agregar esquema de filtro"
+              },
+              "DELETE": {
+                  "ERROR": {
+                      "DELETE": "Error al eliminar el esquema del filtro"
+                  },
+                  "MSG": "¿Está seguro que desea eliminar el esquema de filtro: {{value}}?",
+                  "SUCCESS": {
+                      "DELETE": "¡El esquema de filtro se ha eliminado correctamente!"
+                  }
+              },
+              "EDIT": {
+                  "ERROR": "Error al editar el esquema de filtro",
+                  "MSG": "¿Está seguro que desea actualizar el esquema del filtro: {{value}}?",
+                  "SUCCESS": "¡El esquema del filtro ha sido editado correctamente!",
+                  "TITLE": "Editar el esquema del filtro"
+              }
+          },
+          "NAME": {
+              "NORMAL": "{{value}}",
+              "PUBLIC": "[COMPARTIR] {{value}}"
+          },
+          "NAME-LP": "Esquema del filtro",
+          "NO-DATA": "--- No hay esquemas guardados ---",
+          "NO-SELECT": "--- Seleccione el esquema de filtro ---",
+          "UPDATE": "Actualizr el esquema del filtro seleccionado"
+      },
+      "FILTER-TYPE": {
+          "NAME-LP": "Tipo de filtro",
+          "NO-DATA": "--- Sin tipos de filto ---"
+      },
+      "GLOBAL-RESULT": {
+          "NAME-LM": "Resultados globales",
+          "NO-DATA": "--- No hay resultados globales ---"
+      },
+      "MODEL": {
+          "NAME-LM": "Modelos",
+          "NO-DATA": "--- Sin modelos ---"
+      },
+      "PRODUCTION-PLAN": {
+          "NAME-LM": "Estados del plan de producción",
+          "NAME-LP": "Estado del plan de producción",
+          "NO-DATA": "--- Sin estados del plan de producción ---"
+      },
+      "RESULT-DEF": {
+          "NAME-LM": "Definiciones de resultados",
+          "NAME-LP": "Definición de resultado",
+          "NO-DATA": "--- Sin definiciones de resultados ---"
+      },
+      "SHIFT": {
+          "NAME-LM": "Turnos",
+          "NAME-LP": "Turno",
+          "NO-DATA": "--- Sin turnos ---"
+      },
+      "STATION": {
+          "NAME-LM": "Estaciones",
+          "NAME-LP": "Estación",
+          "NO-DATA": "--- Sin estaciones ---"
+      },
+      "STATION-TYPE": {
+          "NAME-LM": "Tipos de estaciones",
+          "NAME-LP": "Tipo de estacion",
+          "NO-DATA": "--- Sin tipos de estaciones ---"
+      },
+      "DEVICE": {
+        "NAME-LM": "Dispositivos",
+        "NAME-LP": "Dispositivo",
+        "NO-DATA": "--- Sin dispositivos ---"
+      }
+  },
+  "FTQ": {
+      "CHART": {
+          "PIE": {
+              "NAME": "Suma",
+              "SERIES-0": "Total OK",
+              "SERIES-1": "Total NOK",
+              "SERIES-2": "Ninguno"
+          },
+          "PRODUCTION": {
+              "NAME": "Producción [pcs]",
+              "SERIES-0": "NOK",
+              "SERIES-1": "OK",
+              "SERIES-2": "Total",
+              "SERIES-3": "Objetivo",
+              "TITLE": "Análisis FTQ"
+          }
+      },
+      "ERROR": {
+          "FETCH-FTQ": "Error al obtener datos FTQ"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "¿Quieres restaurar los filtros originales?",
+          "OPTIONS": {
+              "FIRST": "Restaurar filtros originales antes del cambio de página",
+              "SECOND": "Mantenga los filtros modificados en la página siguiente"
+          },
+          "TITLE": "Los filtros han cambiado"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda FTQ",
+          "TITLE_TO_ENERGY": "Opciones de búsqueda de Energia"
+      },
+      "TABLE": {
+          "HEADER": {
+              "DEVIATION": "Desviación",
+              "FTQ": "FTQ [%]",
+              "GROUP": "Nombre del grupo",
+              "PARTS-NOK": "Piezas NOK",
+              "PARTS-OK": "Piezas OK",
+              "PARTS-TOTAL": "Total de piezas",
+              "TARGET": "Objetivo"
+          },
+          "NO-DATA": "No hay datos FTQ para mostrar"
+      }
+  },
+  "GAGE-RR": {
+      "BARCODE": {
+          "BUTTON": {
+              "NEXT": "Próximo",
+              "PREV": "Atrás"
+          },
+          "ERROR": {
+              "BARCODES-COUNT": "¡En el tiempo seleccionado no hay códigos de barras! \n¡Cambie la hora y vuelva a intentarlo!",
+              "FETCH-BARCODES": "Error durante la obtención de códigos de barras"
+          },
+          "INPUT": {
+              "BARCODE": {
+                  "LABEL": "{{barcode}} (Cantidad: {{quantity}})"
+              }
+          },
+          "TITLE": "Seleccionar códigos de barras para el cálculo ({{value}} / 10)"
+      },
+      "CALCULATION": {
+          "BUTTON": {
+              "DISABLE": "x",
+              "ENABLE": "+",
+              "GENERATE-PDF": "Generar PDF",
+              "SAVE": "Guardar"
+          },
+          "ERROR": {
+              "FETCH-CALCULATION": "Error al obtener el cálculo",
+              "FETCH-CALCULATION-DATA": "Error durante la obtención de datos de cálculo"
+          },
+          "RAW-TABLE": {
+              "FOOTER": {
+                  "PART-AVG": "Promedio pieza"
+              },
+              "HEADER": {
+                  "GROUP": "Grupo",
+                  "TRIAL": "Prueba"
+              },
+              "ROW": {
+                  "AVERAGE": "Promedio",
+                  "RANGE": "Rango"
+              }
+          },
+          "TAB": {
+              "CHARTS": "Gráficos",
+              "PDF-PREVIEW": "Vista previa del PDF",
+              "RAW-DATA": "Datos brutos"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "GAGE-RR": "Gage R&R",
+                  "HIGH-LIMIT": "HL",
+                  "LOW-LIMIT": "LL",
+                  "LP": "#",
+                  "PAGE": "Página",
+                  "RESULT-NAME": "Nombre del resultado",
+                  "UNIT": "Unidad"
+              },
+              "NO-DATA": "Sin cálculo para mostrar"
+          }
+      },
+      "CHART": {
+          "COMPONENTS-OF-VARIATION": {
+              "SERIES-0": "Contribución",
+              "SERIES-1": "Estudio de variación",
+              "SERIES-2": "Tolerancia",
+              "TITLE": "Componentes e variación [%]"
+          },
+          "PART-GROUP-INTERACTION": {
+              "SERIES-0": "Promedio ({{group}})",
+              "SERIES-1": "{{group}}",
+              "TITLE": "Pieza * grupo interacción [{{unitName}}]"
+          },
+          "RANGE-CHART-BY-GROUP": {
+              "SERIES-0": "Promedio",
+              "SERIES-1": "Promedio",
+              "SERIES-2": "Max",
+              "TITLE": "Gráfico de rango por grupo [{{unitName}}]"
+          },
+          "RESPONSE-BY-GROUP": {
+              "SERIES-0": "Promedio",
+              "SERIES-1": "Nube de Puntos",
+              "TITLE": "Respuesta por grupo [{{unitName}}]"
+          },
+          "RESPONSE-BY-PART": {
+              "SERIES-0": "Promedio",
+              "SERIES-1": "Nube de Puntos",
+              "TITLE": "Respuesta por pieza [{{unitName}}]"
+          },
+          "TIME-DIFFERENCE-BETWEEN-TESTS": {
+              "TITLE": "Diferencia de tiempos entre testos [min]"
+          },
+          "TREND-CHART-BY-PART": {
+              "TITLE": "Gràfico de tendencia por pieza [{{unitName}}]"
+          },
+          "XBAR-CHART-BY-GROUP": {
+              "SERIES-0": "Promedio",
+              "SERIES-1": "Min",
+              "SERIES-2": "Promedio",
+              "SERIES-3": "Max",
+              "TITLE": "Gráfico de barras por grupo [{{unitName}}]"
+          }
+      },
+      "CONFIG-BARCODE": {
+          "BUTTON": {
+              "CLEAR-ALL": "Limpiar todo",
+              "NEXT": "Calcular",
+              "NO-GROUP-FOR-BARCODE": "Establezca \"Sin grupo\" para todos los elementos de esta columna",
+              "PREV": "Atrás",
+              "SHOW-PART-DATA": "Mostrar datos de la pieza"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "¡Debes rellenar todos los campos obligatorios!",
+              "FETCH-PART-DATES": "Error al recuperar las fechas de las piezas"
+          },
+          "INFO": {
+              "DEFAULT-GROUP-NAME": "--- Ninguno grupo {{groupId}} ---",
+              "GROUP-COUNT": "Grupo {{groupId}} ({{groupName}}): {{count}}"
+          },
+          "INPUT": {
+              "GROUP": {
+                  "NO-SELECT": "--- Sin grupo ---",
+                  "NONE": "--- Ningun grupo {{groupId}} ---"
+              }
+          },
+          "TITLE": "Seleccionar grupos para códigos de barras",
+          "TOOLTIP": {
+              "PART-INFO": "Estación: {{stationName}}\nResultado global: {{globalResult}}"
+          }
+      },
+      "CONFIGURATION": {
+          "BUTTON": {
+              "NEXT": "Siguiente",
+              "PREV": "Atrás"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "¡Debes rellenar todos los campos obligatorios!"
+          },
+          "INPUT": {
+              "END-DATETIME": {
+                  "LABEL": "Fecha final"
+              },
+              "MODEL": {
+                  "LABEL": "Modelo",
+                  "NO-DATA": "--- Sin modelos ---"
+              },
+              "START-DATETIME": {
+                  "LABEL": "Fecha de inicio"
+              },
+              "STATION-TYPE": {
+                  "LABEL": "Tipo de estacion",
+                  "NO-DATA": "--- Sin tipos de estaciones ---"
+              }
+          },
+          "TITLE": "Configuración"
+      },
+      "DIALOG": {
+          "EDIT-LIMIT": {
+              "BUTTON": {
+                  "NO": "Cerrar",
+                  "RESTORE-PRODUCTION": "Restaurar el límite de producción",
+                  "RESTORE-TEMPLATE": "Restaurar el límite de la plantilla",
+                  "YES": "Guardar"
+              },
+              "INPUT": {
+                  "HIGH-LIMIT": {
+                      "LABEL": "Limite alto"
+                  },
+                  "LOW-LIMIT": {
+                      "LABEL": "Limite bajo"
+                  },
+                  "NAME": {
+                      "LABEL": "Nombre"
+                  }
+              },
+              "TITLE": "Cambiar los límites"
+          },
+          "SAVE": {
+              "BUTTON": {
+                  "BACK-TO-TEMPLATE": "Volver para guardar la plantilla",
+                  "CANCEL": "Cancelar",
+                  "NEW-GAGE-RR": "Nuevo",
+                  "NEW-TEMPLATE": "Nuevo",
+                  "SAVE-GAGE-RR": "Guardar Gage R&R",
+                  "SAVE-TEMPLATE": "Guardar plantilla",
+                  "SKIP-TEMPLATE": "Omitir guardar plantilla"
+              },
+              "DESCRIPTION": {
+                  "GAGE-RR": "En Gage-RR se guarda la lista de testos con el orden de los testos y la plantilla utilizada",
+                  "TEMPLATE": "En la plantilla se guarda la lista de resultados y los valores de los límites cambiados manualmente"
+              },
+              "ERROR": {
+                  "ADD-CALCULATION": "Error al agregar el cálculo",
+                  "ADD-TEMPLATE": "Error al agregar la plantilla de cálculo",
+                  "EDIT-CALCULATION": "Error al modificar el cálculo",
+                  "EDIT-TEMPLATE": "Error al modificar la plantilla de cálculo"
+              },
+              "INPUT": {
+                  "CALCULATION-DESC": {
+                      "LABEL": "Nombre del cálculo"
+                  },
+                  "TEMPLATE-DESC": {
+                      "LABEL": "Descripción de la plantilla"
+                  },
+                  "TEMPLATE-NAME": {
+                      "LABEL": "Nombre de la plantilla"
+                  },
+                  "TEMPLATE-STATUS": {
+                      "LABEL": "Estado de la plantilla"
+                  }
+              },
+              "SECTION": {
+                  "SAVE-GAGE-RR": "Guardar gage R&R",
+                  "SAVE-TEMPLATE": "Guardar plantilla"
+              },
+              "SUCCESS": {
+                  "ADD-CALCULATION": "Cálculo agregado con éxito",
+                  "EDIT-CALCULATION": "Cálculo modificado con éxito"
+              },
+              "TITLE": "Guardar datos"
+          },
+          "SELECT-REPORT-TYPE": {
+              "BUTTON": {
+                  "CLOSE": "Cancelar",
+                  "SAVE": "Generar"
+              },
+              "INPUT": {
+                  "REPORT-TYPE": {
+                      "NAME": "Seleccionar tipo de informe",
+                      "OPTION": {
+                          "EXTENDED": "Completo",
+                          "PRIMARY": "Corto"
+                      }
+                  }
+              },
+              "TITLE": "Tipo de informe"
+          }
+      },
+      "ERROR": {
+          "BAD-HISTORY-ID": "El historial seleccionado tiene una ID incorrecta",
+          "DIFFERENT-NAMES": "¡Los grupos deben tener nombres diferentes!",
+          "ONE-GROUP-REQUIRED": "¡Debes seleccionar uno o más grupos!"
+      },
+      "GROUP": {
+          "BUTTON": {
+              "NEXT": "Siguiente",
+              "PREV": "Atrás"
+          },
+          "INPUT": {
+              "GROUP": {
+                  "LABEL": "Nombre del grupo {{groupNumber}}",
+                  "OPTIONAL": " (Opcional)"
+              }
+          },
+          "TITLE": "Nombre de grupos"
+      },
+      "HISTORY": {
+          "BUTTON": {
+              "NEXT": "Nuevo gage R&R"
+          },
+          "DIALOG": {
+              "DELETE": {
+                  "ERROR": "Error al borrar el cálculo R&R",
+                  "MSG": "¿Está seguro de que desea eliminar el cálculo: {{value}}?",
+                  "SUCCESS": "Gage R&R eliminado correctamente"
+              }
+          },
+          "ERROR": {
+              "FETCH-CALCULATION-DATA": "Error al obtener los datos de gage R&R",
+              "FETCH-CALCULATION-HISTORY": "Error al obtener el histórico de cálculos de gage R&R",
+              "MANY-GROUPS": "Demasiados grupos. \nEl número máximo de grupos es 3",
+              "WRONG-RESULT-DEF-ID": "El resultado seleccionado tiene mal: ID de definición de resultado"
+          },
+          "FILTERS": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Búsqueda"
+              },
+              "CLEAN-FILTERS": "Eliminar los Filtros",
+              "SEARCH-OPTIONS": "Opciones de búsqueda"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "DELETE": "Borrar",
+                  "LOAD": "Carga"
+              },
+              "HEADER": {
+                  "DESCRIPTION": "Descripción",
+                  "END-DATETIME": "Fecha final",
+                  "MODEL": "Modelo",
+                  "OPTION": "Opción",
+                  "SAVE-DATETIME": "Guardar la fecha",
+                  "START-DATETIME": "Fecha de inicio",
+                  "STATION-TYPE": "Tipo de estacion",
+                  "TEMPLATE": "Plantilla"
+              },
+              "NO-DATA": "No hay históricos guardados para mostrar"
+          },
+          "TITLE": "Histórico"
+      },
+      "PDF": {
+          "FOOTER": {
+              "PAGE": "Página {{page}} de {{pages}}"
+          },
+          "GAGE-DATA": {
+              "STATISTIC-TABLE": {
+                  "GENERATED-DATE": "Fecha de los cálculos"
+              }
+          },
+          "GLOBAL-DATA": {
+              "BARCODE-TABLE": {
+                  "HEADER": {
+                      "BARCODE": "Código de barras",
+                      "ID": "ID",
+                      "TITLE": {
+                          "BARCODE": "Datos de código de barras",
+                          "TRIALS": "Ensayos"
+                      }
+                  }
+              },
+              "GROUP-TABLE": {
+                  "HEADER": {
+                      "BARCODE": "Grupo",
+                      "ID": "IDENTIFICACIÓN",
+                      "TITLE": {
+                          "GROUP": "Datos de grupo"
+                      }
+                  }
+              },
+              "TITLE": "Datos globales"
+          },
+          "MAIN-PAGE": {
+              "COPYRIGHT": "© 2020 - {{currentYear}}",
+              "TABLE": {
+                  "GENERATED-BY": "Generado por",
+                  "GENERATED-DATE": "Fecha de los cálculos",
+                  "MODEL": "Modelo",
+                  "STATION": "Estación"
+              },
+              "TITLE": "Medidor R"
+          },
+          "MESSAGE": {
+              "GENERATE": "Generando archivo de informe PDF...",
+              "GENERATE-PAGE": "Generando página de resultados {{page}} de {{pages}}...",
+              "INFORMATION-PAGES": "Generando páginas de información...",
+              "LOAD-DATA": "Cargando datos faltantes...",
+              "PREPARE-FILE": "Preparando archivo pdf...",
+              "SAVE-FILE": "Guardando archivo..."
+          },
+          "RESULT-TABLE": {
+              "LIMIT": {
+                  "BAD": "[VALUE] >= {{fail}}",
+                  "GOOD": "[VALUE] < {{warning}}",
+                  "WARNING": "[VALUE] >= {{warning}} AND [VALUE] < {{fail}}"
+              },
+              "TITLE": "Tabla de resultados ({{number}} de {{count}})"
+          }
+      },
+      "STEP": {
+          "BARCODE": "Códigos de barras",
+          "CALCULATION": "Cálculos",
+          "CONFIG-BARCODE": "Configurar códigos de barras",
+          "CONFIGURATION": "Configuración",
+          "GROUP": "Grupos",
+          "HISTORY": "Históricos",
+          "TEMPLATE": "Plantilla"
+      },
+      "TEMPLATE": {
+          "BUTTON": {
+              "NEXT": "Siguiente",
+              "PREV": "Atrás"
+          },
+          "ERROR": {
+              "FETCH-TEMPLATES": "Error al recuperar plantilla del Gage R&R"
+          },
+          "INPUT": {
+              "DESCRIPTION": {
+                  "LABEL": "Descripción:"
+              },
+              "TEMPLATE": {
+                  "LABEL": "Plantilla",
+                  "NO-DATA": "--- Sin plantillas ---",
+                  "NO-SELECT": "--- Plantilla sin uso ---"
+              }
+          },
+          "TITLE": "Seleccionar plantilla"
+      }
+  },
+  "GENERAL": {
+      "BOOL-STATE": {
+          "FALSE": "Falso",
+          "TRUE": "Cierto"
+      },
+      "CLEAN-FILTERS": {
+          "MSG": "¿Quieres filtros limpios?",
+          "TITLE": "Filtros activos"
+      },
+      "DECISION": {
+          "NO": "No",
+          "YES": "Sí"
+      },
+      "ENABLE": {
+          "NO": "Inhabilitar",
+          "YES": "Habilitar"
+      },
+      "ENABLE-STATE": {
+          "DISABLE": "Inactivo",
+          "ENABLE": "Activo"
+      },
+      "LOADING-DATA": "Cargando datos...",
+      "LOADING-DATA-COUNT": "Cargando datos... (Cargado: {{value}} / {{total}} elementos)",
+      "LOCK": {
+          "NO": "Desbloqueado",
+          "YES": "Bloqueado"
+      },
+      "MAIN-PAGE": "Ir a la página principal",
+      "MANY-DATA": {
+          "MSG": "¿Quieres seguir cargando datos?",
+          "TITLE": "muchos datos"
+      },
+      "REFRESH-BACKEND-DATA": "Actualizando datos de back-end...",
+      "SELECT-INPUT": {
+          "SEARCH": "Búsqueda",
+          "SELECT-UNSELECT-ALL": "Seleccionar/Deseleccionar todo"
+      },
+      "SHARED-STATE": {
+          "NORMAL": "Normal",
+          "SHARED": "Publico"
+      }
+  },
+  "GLOBAL-SERVICE": {
+      "ADVANCED-FILTERS-NOT-SUPPORT": {
+          "DESC": "¡Esta sección no admite filtros avanzados! \nLos filtros cambiaron automáticamente a filtros normales",
+          "NAME": "Los filtros avanzados no son compatibles"
+      },
+      "ERROR": {
+          "FETCH-APP-DATA": "Error al obtener los datos de la aplicación",
+          "FETCH-FILTER-SCHEMA": "Error al obtener el esquema de filtros"
+      }
+  },
+  "HISTORY": {
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "TABLE": {
+          "HEADERS": {
+              "APP-ID": "identificación de la aplicación",
+              "APP-STARTED": "Aplicación iniciada",
+              "AUTO-RUNNING": "Funcionamiento automático",
+              "BARCODE-NAME": "Código de barras",
+              "CHECKSUM": "Checksum",
+              "COMPONENTS": "Componentes",
+              "CONTROL-LOGICS": "Bits de control",
+              "CYCLE-ID": "Id de ciclo",
+              "DATE-TIME": "Fecha & Tiempo",
+              "ERROR-CODE": "Código de error",
+              "ERROR-MSG": "Mensaje de error",
+              "GLOBAL-RESULT": "Resultado global",
+              "HIGH-LIMITS": "Límites altos",
+              "HISTORY-ID": "Id",
+              "INTERRUPTION-CAUSE": "Causa de interrupción",
+              "IP": "IP",
+              "LOG-LEVEL": "Nivel de registro",
+              "LOG-MESSAGE": "Mensaje de registro",
+              "LOW-LIMITS": "Límites bajos",
+              "MODEL-ID": "ID de modelo",
+              "MODEL-NUMBER": "Número de modelo",
+              "MODEL-VERSION": "Versión del modelo",
+              "MODEL-VERSIONS": "Versiones del modelo",
+              "OEE-PARAMS": "Parámetros",
+              "OEE-TABLE": "Tabla",
+              "PORT": "Puerto",
+              "PROCESS-STATUS": "Estado del proceso",
+              "REPEAT-ATTEMPTS": "Repetir intentos",
+              "REQUEST": "Solicitud",
+              "RESPONSE": "Respuesta",
+              "RESULTS": "Resultados",
+              "REWORK-BITS": "Bits de retrabajo",
+              "STATION-NAME": "Estación",
+              "STRING-RESULTS": "Resultados de strings",
+              "TIME-EXECUTION": "Ejecución del tiempo [ms]",
+              "TYPE": "Tipo"
+          }
+      },
+      "TABS": {
+          "APP": {
+              "ERROR": {
+                  "FETCH": "Se produjo un error al obtener el historial de la aplicación"
+              },
+              "NAME": "aplicación",
+              "NO-DATA": "No hay historial de aplicaciones para mostrar"
+          },
+          "CHECKING-COMPONENT": {
+              "ERROR": {
+                  "FETCH": "Error durante la obtención del historial de componentes de comprobación"
+              },
+              "NAME": "Comprobando componente",
+              "NO-DATA": "Sin comprobar el historial de componentes para mostrar"
+          },
+          "CHECKING-LOT": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de lotes de verificación"
+              },
+              "NAME": "Comprobando mucho",
+              "NO-DATA": "Sin comprobar el historial de lotes para mostrar"
+          },
+          "CHECKING-PART": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de permisos de verificación"
+              },
+              "NAME": "Comprobando parte",
+              "NO-DATA": "Sin comprobar el historial de piezas para mostrar"
+          },
+          "LOADING-COMPONENT": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de componentes de carga"
+              },
+              "NAME": "Componente de carga",
+              "NO-DATA": "No hay historial de componentes de carga para mostrar"
+          },
+          "LOADING-LOT": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de lotes de carga"
+              },
+              "NAME": "Cargando lote",
+              "NO-DATA": "No hay historial de lotes de carga para mostrar"
+          },
+          "LOADING-PART": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de carga"
+              },
+              "NAME": "Parte de carga",
+              "NO-DATA": "No hay historial de carga de piezas para mostrar"
+          },
+          "OEE": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de OEE"
+              },
+              "NAME": "OEE",
+              "NO-DATA": "Sin historial de OEE para mostrar"
+          },
+          "SOCKET": {
+              "ERROR": {
+                  "FETCH": "Se produjo un error al obtener el historial de sockets"
+              },
+              "NAME": "Enchufe",
+              "NO-DATA": "No hay historial de socket para mostrar"
+          },
+          "UNLOADING": {
+              "ERROR": {
+                  "FETCH": "Error al recuperar el historial de descarga"
+              },
+              "NAME": "Descarga",
+              "NO-DATA": "No hay historial de descargas para mostrar"
+          }
+      }
+  },
+  "LANGUAGE": {
+      "ca": "Catalán",
+      "en": "Inglés",
+      "es": "Español",
+      "pl": "Polaco",
+      "SELECT": "Elija el idioma"
+  },
+  "MAIN-MENU": {
+      "ACCESS-MANAGEMENT": "Gestión de Acceso",
+      "AIR-COMPRESSED-ANDON": "Andon de aire comprimido",
+      "ALERTS": "Alertas",
+      "ALERTS-HISTORY": "Alertas",
+      "ALERTS-MANAGEMENT": "Gestión",
+      "ANDON": "Andon",
+      "APPLICATION": "Aplicación",
+      "CHANGEOVER": "Cambio de modelo",
+      "CONFIGURATOR": "Configurador",
+      "CYCLE-TIMES": "Tiempos de ciclo",
+      "DASHBOARD": "Panel",
+      "DEBUG": "Depurar",
+      "DEBUG-OPC": "OPC",
+      "DOWNTIMES": "Tiempo de inactividad",
+      "ENERGY-MODULE": "Módulo de energía",
+      "ENERGY-ANDON": "Andon de energía",
+      "ENERGY-PRODUCTION": "Consumo Producción",
+      "EXCEL-TEMP": "Plantillas Excel",
+      "FAULTS": "Fallos",
+      "FTQ": "FTQ",
+      "GAGE-RR": "Gage R&R",
+      "GROUP-MANAGEMENT": "Gestión del grupo",
+      "MANAGEMENT": "Gestión",
+      "MENU-MANAGEMENT": "Gestión de menús",
+      "MES-BOM": "BOM",
+      "MES-PRODUCTION-PLAN": "Plan de producción",
+      "MODELS": "Modelos",
+      "NELSON-RULES-ANALYZE": "reglas de nelson",
+      "OEE": "OEE",
+      "OEE-STATION": "OEE por estación",
+      "PARAMETERS": "Parámetros",
+      "PARAMETERS-MANAGEMENT": "Parámetros",
+      "PARTS": "Piezas",
+      "PERMISSION-MANAGEMENT": "Gestión de permisos",
+      "PERMISSION-PRODUCTION": "Permisos de producción",
+      "PERMISSION-WEB": "Permisos de web",
+      "PRODUCTION-ROLE": "Rol de producción",
+      "PRODUCTION-USER": "Usuario de producción",
+      "REPORT-TEMPLATES": "Plantillas de informes",
+      "REWORK-INS": "Instrucciones para la reelaboración",
+      "ROLE-MANAGEMENT": "Gestión de roles",
+      "SETTINGS": "Configuración",
+      "STATIONS": "Estaciones",
+      "STATS": "Estadística",
+      "TOOLS": "Herramientas",
+      "USER-MANAGEMENT": "Gestión de usuarios"
+  },
+  "MES-BOM": {
+      "BOM-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nombre",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "BOM-DESC": {
+                      "LABEL": "Descripción de la lista de materiales"
+                  },
+                  "BOM-ENABLE": {
+                      "LABEL": "Habilitar lista de materiales"
+                  },
+                  "BOM-MODEL": {
+                      "LABEL": "Modelo"
+                  },
+                  "BOM-NAME": {
+                      "LABEL": "Nombre de la lista de materiales"
+                  },
+                  "BOM-VERSION": {
+                      "LABEL": "Versión de lista de materiales"
+                  }
+              }
+          }
+      },
+      "BOM-STRUCTURE": {
+          "BOM-NAME": "BOM"
+      },
+      "BUTTON": {
+          "ADD-BOM": "Agregar nueva lista de materiales",
+          "ADD-COMPONENT": "Agregar nuevo componente",
+          "DELETE-BOM": "Eliminar lista de materiales",
+          "DELETE-COMPONENT": "Eliminar componente",
+          "DISCARD-BOM-CHANGES": "Descartar cambios en la lista de materiales",
+          "DUPLICATE-BOM": "Duplicar",
+          "EDIT-BOM": "Editar lista de materiales",
+          "EDIT-COMPONENT": "Editar componente",
+          "SAVE-BOM": "Guardar lista de materiales"
+      },
+      "COMPONENT-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nombre",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "ALARM-LEVEL": {
+                      "LABEL": "Nivel de alarma"
+                  },
+                  "BARCODE-PATTERN": {
+                      "LABEL": "Patrón de código de barras"
+                  },
+                  "COMPONENT": {
+                      "LABEL": "Componente"
+                  },
+                  "CONSUMPTION": {
+                      "LABEL": "Consumo"
+                  },
+                  "IS-IDENTIFIABLE": {
+                      "LABEL": "Es identificable"
+                  }
+              }
+          }
+      },
+      "DIALOG": {
+          "COMPONENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancelar",
+                  "SAVE": "Ahorrar"
+              },
+              "ERROR": {
+                  "BAD-ALARM-LEVEL": "¡Debes configurar el nivel de alarma!",
+                  "BAD-BARCODE-PATTERN": "¡Debe establecer un patrón de código de barras!",
+                  "BAD-COMPONENT-ID": "¡Debes seleccionar el componente!",
+                  "BAD-CONSUMPTION": "¡Debes configurar el consumo!",
+                  "BAD-IS-IDENTIFIABLE": "¡Debe establecer una bandera identificable!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nombre del artículo adicional con valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor para un artículo adicional con el nombre: {{value}}",
+                              "NO-UNIQUE-NAMES": "¡Todos los datos adicionales deben tener nombres únicos!"
+                          },
+                          "LABEL": "Datos adicionales",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Agregar datos adicionales",
+                                  "DELETE": "Borrar"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nombre",
+                                  "OPTIONS": "Opciones",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "¡Sin datos adicionales!"
+                          }
+                      },
+                      "ALARM-LEVEL": {
+                          "LABEL": "Nivel de alarma"
+                      },
+                      "BARCODE-PATTERN": {
+                          "LABEL": "Patrón de código de barras"
+                      },
+                      "COMPONENT": {
+                          "LABEL": "Componente",
+                          "NO-DATA": "--- Sin componentes ---"
+                      },
+                      "CONSUMPTION": {
+                          "LABEL": "Consumo"
+                      },
+                      "IS-IDENTIFIABLE": {
+                          "LABEL": "Es identificable"
+                      },
+                      "LOT-LIST": {
+                          "ERROR": {
+                              "MISSING-BARCODE-PATTERN": "Falta el patrón de código de barras para el artículo del lote (Descripción: {{desc}}, cantidad: {{cantidad}})",
+                              "MISSING-DESC": "Falta la descripción del artículo del lote (patrón de código de barras: {{barcodePattern}}, cantidad: {{cantidad}})",
+                              "MISSING-QUANTITY": "Falta la cantidad para el artículo del lote (Descripción: {{desc}}, patrón de código de barras: {{barcodePattern}})"
+                          },
+                          "LABEL": "Lista de lotes",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Agregar lote",
+                                  "DELETE": "Borrar"
+                              },
+                              "HEADER": {
+                                  "BARCODE-PATTERN": "Patrón de código de barras",
+                                  "DESC": "Descripción",
+                                  "OPTIONS": "Opciones",
+                                  "QUANTITY": "Cantidad"
+                              },
+                              "NO-DATA": "¡No hay mucho!"
+                          }
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Agregar componente",
+                  "DUPLICATE": "Componente duplicado",
+                  "EDIT": "Editar componente"
+              }
+          },
+          "DELETE-BOM": "¿Quiere eliminar BOM: {{value}}?",
+          "DELETE-COMPONENT": "¿Desea eliminar el componente (patrón de código de barras: {{value}}) de la lista de materiales actual?",
+          "DISCARD-BOM-CHANGES": "¿Quiere descartar todos los cambios en la lista de materiales?",
+          "MANAGEMENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancelar",
+                  "SAVE": "Continuar"
+              },
+              "ERROR": {
+                  "BAD-BOM-ENABLE": "¡Debe configurar la lista de materiales habilitada!",
+                  "BAD-BOM-NAME": "¡Debe establecer el nombre de la lista de materiales!",
+                  "BAD-MODEL-ID": "¡Debes seleccionar modelo!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nombre del artículo adicional con valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor para un artículo adicional con el nombre: {{value}}",
+                              "NO-UNIQUE-NAMES": "¡Todos los datos adicionales deben tener nombres únicos!"
+                          },
+                          "LABEL": "Datos adicionales",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Agregar datos adicionales",
+                                  "DELETE": "Borrar"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nombre",
+                                  "OPTIONS": "Opciones",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "¡Sin datos adicionales!"
+                          }
+                      },
+                      "BOM-DESC": {
+                          "LABEL": "Descripción"
+                      },
+                      "BOM-ENABLE": {
+                          "LABEL": "Habilitar"
+                      },
+                      "BOM-NAME": {
+                          "LABEL": "Nombre"
+                      },
+                      "MODEL": {
+                          "LABEL": "Modelo",
+                          "NO-DATA": "--- Sin modelos ---"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Agregar lista de materiales",
+                  "DUPLICATE": "Lista de materiales duplicada",
+                  "EDIT": "Editar lista de materiales"
+              }
+          },
+          "SAVE-BOM-CHANGES": "¿Quiere guardar todos los cambios en la lista de materiales?"
+      },
+      "ERROR": {
+          "CHANGE-STATUS-BOM": "Se produjo un error al cambiar el estado de la lista de materiales",
+          "DUPLICATE-EMPTY-BOM": "¡No se puede duplicar la lista de materiales vacía!",
+          "FETCH-BOM-DATA": "Se produjo un error al obtener los datos de la lista de materiales",
+          "FETCH-BOM-LIST": "Se produjo un error al obtener la lista de listas de materiales",
+          "SAVE-NEW-DATA": "Se produjo un error al guardar nuevos datos"
+      },
+      "LOADING": {
+          "CHANGE-STATUS": "Cambio de estado en curso...",
+          "DATA": "Cargando datos de lista de materiales...",
+          "LIST": "Cargando lista de LDM...",
+          "SAVING": "Guardando nuevos datos..."
+      },
+      "LOT-LIST": {
+          "TABLE": {
+              "HEADER": {
+                  "BARCODE-PATTERN": "Patrón de código de barras",
+                  "DESC": "Descripción",
+                  "QUANTITY": "Cantidad"
+              },
+              "NO-DATA": "¡No hay mucho que mostrar!"
+          }
+      },
+      "MESSAGE": {
+          "EDITED-BOM": {
+              "MESSAGE": "¡Ha editado BOM! \n¿Qué es lo que quieres hacer?",
+              "OPTION": {
+                  "NO": "Descartar lista de materiales y salir",
+                  "YES": "Quédate aquí"
+              },
+              "TITLE": "Lista de materiales editada"
+          }
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado de la lista de materiales!",
+          "MODIFY": "¡No tiene permiso para modificar la lista de materiales!"
+      },
+      "SECTION": {
+          "BOM-DATA": "Datos de la lista de materiales",
+          "BOM-STRUCTURE": "Estructura de la lista de materiales",
+          "COMPONENT-DATA": "Datos de componentes",
+          "LOT-LIST": "Lista de lotes"
+      },
+      "TABLE": {
+          "HEADER": {
+              "BOM-NAME": "Nombre",
+              "BOM-STATE": "Estado",
+              "BOM-VERSION": "Versión",
+              "LP": "#",
+              "MODEL": "Modelo",
+              "OPTIONS": "Opciones"
+          },
+          "INPUT": {
+              "VERSION": "ver. \n{{value}}"
+          },
+          "NO-DATA": "¡No hay listas de materiales para mostrar!",
+          "TOOLTIP": {
+              "BOM-NAME": "Mostrar nombre de lista de materiales: {{value}}"
+          }
+      },
+      "TITLE": "Lista de listas de materiales"
+  },
+  "MES-PROD-PLAN": {
+      "DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nombre",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "BOM-NAME": "BOM",
+                  "PRODUCTION-PLAN-NAME": "Nombre del plan",
+                  "QUANTITY": "Cantidad"
+              },
+              "NO-DATA": "¡No hay datos del plan de producción para mostrar!"
+          },
+          "TITLE": "Datos del plan de producción"
+      },
+      "DIALOG": {
+          "CANCEL-PRODUCTION-PLAN": "¿Quiere cancelar el plan de producción: {{value}}?",
+          "MANAGEMENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancelar",
+                  "SAVE": "Ahorrar"
+              },
+              "ERROR": {
+                  "BAD-BOM-ID": "¡Debe seleccionar BOM!",
+                  "BAD-PROD-PLAN-NAME": "¡Debe establecer el nombre del plan de producción!",
+                  "BAD-QUANTITY": "¡Debe establecer la cantidad de plan de producción!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nombre del artículo adicional con valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor para un artículo adicional con el nombre: {{value}}",
+                              "NO-UNIQUE-NAMES": "¡Todos los datos adicionales deben tener nombres únicos!"
+                          },
+                          "LABEL": "Datos adicionales",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Agregar datos adicionales",
+                                  "DELETE": "Borrar"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nombre",
+                                  "OPTIONS": "Opciones",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "¡Sin datos adicionales!"
+                          }
+                      },
+                      "BOM": {
+                          "LABEL": "BOM",
+                          "NO-DATA": "--- Sin listas de materiales ---"
+                      },
+                      "PROD-PLAN-NAME": {
+                          "LABEL": "Nombre del plan"
+                      },
+                      "QUANTITY": {
+                          "LABEL": "Cantidad"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Agregar plan de producción",
+                  "DUPLICATE": "Plan de producción duplicado",
+                  "EDIT": "Editar plan de producción"
+              }
+          },
+          "START-PRODUCTION-PLAN": "¿Quieres iniciar el plan de producción: {{value}}? \n¡Se detendrá el plan de producción activo actual!",
+          "STOP-PRODUCTION-PLAN": "¿Quiere detener el plan de producción: {{value}}?"
+      },
+      "ERROR": {
+          "CHANGE-ORDER-PRODUCTION-PLAN": "Se produjo un error al cambiar el orden del plan de producción",
+          "CHANGE-STATUS-PRODUCTION-PLAN": "Se produjo un error al cambiar el estado del plan de producción",
+          "DUPLICATE-EMPTY-PROD-PLAN": "¡No se puede duplicar el plan de producción vacío!",
+          "FETCH-PRODUCTION-PLAN-DATA": "Se produjo un error al obtener los datos del plan de producción",
+          "FETCH-PRODUCTION-PLAN-LIST": "Se produjo un error al obtener la lista del plan de producción",
+          "SAVE-NEW-DATA": "Se produjo un error al guardar nuevos datos"
+      },
+      "HISTORY": {
+          "TABLE": {
+              "HEADER": {
+                  "DATETIME": "Fecha y hora",
+                  "STATUS": "Estado"
+              },
+              "NO-DATA": "¡No hay historial de planes de producción para mostrar!"
+          },
+          "TITLE": "Historial del plan de producción"
+      },
+      "LOADING": {
+          "CHANGE-ORDER": "Cambio de orden en curso...",
+          "CHANGE-STATUS": "Cambio de estado en curso...",
+          "DATA": "Cargando datos del plan de producción...",
+          "LIST": "Cargando lista de plan de producción...",
+          "SAVING": "Guardando nuevos datos..."
+      },
+      "MAIN": {
+          "BUTTON": {
+              "ADD": "Agregar nuevo plan de producción",
+              "CANCEL": "Cancelar",
+              "CLEAN-FILTER": "Filtros limpios",
+              "DUPLICATE": "Duplicar",
+              "EDIT": "Editar",
+              "START": "Comienzo",
+              "STOP": "Parada"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "ACTION": "Acción",
+                  "BOM-NAME": "BOM",
+                  "CURRENT-STATUS": "Estado actual",
+                  "CURRENT-STATUS-DATETIME": "Fecha y hora de estado",
+                  "MODEL": "Modelo",
+                  "OPTIONS": "Opciones",
+                  "ORDER": "Pedido",
+                  "PRODUCTION-PLAN-NAME": "Nombre del plan",
+                  "QUANTITY": "Cantidad"
+              },
+              "NO-DATA": "¡No hay plan de producción para mostrar!",
+              "TOOLTIP": {
+                  "BOM-NAME": "Nombre de la lista de materiales: {{value}}",
+                  "PRODUCTION-PLAN-NAME": "Mostrar plan de producción: {{value}}"
+              }
+          },
+          "TITLE": "Lista de planes de producción"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado del plan de producción!",
+          "MODIFY": "¡No tiene permiso para modificar el plan de producción!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Filtros limpios",
+          "TITLE": "Opciones de búsqueda"
+      }
+  },
+  "MODELS": {
+      "DIALOG": {
+          "DUPLICATE-MODEL": {
+              "BUTTON": {
+                  "NO": "Cerrar",
+                  "YES": "Duplicar"
+              },
+              "ERROR": {
+                  "BAD-BASE-MODEL": "Modelo de base malo",
+                  "BAD-MODEL-NAME": "Nombre de modelo nuevo incorrecto",
+                  "DUPLICATE-MODEL": "Se ha producido un error al crear el modelo nuevo"
+              },
+              "FIELD": {
+                  "BASE-MODEL": "Modelo base",
+                  "MODEL-DESC": "Descripción del nuevo modelo",
+                  "MODEL-ENABLE": "Activación del nuevo modelo",
+                  "MODEL-NAME": "Nombre del modelo nuevo",
+                  "MODEL-NUMBER": "Nuevo número de modelo",
+                  "NO-BASE-MODEL": "--- Sin modelos ---"
+              },
+              "SUCCESS": {
+                  "DUPLICATE": "Modelo duplicado con éxito"
+              },
+              "TITLE": "Modelo duplicado"
+          },
+          "EDIT-MODEL": {
+              "BUTTON": {
+                  "NO": "Cerrar",
+                  "YES": "Editar"
+              },
+              "ERROR": {
+                  "BAD-MODEL-NAME": "¡Debe escribir el nombre del modelo!",
+                  "EDIT-MODEL": "Error al editar el modelo"
+              },
+              "FIELD": {
+                  "MODEL-DESC": "Descripción del modelo",
+                  "MODEL-ENABLE": "Activación del modelo",
+                  "MODEL-NAME": "Nombre del modelo",
+                  "MODEL-NUMBER": "Número de modelo"
+              },
+              "SUCCESS": {
+                  "EDIT": "Modelo editado correctamente"
+              },
+              "TITLE": "Editar modelo"
+          }
+      },
+      "ERROR": {
+          "CHANGE-MODEL-STATUS": "Error al cambiar el estado del modelo",
+          "FETCH-MODELS": "Se ha producido un error al obtener los modelos"
+      },
+      "INPUT": {
+          "SEARCH": {
+              "NAME": "Buscar el modelo.."
+          }
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado del modelo!",
+          "CREATE-MODEL": "¡No tiene permiso para crear un modelo!",
+          "EDIT-MODEL": "¡No tiene permiso para crear un modelo!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "DUPLICATE": "Duplicar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "ID": "#",
+              "MODEL": "Modelo",
+              "MODEL-DESC": "Descripción del modelo",
+              "MODEL-MODIFY": "Última modificación",
+              "MODEL-STATE": "Estado del modelo",
+              "OPTIONS": "Opciones"
+          },
+          "NO-DATA": "No hay modelos que mostrar"
+      }
+  },
+  "NELSON-RULES": {
+      "CALCULATION": {
+          "BUTTON": {
+              "DISABLE": "X",
+              "ENABLE": "+",
+              "GENERATE-PDF": "Generar PDF",
+              "SAVE": "Ahorrar"
+          },
+          "ERROR": {
+              "FETCH-CALCULATION": "Se produjo un error al obtener el cálculo",
+              "FETCH-CALCULATION-DATA": "Se produjo un error al obtener los datos de cálculo"
+          },
+          "TAB": {
+              "ANALYZE": "Analizar",
+              "PDF-PREVIEW": "Previsualizar PDF"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "LP": "#",
+                  "NR1": "[NR1]\nUna muestra está totalmente fuera de control",
+                  "NR2": "[NR2]\nExiste algún sesgo prolongado",
+                  "NR3": "[NR3]\nExiste una tendencia",
+                  "NR4": "[NR4]\nEsta gran oscilación está más allá del ruido",
+                  "NR5": "[NR5]\nHay una tendencia media a que las muestras estén medianamente fuera de control",
+                  "NR6": "[NR6]\nHay una fuerte tendencia a que las muestras estén ligeramente fuera de control",
+                  "NR7": "[NR7]\nCon 1 desviación estándar, se esperaría una mayor variación",
+                  "NR8": "[NR8]\nSaltar de arriba hacia abajo mientras se pierde la primera banda de desviación estándar rara vez es aleatorio",
+                  "RESULT-DEF-NAME": "Nombre de definición del resultado"
+              },
+              "NO-DATA": "No hay definiciones de resultados para mostrar"
+          }
+      },
+      "CONFIGURATION": {
+          "BUTTON": {
+              "NEXT": "próximo",
+              "PREV": "atrás"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "¡Debes llenar todos los campos requeridos!"
+          },
+          "INPUT": {
+              "END-DATETIME": {
+                  "LABEL": "Fecha final"
+              },
+              "MODEL": {
+                  "LABEL": "Modelo",
+                  "NO-DATA": "--- Sin modelos ---"
+              },
+              "START-DATETIME": {
+                  "LABEL": "Fecha de inicio"
+              },
+              "STATION-TYPE": {
+                  "LABEL": "Tipo de estación",
+                  "NO-DATA": "--- Sin tipos de estación ---"
+              }
+          },
+          "TITLE": "Configuración"
+      },
+      "DIALOG": {
+          "SAVE": {
+              "BUTTON": {
+                  "BACK-TO-TEMPLATE": "Volver a guardar plantilla",
+                  "CANCEL": "Cancelar",
+                  "NEW-NELSON-RULES": "Nuevo",
+                  "NEW-TEMPLATE": "Nuevo",
+                  "SAVE-NELSON-RULES": "Guardar las reglas de Nelson",
+                  "SAVE-TEMPLATE": "Guardar plantilla",
+                  "SKIP-TEMPLATE": "Saltar guardar plantilla"
+              },
+              "DESCRIPTION": {
+                  "NELSON-RULES": "En las reglas de Nelson, se está guardando la configuración de análisis y la plantilla utilizada",
+                  "TEMPLATE": "En la plantilla está guardando la lista de resultados"
+              },
+              "ERROR": {
+                  "ADD-CALCULATION": "Ocurrió un error al agregar el cálculo",
+                  "ADD-TEMPLATE": "Ocurrió un error al agregar la plantilla de cálculo",
+                  "EDIT-CALCULATION": "Ocurrió un error al modificar el cálculo",
+                  "EDIT-TEMPLATE": "Ocurrió un error al modificar la plantilla de cálculo"
+              },
+              "INPUT": {
+                  "CALCULATION-DESC": {
+                      "LABEL": "Nombre del cálculo"
+                  },
+                  "TEMPLATE-DESC": {
+                      "LABEL": "Descripción de la plantilla"
+                  },
+                  "TEMPLATE-NAME": {
+                      "LABEL": "Nombre de la plantilla"
+                  },
+                  "TEMPLATE-STATUS": {
+                      "LABEL": "Estado de la plantilla"
+                  }
+              },
+              "SECTION": {
+                  "SAVE-NELSON-RULES": "Guardar las reglas de Nelson",
+                  "SAVE-TEMPLATE": "Guardar plantilla"
+              },
+              "SUCCESS": {
+                  "ADD-CALCULATION": "Cálculo añadido con éxito",
+                  "EDIT-CALCULATION": "Cálculo modificado con éxito"
+              },
+              "TITLE": "Guardar datos"
+          }
+      },
+      "ERROR": {
+          "BAD-HISTORY-ID": "El historial seleccionado tiene una identificación incorrecta"
+      },
+      "HISTORY": {
+          "BUTTON": {
+              "NEXT": "Nuevas reglas de Nelson"
+          },
+          "DIALOG": {
+              "DELETE": {
+                  "ERROR": "Se produjo un error al eliminar los datos de cálculo de las reglas de Nelson",
+                  "MSG": "¿Está seguro de que desea eliminar el cálculo: {{value}}?",
+                  "SUCCESS": "Las reglas de Nelson se eliminan con éxito"
+              }
+          },
+          "ERROR": {
+              "FETCH-CALCULATION-DATA": "Se produjo un error al obtener los datos de cálculo de las reglas de Nelson",
+              "FETCH-CALCULATION-HISTORY": "Se produjo un error al obtener el historial de cálculo de las reglas de Nelson",
+              "WRONG-RESULT-DEF-ID": "El resultado seleccionado tiene un ID de definición de resultado incorrecto"
+          },
+          "FILTERS": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Búsqueda"
+              },
+              "CLEAN-FILTERS": "Limpiar filtros",
+              "SEARCH-OPTIONS": "Opciones de búsqueda"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "DELETE": "Borrar",
+                  "LOAD": "Carga"
+              },
+              "HEADER": {
+                  "DESCRIPTION": "Descripción",
+                  "END-DATETIME": "Fecha final",
+                  "MODEL": "Modelo",
+                  "OPTION": "Opción",
+                  "SAVE-DATETIME": "Guarde la fecha",
+                  "START-DATETIME": "Fecha de inicio",
+                  "STATION-TYPE": "Tipo de estación",
+                  "TEMPLATE": "Plantilla"
+              },
+              "NO-DATA": "No hay historias guardadas para mostrar"
+          },
+          "TITLE": "Historia"
+      },
+      "PDF": {
+          "FOOTER": {
+              "PAGE": "Página {{página}} de {{páginas}}"
+          },
+          "INFO-PAGE": {
+              "DATA": {
+                  "NR1": {
+                      "DESC": "Un punto es más de 3 desviaciones estándar de la media",
+                      "ID": "NR1",
+                      "NAME": "Una muestra está totalmente fuera de control"
+                  },
+                  "NR2": {
+                      "DESC": "Nueve (o más) puntos seguidos están del mismo lado de la media",
+                      "ID": "NR2",
+                      "NAME": "Existe algún sesgo prolongado"
+                  },
+                  "NR3": {
+                      "DESC": "Seis (o más) puntos seguidos aumentan (o disminuyen) continuamente",
+                      "ID": "NR3",
+                      "NAME": "Existe una tendencia"
+                  },
+                  "NR4": {
+                      "DESC": "Catorce (o más) puntos en una fila alternan en la dirección, aumentando y luego disminuyendo",
+                      "ID": "NR4",
+                      "NAME": "Esta gran oscilación está más allá del ruido"
+                  },
+                  "NR5": {
+                      "DESC": "Dos (o tres) de tres puntos seguidos están a más de 2 desviaciones estándar de la media en la misma dirección",
+                      "ID": "NR5",
+                      "NAME": "Hay una tendencia media a que las muestras estén medianamente fuera de control"
+                  },
+                  "NR6": {
+                      "DESC": "Cuatro (o cinco) de cinco puntos seguidos están a más de 1 desviación estándar de la media en la misma dirección",
+                      "ID": "NR6",
+                      "NAME": "Hay una fuerte tendencia a que las muestras estén ligeramente fuera de control"
+                  },
+                  "NR7": {
+                      "DESC": "Quince puntos seguidos están todos dentro de 1 desviación estándar de la media a cada lado de la media",
+                      "ID": "NR7",
+                      "NAME": "Con 1 desviación estándar, se esperaría una mayor variación"
+                  },
+                  "NR8": {
+                      "DESC": "Existen ocho puntos seguidos, pero ninguno dentro de 1 desviación estándar de la media, y los puntos están en ambas direcciones desde la media",
+                      "ID": "NR8",
+                      "NAME": "Saltar de arriba hacia abajo mientras se pierde la primera banda de desviación estándar rara vez es aleatorio"
+                  }
+              },
+              "TABLE": {
+                  "HEADER": {
+                      "DESC": "Descripción",
+                      "ID": "IDENTIFICACIÓN",
+                      "NAME": "Nombre"
+                  }
+              },
+              "TITLE": "página de información"
+          },
+          "MAIN-PAGE": {
+              "COPYRIGHT": "© 2020 - {{añoActual}}",
+              "TABLE": {
+                  "DATE-FROM": "Fecha de inicio",
+                  "DATE-TO": "Fecha final",
+                  "GENERATED-BY": "Generado por",
+                  "GENERATED-DATE": "Fecha de generación",
+                  "MODEL": "Modelo",
+                  "STATION-TYPE": "Tipo de estación"
+              },
+              "TITLE": "Informe de control de procesos\nutilizando el método de las Reglas de Nelson"
+          },
+          "MESSAGE": {
+              "GENERATE": "Generando archivo de informe pdf...",
+              "INFORMATION-PAGES": "Generando páginas de información...",
+              "SAVE-FILE": "Guardando archivo..."
+          },
+          "RESULT-PAGE": {
+              "TITLE": "tabla de resultados ({{number}} de {{count}})"
+          }
+      },
+      "STEP": {
+          "CALCULATION": "Cálculos",
+          "CONFIGURATION": "Configuración",
+          "HISTORY": "Historia",
+          "TEMPLATE": "Plantilla"
+      },
+      "TEMPLATE": {
+          "BUTTON": {
+              "NEXT": "próximo",
+              "PREV": "atrás"
+          },
+          "ERROR": {
+              "FETCH-TEMPLATES": "Se produjo un error al obtener las plantillas de reglas de Nelson"
+          },
+          "INPUT": {
+              "DESCRIPTION": {
+                  "LABEL": "Descripción:"
+              },
+              "TEMPLATE": {
+                  "LABEL": "Plantilla",
+                  "NO-DATA": "--- Sin plantillas ---",
+                  "NO-SELECT": "--- No usar plantilla ---"
+              }
+          },
+          "TITLE": "Seleccionar plantilla"
+      }
+  },
+  "OEE": {
+      "CHART": {
+          "PRODUCTION": {
+              "SERIES-0": "Disponibilidad [%]",
+              "SERIES-1": "Rendimiento [%]",
+              "SERIES-2": "Calidad [%]",
+              "SERIES-3": "OEE [%]",
+              "TITLE": "Análisis OEE"
+          }
+      },
+      "ERROR": {
+          "FETCH-OEE": "Error al obtener los datos OEE"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "¿Quieres restaurar los filtros originales?",
+          "OPTIONS": {
+              "FIRST": "Restaurar filtros originales antes del cambio de página",
+              "SECOND": "Mantenga los filtros modificados en la página siguiente"
+          },
+          "TITLE": "Los filtros cambiaron"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Elimina filtros",
+          "TITLE": "Opciones de búsqueda OEE"
+      },
+      "TABLE": {
+          "HEADER": {
+              "AVAILABILITY": "Disponibilidad [%]",
+              "AVG-CT": "Tiempo de ciclo medio [s]",
+              "AVG-IDEAL-CT": "Tiempo de ciclo ideal medio [s]",
+              "COUNT-NOK": "Recuento NOK",
+              "COUNT-OK": "Recuento OK",
+              "GROUP": "Nombre del grupo",
+              "OEE": "OEE [%]",
+              "PERFORMANCE": "Rendimiento [%]",
+              "PLANNED-DOWNTIME": "Tiempo de inactividad planeado [s]",
+              "PLANNED-PRODUCTION-TIME": "Tiempo de producción previsto (s)",
+              "PRODUCTION-TIME": "Tiempo de producción [s]",
+              "QUALITY": "Calidad [%]",
+              "TOTAL-COUNT": "Recuento total",
+              "TOTAL-DOWNTIME": "Tiempo total de inactividad [s]",
+              "TOTAL-TIME": "Tiempo total [s]"
+          },
+          "NO-DATA": "No hay datos OEE que mostrar"
+      }
+  },
+  "OEE-STATION": {
+      "CHART": {
+          "AVAILABILITY": "Disponibilidad",
+          "DATA": "Datos",
+          "IN-CYCLE": "en ciclo",
+          "NO-CHART": "Gráfico no existe para la línea, seleccione la estación...",
+          "OEE": "OEE",
+          "OVERVIEW": "Descripción general",
+          "PERFORMANCE": "Actuación",
+          "PRODUCTION": "Producción",
+          "QUALITY": "Calidad",
+          "TITLE": "OEE"
+      },
+      "ERROR": {
+          "FETCH-OEE": "Ocurrió un error al obtener datos OEE"
+      },
+      "PERMISSION": {
+          "PAGE": "¡No tienes permiso para esta sección!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Cerca",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Limpiar filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "TABLE": {
+          "HEADER": {
+              "AVAILABILITY": "Disponibilidad",
+              "LP": "#",
+              "OEE": "EEA",
+              "PERFORMANCE": "Actuación",
+              "QUALITY": "Calidad",
+              "STATION": "Estación"
+          },
+          "NO-DATA": "No hay datos OEE para mostrar",
+          "SPECIAL": {
+              "LINE": {
+                  "DESC": "Toda la linea",
+                  "NAME": "Línea"
+              }
+          }
+      },
+      "TABLE-DATA": {
+          "SECTION": {
+              "AVAILABILITY": {
+                  "FIELD": {
+                      "PLANNED-PRODUCTION-TIME": {
+                          "TITLE": "Producción planificada",
+                          "VALUE": "{{value}}"
+                      },
+                      "PRODUCTION-TIME": {
+                          "TITLE": "Producción",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              },
+              "PERFORMANCE": {
+                  "FIELD": {
+                      "CT": {
+                          "TITLE": "cálculo de TC",
+                          "VALUE": "{{value}}"
+                      },
+                      "CT-THEORY": {
+                          "TITLE": "teoría de la tomografía computarizada",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              },
+              "QUALITY": {
+                  "FIELD": {
+                      "OK": {
+                          "TITLE": "DE ACUERDO",
+                          "VALUE": "{{value}}"
+                      },
+                      "TOTAL": {
+                          "TITLE": "Total",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              }
+          }
+      }
+  },
+  "PARAMETERS": {
+      "BUTTON": {
+          "EXPORT": "Exportar",
+          "IMPORT": "Importar"
+      },
+      "DIALOG": {
+          "PARAMETER-DETAILS": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "MAX": "Valor máximo: {{value}}",
+              "MAX-LENGTH": "Longitud máxima: {{value}}",
+              "MAX-STRING": "Longitud máxima: {{value}}",
+              "MIN": "Valor mínimo: {{value}}",
+              "MIN-LENGTH": "Longitud mínima: {{value}}",
+              "MIN-STRING": "Duración mínima: {{value}}",
+              "NAME": "¡Valor incorrecto del parámetro {{value}}!",
+              "TYPE": "Tipo de parámetro: {{value}}"
+          },
+          "SELECT-MODEL": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "SELECT-ALL": "Seleccionar todo",
+                  "UNSELECT-ALL": "Deselecciona todo",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "SAVE": "Se ha producido un error en guardar los parámetros"
+              },
+              "QUESTION": "Seleccione los modelos donde quiera cambiar los parámetros",
+              "SUCCESS": {
+                  "SAVE": "Los nuevos parámetros se han guardado correctamente"
+              },
+              "TITLE": "Seleccione modelos"
+          }
+      },
+      "ERROR": {
+          "BAD-FILE": "Archivo seleccionado incorrecto",
+          "FETCH-GROUP-PARAMETERS": "Se ha producido un error al obtener los parámetros del grupo",
+          "FETCH-MODEL": "Se ha producido un error al obtener los modelos",
+          "FETCH-MODEL-REV": "Error al obtener las revisiones del modelo",
+          "FETCH-MODEL-REV-COMPARE": "Error al recuperar las revisiones de comparación del modelo",
+          "FETCH-PARAMETERS": "Se ha producido un error al obtener los parámetros",
+          "FETCH-PARAMETERS-COMPARE": "Se ha producido un error al obtener parámetros para comparar",
+          "FETCH-STATIONS": "Error al obtener las estaciones"
+      },
+      "HEADER": {
+          "DATE-TIME": "Fecha y Hora",
+          "MODEL-DESC": "Descripcion del modelo",
+          "MODEL-ID": "Identificador del modelo",
+          "MODEL-NAME": "Nombre del modelo",
+          "MODEL-NUMBER": "Número de modelo",
+          "REVISION-NUMBER": "Número de revisión",
+          "USER-NAME": "Usuario"
+      },
+      "IMPORT": {
+          "CORRECT-COUNT": "Recuento de parámetros importados correctos: {{correctCount}} <br/>",
+          "FAIL-COUNT": "Recuento de parámetros importados fallidos: {{failCount}} <br/>",
+          "FAIL-ITEMS": "Parámetros de falla: <br/> {{failItems}}",
+          "TITLE": "Importar detalles"
+      },
+      "INPUT": {
+          "MODEL": {
+              "NAME": "Modelo",
+              "NO-DATA": "--- Sin modelos ---"
+          },
+          "MODEL-REV": {
+              "NAME": "Revisión del modelo",
+              "NO-DATA": "--- No hay revisiones del modelo ---"
+          },
+          "PARAMETER-GROUPS": {
+              "ALL": "Todos",
+              "NAME": "Grupos de parámetros",
+              "NO-DATA": "--- Sin grupo de parámetros ---"
+          },
+          "SEARCH-PARAMETERS": {
+              "NAME": "Buscar el nombre del parámetro"
+          },
+          "STATION": {
+              "NAME": "Estación",
+              "NO-DATA": "--- Sin estaciones ---"
+          }
+      },
+      "PARAMETERS-TO-COMPARE": {
+          "TITLE": "Parámetros a comparar"
+      },
+      "PARAMETERS-TO-EDIT": {
+          "TITLE": "Parámetros a editar"
+      },
+      "PERMISSION": {
+          "CHANGE-PARAMETERS": "¡No tiene permiso para cambiar parámetros!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "SEARCH-OPTIONS": {
+          "CLEAN-FILTERS": "Elimina filtros",
+          "TITLE": "Opciones de búsqueda"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CONFIRM-CHANGE": "OK",
+              "NO": "Cerrar",
+              "SELECT-FILE": "Seleccione Archivo",
+              "YES": "Guardar cambios"
+          },
+          "DEFAULT": "Valor por defecto: {{value}}",
+          "DIALOG-TITLE": "Editar parámetro: {{value}}",
+          "HEADER": {
+              "GROUP-NAME": "Grupo",
+              "NAME": "Nombre",
+              "PLC-ORDER": "Orden de PLC",
+              "UNIT": "Unidad",
+              "VALUE": "Valor",
+              "VALUE-TYPE-NAME": "Tipo de valor"
+          },
+          "NO-DATA": "No hay parámetros que mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripción: {{value}}",
+              "VALUE": "Valor: {{value}}"
+          }
+      },
+      "TITLE": {
+          "COMPARE": "Parámetros a comparar",
+          "EDIT": "Parámetros a editar [{{s1}} (Rev. {{s2}})]"
+      }
+  },
+  "PART": {
+      "BARCODE-HISTORY": {
+          "NO-DATA": "Sin elementos históricos",
+          "TITLE": "Buscar Historia",
+          "TOOLTIP": "Haga clic para buscar elemento del historial"
+      },
+      "CUSTOM-DATA": {
+          "TABLE": {
+              "FIELD": {
+                  "CODE": "Código",
+                  "CYCLE-ID": "Identificador de ciclo",
+                  "DEF-DESC": "Descripción de la definición",
+                  "DEF-MODE": "Modo de definición",
+                  "MESSAGE": "Mensaje",
+                  "PROPOSE-REWORK-NAME": "Proponga el nombre de la reelaboración",
+                  "QUANTITY": "Cantidad",
+                  "REWORK-BITS": "Bits de reelaboración",
+                  "REWORK-DESC": "Descripción de la reelaboración",
+                  "REWORK-NAME": "Nombre de la reelaboración",
+                  "REWORK-TYPE": "Tipo de reelaboración",
+                  "STATION": "Estación",
+                  "STATION-TYPE": "Tipo de estación",
+                  "TIME-REWORK-WEB": "Tiempo de conversión automático propuesto",
+                  "USER-NAME": "Nombre de usuario"
+              },
+              "HEADER": {
+                  "NAME": "Nombre",
+                  "VALUE": "Valor"
+              },
+              "TOOLTIP": {
+                  "PART": "ID de pieza: {{partId}}",
+                  "SHOW-HIDE-MORE-DATA": "Haga clic para mostrar/ocultar más datos",
+                  "SHOW-PART-DATA": "Haga clic para mostrar los datos de la pieza"
+              }
+          }
+      },
+      "DIALOG": {
+          "CHANGE-STATUS": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Cambiar estado"
+              },
+              "ERROR": {
+                  "CHANGE-STATUS": "Error al cambiar el estado de la pieza",
+                  "FETCH-DEF-MODES": "Error al obtener las definiciones de los modos",
+                  "FETCH-PROCESS-TYPES": "Se ha producido un error al obtener los tipos de proceso",
+                  "FETCH-PROCESSES": "Se ha producido un error al obtener los procesos",
+                  "FETCH-STATION-TYPES": "Se ha producido un error al obtener los tipos de estación",
+                  "FETCH-STATIONS": "Error al obtener las estaciones",
+                  "SELECT-DEF-MODE": "¡Debe seleccionar el modo de definición!",
+                  "SELECT-DESC": "¡Debe escribir la descripción!",
+                  "SELECT-PROCESS": "¡Debe seleccionar el proceso!",
+                  "SELECT-PROCESS-TYPE": "¡Debe seleccionar el tipo de proceso!",
+                  "SELECT-STATION": "¡Debe seleccionar la estación!",
+                  "SELECT-STATION-TYPE": "¡Debe seleccionar el tipo de estación!"
+              },
+              "INPUT": {
+                  "DEF-MODE": {
+                      "NAME": "Seleccione el modo de definición",
+                      "NO-DATA": "--- Sin modos de definición ---"
+                  },
+                  "DESC": {
+                      "NAME": "Descripción del cambio de estado"
+                  },
+                  "PROCESS": {
+                      "NAME": "Seleccione el proceso",
+                      "NO-DATA": "--- Sin procesos ---"
+                  },
+                  "PROCESS-TYPE": {
+                      "NAME": "Seleccione el tipo de proceso",
+                      "NO-DATA": "--- Sin tipo de proceso ---"
+                  },
+                  "PROCESSES": {
+                      "NAME": "Seleccione los procesos que se pasaran por alto",
+                      "NO-DATA": "--- Sin procesos ---"
+                  },
+                  "STATION": {
+                      "NAME": "Seleccione la estación",
+                      "NO-DATA": "--- Sin estaciones ---"
+                  },
+                  "STATION-TYPE": {
+                      "NAME": "Seleccione el tipo de estación",
+                      "NO-DATA": "--- Sin tipo de estación ---"
+                  }
+              },
+              "SUCCESS": {
+                  "CHANGE-STATUS": "Estado de la pieza cambiado correctamente"
+              },
+              "TITLE": "Cambiar el estado de la pieza"
+          },
+          "REWORK": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Añadir una reelaboración"
+              },
+              "ERROR": {
+                  "ADD-REWORK": "Se ha producido un error al añadir la reelaboración",
+                  "BAD-FILE": "Archivo vacío o con formato incorrecto!",
+                  "DOWNLOAD-FILE": "Error al descargar el archivo",
+                  "SELECT-REWORK": "Debe seleccionar una reelaboración!"
+              },
+              "INPUT": {
+                  "BARCODE": {
+                      "NAME": "Código de barras"
+                  },
+                  "REWORK": {
+                      "ERROR": "Elija una reelaboración",
+                      "NAME": "Seleccione la reelaboración",
+                      "NO-DATA": "--- Sin reelaboraciones ---"
+                  },
+                  "REWORK-DESC": {
+                      "NAME": "Descripción de la reelaboración: {{value}}"
+                  }
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-BARCODE": "¡Debe poner un código de barras!",
+          "FETCH-BARCODE-LIST": "Error al obtener los códigos de barras de las piezas",
+          "FETCH-PART-HISTORY": "Error al obtener los datos del historial de piezas",
+          "FETCH-PROCESS-DATA": "Error al obtener los datos del proceso",
+          "FETCH-REWORK-LIST": "Se ha producido un error al obtener la lista de reelaboración",
+          "FETCH-STATION-LIST": "Error al obtener la lista de estaciones",
+          "NO-REWORKS": "Lista de reelaboración vacía"
+      },
+      "FILTER-OPTION": {
+          "INPUT": {
+              "GLOBAL-RESULT": {
+                  "ALL": "Todos los resultados globales",
+                  "NAME": "Resultado global"
+              },
+              "PROCESS-TYPE": {
+                  "ALL": "Todos los tipos de procesos",
+                  "NAME": "Tipo de proceso"
+              },
+              "REQUEST-TYPE": {
+                  "ALL": "Todos los tipos de solicitudes",
+                  "NAME": "Tipo de solicitud"
+              },
+              "STATION": {
+                  "ALL": "Todas las estaciones",
+                  "NAME": "Estación"
+              }
+          },
+          "TITLE": "Opciones de filtro"
+      },
+      "MULTI-BARCODE": {
+          "TABLE": {
+              "HEADER": {
+                  "BARCODE": "Código de barras",
+                  "BARCODE-DESC": "Descripción"
+              }
+          },
+          "TITLE": "Códigos de barras múltiples"
+      },
+      "PART-DATA": {
+          "BUTTON": {
+              "ACTION": "Acción",
+              "REWORK": "Reelaboración",
+              "SEARCH": "Buscar"
+          },
+          "INPUT": {
+              "PART-BARCODE": "Código de barras de la pieza"
+          },
+          "TITLE": "Datos de la pieza"
+      },
+      "PART-STATUS": {
+          "TABLE": {
+              "HEADER": {
+                  "CURRENT-STATUS": "Estado actual",
+                  "DEF-MODE": "Modo de definición",
+                  "STATION-NAME": "Nombre de la estación"
+              }
+          },
+          "TITLE": "Estado de la pieza"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!",
+          "REWORK": "¡No tiene permiso para la reelaboración!"
+      },
+      "SUCCESS": {
+          "ADD-REWORK": "Reelaboración añadida correctamente"
+      },
+      "TABLE": {
+          "HEADER": {
+              "BARCODE": "Código de barras",
+              "CYCLE-ID": "Identificador de ciclo",
+              "GLOBAL-RESULT": "Resultado global",
+              "LP": "#",
+              "OPTIONS": "Opciones",
+              "PROCESS-TYPE": "Tipo de proceso",
+              "REQUEST-TYPE": "Tipo de solicitud",
+              "STATION": "Estación",
+              "TIME": "Fecha y Hora"
+          },
+          "NO-DATA": "No hay datos que mostrar"
+      },
+      "UNLOAD-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "PROCESS-BIT-NUMBER": "Número de bit del proceso",
+                  "PROCESS-NAME": "Nombre del proceso",
+                  "PROCESS-PLC-ORDER": "Orden de proceso en el PLC",
+                  "PROCESS-STATUS": "Estado del proceso"
+              }
+          }
+      }
+  },
+  "PERMISSION": {
+      "ACCESS_ADMIN_GROUP": "Acceso a gestión de grupos",
+      "ACCESS_ADMIN_GROUP_ADD": "Acceso a gestión de grupos - agregar grupo",
+      "ACCESS_ADMIN_GROUP_CHANGE_GROUP_STATUS": "Acceso a gestión de grupos - cambiar estado del grupo",
+      "ACCESS_ADMIN_GROUP_DELETE": "Acceso a gestión de grupos - eliminar grupo",
+      "ACCESS_ADMIN_GROUP_EDIT": "Acceso a gestión de grupos - editar grupo",
+      "ACCESS_ADMIN_MENU": "Acceso a la gestión de menús",
+      "ACCESS_ADMIN_MENU_CHANGE_MENU_STATUS": "Acceso a la gestión de menús - cambiar estado del menú",
+      "ACCESS_ADMIN_PERMISSION": "Acceso a gestión de permisos",
+      "ACCESS_ADMIN_PERMISSION_CHANGE_PERMISSION_STATUS": "Acceso a gestión de permisos - cambiar estado del permiso",
+      "ACCESS_ADMIN_ROLE": "Acceso a gestión de roles",
+      "ACCESS_ADMIN_ROLE_ADD": "Acceso a gestión de roles - agregar rol",
+      "ACCESS_ADMIN_ROLE_CHANGE_ROLE_STATUS": "Acceso a gestión de roles - modificar estado del rol",
+      "ACCESS_ADMIN_ROLE_DELETE": "Acceso a gestión de roles - eliminar rol",
+      "ACCESS_ADMIN_ROLE_EDIT": "Acceso a gestión de roles - editar rol",
+      "ACCESS_ADMIN_USER": "Acceso a gestión de usuarios",
+      "ACCESS_ADMIN_USER_ADD": "Acceso a gestión de usuarios - agregar usuario",
+      "ACCESS_ADMIN_USER_CHANGE_USER_STATUS": "Acceso a gestión de usuarios - cambiar estado de usuario",
+      "ACCESS_ADMIN_USER_DELETE": "Acceso a gestión de usuarios - eliminar usuario",
+      "ACCESS_ADMIN_USER_EDIT": "Acceso a gestión de usuarios - editar usuario",
+      "ACCESS_ALERT_HISTORY": "Acceso a la página de vista previa de alertas",
+      "ACCESS_ALERT_HISTORY_CONFIRM_ALL": "Acceso a la página de vista previa de alertas - confirmar todo",
+      "ACCESS_ALERT_HISTORY_CONFIRM_ONE": "Acceso a la página de vista previa de alertas: confirme una",
+      "ACCESS_ALERT_MANAGEMENT": "Acceso a la página de gestión de alertas",
+      "ACCESS_ALERT_MANAGEMENT_CHANGE": "Acceso a la página de administración de alertas: cambiar el estado de ignorar",
+      "ACCESS_ANDON": "Acceso a andon page",
+      "ACCESS_CHANGEOVER": "Acceso a la gestión de cambio de modelo",
+      "ACCESS_CHANGEOVER_MAKE_CHANGEOVER": "Acceso a la gestión de cambio de modelo - ejecutar cambio de modelo",
+      "ACCESS_CONFIGURATOR": "Acceso a la página del configurador",
+      "ACCESS_CYCLETIME": "Acceso a la página de tiempos de ciclo",
+      "ACCESS_DASHBOARD": "Acceso a la página del panel",
+      "ACCESS_DASHBOARD_PART": "Acceso a la página de proceso de piezas",
+      "ACCESS_DASHBOARD_STATION": "Acceso a la página de la estación",
+      "ACCESS_DOWNTIME": "Acceso a la página de tiempos de inactividad",
+      "ACCESS_EXCEL_TEMPLATE": "Acceso a la gestión de plantillas de Excel",
+      "ACCESS_EXCEL_TEMPLATE_CREATE": "Acceso a la gestión de plantillas de Excel - crear plantilla nueva",
+      "ACCESS_EXCEL_TEMPLATE_DELETE": "Acceso a la gestión de plantillas de Excel - eliminar plantilla",
+      "ACCESS_EXCEL_TEMPLATE_EDIT": "Acceso a la gestión de plantillas de Excel - editar plantilla",
+      "ACCESS_FAULT": "Acceso a la página de averías",
+      "ACCESS_FILTER_BOX_SHARED_ADD": "Acceso a filtros compartidos - agregar",
+      "ACCESS_FILTER_BOX_SHARED_DELETE": "Acceso a filtros compartidos - eliminar",
+      "ACCESS_FILTER_BOX_SHARED_UPDATE": "Acceso a filtros compartidos - editar",
+      "ACCESS_FTQ": "Acceso a la página FTQ",
+      "ACCESS_GAGE_RR": "Acceso al gage R&R",
+      "ACCESS_MANAGEMENT_PART": "Acceso a la gestión piezas",
+      "ACCESS_MANAGEMENT_PART_CHANGE_PROCESS_TYPE": "Acceso a la gestión de piezas - cambiar el tipo de proceso",
+      "ACCESS_MANAGEMENT_PART_MAKE_REWORK": "Acceso a la gestión de piezas - hacer rework",
+      "ACCESS_MES_BOM": "Acceso a la página de administración de la lista de materiales",
+      "ACCESS_MES_BOM_CREATE_UPDATE": "Acceso a la lista de materiales de gestión: crear / actualizar",
+      "ACCESS_MES_BOM_ENABLE_DISABLE": "Acceso a la lista de materiales de gestión: activar / desactivar",
+      "ACCESS_MES_PRODUCTION_PLAN": "Acceso a la página del plan de producción de gestión",
+      "ACCESS_MES_PRODUCTION_PLAN_CHANGE_STATUS": "Acceso al plan de producción de gestión - estado de cambio",
+      "ACCESS_MES_PRODUCTION_PLAN_CREATE_UPDATE": "Acceso al plan de producción de gestión - crear / actualizar",
+      "ACCESS_MODEL": "Acceso a la gestión de modelos",
+      "ACCESS_MODEL_CHANGE_STATUS": "Acceso a la gestión de modelos - cambiar el estado del modelo",
+      "ACCESS_MODEL_CREATE_NEW": "Acceso a la gestión de modelos - crear modelo nuevo",
+      "ACCESS_MODEL_EDIT": "Acceso a la gestión de modelos - editar modelo",
+      "ACCESS_NELSON_RULES_ANALYZE": "Acceso a la página de análisis de las reglas de Nelson",
+      "ACCESS_OEE": "Acceso a la página OEE",
+      "ACCESS_OEE_STATION": "Acceso a la página de OEE por estación",
+      "ACCESS_OPC_DEBUG": "Acceso a la página de depuración de OPC",
+      "ACCESS_PARAMETER": "Acceso a la gestión de parámetros",
+      "ACCESS_PARAMETER_SAVE": "Acceso a la gestión de parámetros - guardar nuevo parámetro",
+      "ACCESS_REPORT_TEMPLATE": "Acceso a la página de plantilla de informe",
+      "ACCESS_REPORT_TEMPLATE_CREATE": "Acceso a plantillas de informes de gestión - crear nueva plantilla",
+      "ACCESS_REPORT_TEMPLATE_DELETE": "Acceso a plantillas de informes de gestión - eliminar plantilla",
+      "ACCESS_REPORT_TEMPLATE_EDIT": "Acceso a plantillas de informes de gestión - editar plantilla",
+      "ACCESS_REWORK_MANAGEMENT": "Acceso a la gestión de rework",
+      "ACCESS_REWORK_MANAGEMENT_CHANGE_FILE": "Acceso a la gestión de rework - cambiar fichero",
+      "ACCESS_SETTING_APP": "Acceso a la gestión de opciones de la aplicación",
+      "ACCESS_SETTING_APP_SAVE": "Accés a la gestió d'opcions de l'aplicació - guardar cambios",
+      "ACCESS_STATION": "Acceso a la gestión de estaciones",
+      "ACCESS_STATION_CHANGE_STATUS": "Acceso a la gestión de estaciones - cambiar estado"
+  },
+  "REWORK-MANAGEMENT": {
+      "ERROR": {
+          "BAD-FILE-DATA": "¡Datos del fichero incorrectos!",
+          "CHANGE-REWORK": "Se ha producido un error al modificar el archivo reelaboración",
+          "FETCH-REWORKS-FILE": "Se ha producido un error al obtener ficheros de reelaboración"
+      },
+      "FILTER-OPTIONS": {
+          "INPUT": {
+              "SETTING-TYPE": {
+                  "ALL": "Todos",
+                  "NAME": "Tipo de estación",
+                  "NO-DATA": "--- Sin tipo de estación ---"
+              }
+          },
+          "TITLE": "Opciones de filtraje"
+      },
+      "PERMISSION": {
+          "CHANGE-FILE": "¡No tiene permiso para cambiar de archivo!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CHANGE-FILE": "Cambiar archivo"
+          },
+          "HEADER": {
+              "FILE-NAME": "Nombre del archivo",
+              "OPTIONS": "Opciones",
+              "REWORK-DESC": "Descripción de la reelaboración",
+              "REWORK-NAME": "Nombre de la reelaboración",
+              "STATION-TYPE": "Tipo de estación"
+          },
+          "NO-DATA": "Ninguna reelaboración que mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripción: {{value}}",
+              "FILE": "Archivo: {{value}}"
+          }
+      }
+  },
+  "SETTING-EXCEL-TEMPLATES": {
+      "DIALOG": {
+          "DELETE": {
+              "ERROR": "Se ha producido un error al suprimir la plantilla Excel",
+              "MSG": "Está seguro que desea eliminar la plantilla: {{templateName}}?",
+              "SUCCESS": "La plantilla Excel se ha suprimido correctamente"
+          },
+          "EDIT": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "MODIFY-EXCEL-TEMPLATE": "Error al modificar la plantilla Excel"
+              },
+              "SUCCESS": {
+                  "MODIFY-EXCEL-TEMPLATE": "Plantilla Excel modificada con éxito"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "TEMPLATE-DESC": {
+                          "NAME": "Descripción de la plantilla Excel"
+                      },
+                      "TEMPLATE-NAME": {
+                          "NAME": "Nombre de la plantilla Excel"
+                      },
+                      "TEMPLATE-SELECT-RESULTS": {
+                          "NAME": "Seleccione las definiciones de resultados que desee en la plantilla"
+                      },
+                      "TEMPLATE-SHOW-LIMITS": {
+                          "NAME": "Mostrar límites"
+                      },
+                      "TEMPLATE-SHOW-LOGIC-RESULT": {
+                          "NAME": "Muestra el resultado lógico"
+                      },
+                      "TEMPLATE-SHOW-UNIT": {
+                          "NAME": "Mostrar unidad"
+                      },
+                      "TEMPLATE-SHOW-VALUE": {
+                          "NAME": "Mostrar valor"
+                      },
+                      "TEMPLATE-STATUS": {
+                          "NAME": "Estado de la plantilla Excel"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Añadir una plantilla Excel",
+                  "EDIT": "Editar la plantilla Excel"
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-TEMPLATE-ID": "¡Identificador de plantilla incorrecto!",
+          "FETCH-EXCEL-TEMPLATES": "Se ha producido un error al obtener las plantillas Excel",
+          "FETCH-RESULT-DEFS": "Error al obtener las definiciones del resultado"
+      },
+      "PERMISSION": {
+          "ADD-EXCEL-TEMPLATE": "¡No tiene permiso para crear plantillas Excel!",
+          "DELETE-EXCEL-TEMPLATE": "¡No tiene permiso para borrar plantillas Excel!",
+          "EDIT-EXCEL-TEMPLATE": "¡No tiene permiso para editar plantillas Excel!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Añadir una nueva plantilla Excel",
+              "DELETE": "Suprimir",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "DESC": "Descripción",
+              "NAME": "Nombre",
+              "OPTIONS": "Opciones",
+              "SHOW-LIMITS": "Mostrar límites",
+              "SHOW-LOGIC-RESULT": "Muestra el resultado lógico",
+              "SHOW-UNIT": "Mostrar unidad",
+              "SHOW-VALUE": "Mostrar valor",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "No hay plantillas Excel que mostrar"
+      }
+  },
+  "SETTING-REPORT-TEMPLATES": {
+      "DIALOG": {
+          "DELETE": {
+              "ERROR": "Ocurrió un error al eliminar la plantilla de informe",
+              "MSG": "¿Está seguro de que desea eliminar la plantilla: {{templateName}}?",
+              "SUCCESS": "Plantilla de informe eliminada con éxito"
+          },
+          "EDIT": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Salvar"
+              },
+              "ERROR": {
+                  "GLOBAL-SECTION-IN-SUPPORT": "No se puede poner la sección global en el cuadro de soporte",
+                  "MODIFY-REPORT-TEMPLATE": "Ocurrió un error al modificar la plantilla del informe"
+              },
+              "SUCCESS": {
+                  "MODIFY-REPORT-TEMPLATE": "Plantilla de informe modificada con éxito"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "PDF-FILE": {
+                          "NAME": "archivo PDF"
+                      },
+                      "TEMPLATE-DESC": {
+                          "NAME": "Descripción de la plantilla de informe"
+                      },
+                      "TEMPLATE-NAME": {
+                          "NAME": "Nombre de la plantilla de informe"
+                      },
+                      "TEMPLATE-SELECT-RESULTS": {
+                          "NAME": "Seleccione las definiciones de resultados que desee en la plantilla"
+                      },
+                      "TEMPLATE-STATUS": {
+                          "NAME": "Informar sobre el estado de la plantilla"
+                      }
+                  },
+                  "SECTION": {
+                      "SECTION": {
+                          "GLOBAL": "[Global]",
+                          "SECTION-TYPE": "tipo de sección",
+                          "TITLE": "Sección"
+                      },
+                      "SUPPORT": {
+                          "ITEM": {
+                              "TWO-COLUMN-LAYOUT": "Diseño de dos columnas"
+                          },
+                          "TITLE": "Apoyo"
+                      },
+                      "TRASH": {
+                          "DELETE-ALL": "¿Quieres eliminar todos los elementos?",
+                          "TITLE": "Basura"
+                      },
+                      "TYPE": {
+                          "TITLE": "Escribe"
+                      }
+                  }
+              },
+              "TOOLTIP": {
+                  "ITEM-INFO": {
+                      "PREVIEW-IMG": "Imagen de vista previa"
+                  },
+                  "REPEATABLE": "La sección es repetible",
+                  "SHOW-SECTIONS": "Mostrar secciones para este tipo"
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-TEMPLATE-ID": "¡Identificación de plantilla incorrecta!",
+          "FETCH-REPORT-TEMPLATES": "Se produjo un error al obtener las plantillas de informe",
+          "FETCH-RESULT-DEFS": "Se produjo un error al obtener las definiciones de resultados"
+      },
+      "PERMISSION": {
+          "ADD-REPORT-TEMPLATE": "¡No tiene permiso para crear plantillas de informes!",
+          "DELETE-REPORT-TEMPLATE": "¡No tiene permiso para eliminar plantillas de informes!",
+          "EDIT-REPORT-TEMPLATE": "¡No tiene permiso para editar plantillas de informes!",
+          "PAGE": "¡No tienes permiso para esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Agregar nueva plantilla de informe",
+              "DELETE": "Borrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "DESC": "Descripción",
+              "NAME": "Nombre",
+              "NUMBER-OF-CHILDS": "Número de niños",
+              "OPTIONS": "Opciones",
+              "STATUS": "Estado"
+          },
+          "NO-DATA": "No hay plantillas de informe para mostrar"
+      }
+  },
+  "SETTINGS": {
+      "DIALOG": {
+          "SAVE-DIALOG": {
+              "BUTTON": {
+                  "NO": "Cancelar",
+                  "YES": "Guardar"
+              },
+              "ERROR": {
+                  "SAVE": "Error al guardar la configuración"
+              },
+              "NEW-DATA": "Nueva lista de configuraciones:",
+              "QUESTION": "Quiere cambiar la configuración?",
+              "SUCCESS": {
+                  "SAVE": "La nueva configuración se ha guardado correctamente"
+              },
+              "TITLE": "Guardar configuración nueva"
+          }
+      },
+      "ERROR": {
+          "FETCH-SETTINGS": "Se ha producido un error al obtener la configuración"
+      },
+      "FILTER-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cerrar",
+              "YES": "Guardar cambios"
+          },
+          "INPUT": {
+              "SEARCH-SETTINGS": {
+                  "NAME": "Buscar el nombre de la configuración"
+              },
+              "SETTING-GROUPS": {
+                  "ALL": "Todos",
+                  "NAME": "Grupos de configuración",
+                  "NO-DATA": "--- Sin grupos de configuración ---"
+              }
+          },
+          "TITLE": "Opciones de filtraje"
+      },
+      "PERMISSION": {
+          "CHANGE-SETTINGS": "¡No tiene permiso para cambiar la configuración!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "GROUP-NAME": "Grupo",
+              "NAME": "Nombre",
+              "UNIT": "Unidad",
+              "VALUE": "Valor"
+          },
+          "NO-DATA": "Ninguna configuración que mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripción: {{value}}",
+              "VALUE": "Valor: {{value}}"
+          }
+      },
+      "TITLE": {
+          "COMPARE": "Configuración actual",
+          "EDIT": "Configuración nueva"
+      }
+  },
+  "STATION-INSTRUCTION": {
+      "ERROR": {
+          "FILE": "Archivo vacío o formato de archivo incorrecto!",
+          "STATION": "¡El nombre de la estación no es válido!"
+      },
+      "MODEL": "Modelo: [{{modelId}}] {{modelName}} (Rev. {{modelRev}})",
+      "STATION": "Estación: {{value}}"
+  },
+  "STATION-MANAGEMENT": {
+      "ERROR": {
+          "CHANGE-STATION-STATUS": "Se ha producido un error al cambiar el estado de la estación",
+          "FETCH-STATIONS": "Error al obtener las estaciones"
+      },
+      "INPUT": {
+          "SEARCH-STATION": "Buscar el nombre de la estación"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "¡No tiene permiso para cambiar el estado!",
+          "PAGE": "¡No tiene permiso para acceder a esta sección!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "STATION-INSTRUCTON": "Mostrar instrucción de estación"
+          },
+          "HEADER": {
+              "STATION-DESC": "Descripción de la estación",
+              "STATION-FUNCTION": "Función de la estación",
+              "STATION-ID": "Identificador de la estación",
+              "STATION-INSTRUCTON": "página de instrucciones",
+              "STATION-NAME": "Nombre de la estación",
+              "STATION-STATUS": "Estado de la estación",
+              "STATION-TYPE": "Tipo de estación"
+          },
+          "NO-DATA": "Ninguna estación para mostrar"
+      }
+  },
+  "UPPER-BEAM": {
+      "ADVANCED-FILTERS": "Filtros avanzados: activo",
+      "AUTO-REFRESH": {
+          "TITLE": {
+              "START": "Haga clic para iniciar la actualización automática de datos",
+              "STOP": "Haga clic para detener la actualización automática de datos"
+          }
+      },
+      "BARCODE": "Código de barras: {{value}}",
+      "DATE-FROM": "Desde la fecha: {{value}}",
+      "DATE-TIME": "Fecha y Hora: {{value}}",
+      "DATE-TO": "Hasta fecha: {{value}}",
+      "DEVICE": "Device: {{value}}",
+      "DEVICES": "Dispositivos: {{value}}",
+      "GLOBAL-RESULT": "Resultado global: {{value}}",
+      "GLOBAL-RESULTS": "Resultados globales: {{value}}",
+      "GROUP-DATE-TYPE": "Tipo de fecha de grupo: {{value}}",
+      "GROUP-TYPE": "Tipo de grupo: {{value}}",
+      "LINE-DATA": {
+          "TITLE": "Haga clic para mostrar los datos de la línea"
+      },
+      "MODEL": "Modelo: [{{modelId}}] {{modelName}}",
+      "MODELS": "Modelos: {{value}}",
+      "PARAMETER": "Parámetro: {{value}}",
+      "PROD-PLAN-STATUS": "Estado del plan de producción: {{value}}",
+      "PROD-PLAN-STATUSES": "Estados del plan de producción: {{value}}",
+      "RELOAD-DATA": {
+          "TITLE": "Haga clic para actualizar los datos de la página"
+      },
+      "SEARCH": {
+          "TITLE": "Haga clic para abrir el menú de filtro"
+      },
+      "SHIFT": "Turno: {{value}}",
+      "SHIFTS": "Turnos: {{value}}",
+      "STATION": "Estación: {{value}}",
+      "STATIONS": "Estaciones: {{value}}"
+  },
+  "USER-CHANGE-PASSWORD": {
+      "BUTTON": {
+          "NO": "Cerrar",
+          "YES": "Cambio"
+      },
+      "ERROR": {
+          "CHANGE-PASSWORD": "Error al cambiar la contraseña",
+          "EQUAL-PASSWORDS": "¡La contraseña de confirmación debe ser igual que la original!"
+      },
+      "INPUTS": {
+          "NEW-PASSWORD": {
+              "NAME": "Nueva contraseña"
+          },
+          "NEW-PASSWORD-CONFIRM": {
+              "NAME": "Confirmar nueva contraseña"
+          },
+          "OLD-PASSWORD": {
+              "NAME": "Contraseña antigua"
+          }
+      },
+      "TITLE": "Cambiar contraseña de usuario"
+  },
+  "USER-FORGOT-PASSWORD": {
+      "BUTTON": {
+          "HAVE-TOKEN": "Tienes token? Clica aquí!",
+          "NO": "Cancelar",
+          "YES": "Envía el token"
+      },
+      "ERROR": {
+          "FORGOT-PASSWORD": "Acción de error: ha olvidado la contraseña"
+      },
+      "INPUT": {
+          "LOGIN": {
+              "NAME": "Nombre de usuario"
+          }
+      },
+      "TITLE": "Contraseña olvidada"
+  },
+  "USER-LOGIN": {
+      "BUTTON": {
+          "FORGOT-PASSWORD": "Olvidó su contraseña?",
+          "SIGN-IN": "Inicie sesión"
+      },
+      "ERROR": {
+          "CONNECTION": "Error de conexión!",
+          "EMPTY-USER-OR-PASSWORD": "Introduzca el nombre de usuario y la contraseña",
+          "INVALID-USER-OR-PASSWORD": "¡Usuario o contraseña incorrectos!"
+      },
+      "INPUT": {
+          "PASSWORD": {
+              "NAME": "Contraseña"
+          },
+          "USERNAME": {
+              "NAME": "Nombre de usuario"
+          }
+      },
+      "LOGIN-MESSAGE": "Iniciando sesión...",
+      "SUCCESS": {
+          "LOGIN": "Registrado correctamente"
+      }
+  },
+  "USER-MENU": {
+      "CHANGE-LANGUAGE": "Cambiar idioma",
+      "CHANGE-PASSWORD": "Cambiar la contraseña",
+      "LOGOUT": "Cerrar sesión",
+      "REFRESH-BACKEND-CACHE": "Actualizar datos de back-end",
+      "REFRESH-CACHE": "Actualizar datos de la aplicación",
+      "WELCOME-USER": "Bienvenido, {{value}}"
+  },
+  "USER-RESET-PASSWORD": {
+      "BUTTON": {
+          "NO": "Cancelar",
+          "YES": "Cambiar la contraseña"
+      },
+      "ERROR": {
+          "EQUAL-PASSWORDS": "¡La contraseña de confirmación tiene que ser igual que la original!",
+          "RESET-PASSWORD": "Acción de error: restablecer contraseña"
+      },
+      "INPUT": {
+          "NEW-PASSWORD": {
+              "NAME": "Nueva contraseña"
+          },
+          "NEW-PASSWORD-CONFIRM": {
+              "NAME": "Confirmar nueva contraseña"
+          },
+          "TOKEN": {
+              "NAME": "Token"
+          },
+          "USERNAME": {
+              "NAME": "Nombre de usuario"
+          }
+      },
+      "SUCCESS": {
+          "CHANGE-PASSWORD": "¡Contraseña cambiada con éxito!"
+      },
+      "TITLE": "Restablecer la contraseña"
+  },
+  "USER-TOKEN": {
+      "EXPIRED": "¡El token de autorización ha caducado! Ingrese de nuevo..."
+  }
+}

@@ -1,0 +1,4626 @@
+{
+  "ACCESS-DENIED": {
+      "MESSAGE-CANT-VIEW-PAGE": "No teniu permís per veure aquesta pàgina",
+      "MESSAGE-CHECK-CREDENTIALS": "Comproveu les vostres credencials i torneu-ho a provar..."
+  },
+  "ADMIN-GROUP": {
+      "DIALOG": {
+          "DELETE-GROUP": {
+              "ERROR": {
+                  "DELETE": "S'ha produït un error en suprimir el grup"
+              },
+              "MSG": "Esteu segur que voleu suprimir el grup: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Supressió del grup correctament"
+              }
+          },
+          "EDIT-GROUP": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "ADD": "Error en afegir el grup",
+                  "CHANGE-STATUS": "Error en canviar l'estat del grup",
+                  "EDIT": "Error en editar el grup",
+                  "FETCH-ROLES": "Error en obtenir rols"
+              },
+              "SUCCESS": {
+                  "ADD": "S'ha afegit el grup correctament",
+                  "EDIT": "S'ha editat el grup correctament"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ENABLE": {
+                          "ERROR-REQUIRED": "Heu de seleccionar l'estat del grup!",
+                          "NAME": "Estat del grup"
+                      },
+                      "NAME": {
+                          "ERROR-REQUIRED": "Heu d’omplir el nom!",
+                          "NAME": "Nom"
+                      },
+                      "ROLE": {
+                          "HEADERS": {
+                              "NAME": "Nom",
+                              "STATUS": "Estat"
+                          },
+                          "NAME": "Rols",
+                          "NO-DATA": "No hi ha rols per mostrar"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegir un grup",
+                  "EDIT": "Editar el grup"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-GROUPS": "S'ha produït un error en obtenir els grups"
+      },
+      "PERMISSION": {
+          "ADD": "No teniu permís per afegir un grup!",
+          "CHANGE-STATUS": "No teniu permís per canviar l'estat del grup!",
+          "DELETE": "No teniu permís per eliminar el grup!",
+          "EDIT": "No teniu permís per editar el grup!",
+          "PAGE": "No teniu permís per a la secció de grups!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Afegir un grup nou",
+              "DELETE": "Suprimeix",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nom",
+              "OPTIONS": "Opcions",
+              "ROLES": "Rols",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "No hi ha grups per mostrar"
+      }
+  },
+  "ADMIN-MENU": {
+      "ERROR": {
+          "CHANGE-STATUS": "Error durant el canvi d'estat del menú",
+          "FETCH-MENUS": "Error en obtenir els menús"
+      },
+      "MENU": {
+          "CHANGE-STATUS": "No teniu permís per canviar l'estat del menú!",
+          "PAGE": "No teniu permís per a la secció de menús!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nom",
+              "PARENT-NAME": "Element pare",
+              "STATUS": "Estat",
+              "URL": "URL"
+          },
+          "NO-DATA": "No hi ha menús per mostrar"
+      }
+  },
+  "ADMIN-PERMISSION": {
+      "ERROR": {
+          "CHANGE-STATUS": "Error durant el canvi de permís de l'estat",
+          "FETCH-PERMISSIONS": "S'ha produït un error en obtenir els permisos"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No teniu permís per a canviar el permís de l'estat!",
+          "PAGE": "No teniu permís per a la secció de permisos!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "FRIENDLY-NAME": "Nom curt",
+              "LP": "#",
+              "NAME": "Nom",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "No hi ha permisos per mostrar"
+      }
+  },
+  "ADMIN-PRODUCTION": {
+      "ERROR": {
+          "CHANGE-STATUS": "S'ha produït un error en canviar l'estat de la funció",
+          "FETCH-PRODUCTION-ROLES": "S'ha produït un error en obtenir les funcions de producció",
+          "FETCH-PRODUCTION-USERS": "S'ha produït un error en recuperar els usuaris de producció",
+          "FETCH-ROLE-STATIONS": "S'ha produït un error en recuperar les funcions de l'estació",
+          "FETCH-ROLES": "S'ha produït un error en obtenir les funcions de producció",
+          "FETCH-USER-ROLES": "S'ha produït un error en obtenir les funcions dels usuaris",
+          "FETCH-USER-STATIONS": "S'ha produït un error en obtenir estacions per als usuaris"
+      },
+      "HEADER": {
+          "LP": "#",
+          "NAME": "Nom",
+          "ROLE": {
+              "ENGINEER": "Enginyer",
+              "MAINTENANCE": "Manteniment",
+              "OPERATOR": "Operador",
+              "QUALITY": "Qualitat",
+              "TEARDOWN 1": "Desmuntatge 1",
+              "TEARDOWN 2": "Desmuntatge 2",
+              "TEARDOWN 3": "Desmuntatge 3",
+              "TITLE": "Rol"
+          }
+      },
+      "NO-DATA": "No hi ha dades per mostrar"
+  },
+  "ADMIN-ROLE": {
+      "DIALOG": {
+          "DELETE-ROLE": {
+              "ERROR": {
+                  "DELETE": "Error esborrant rol"
+              },
+              "MSG": "Segur que vol esborrar el rol: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Rol esborrat correctament"
+              }
+          },
+          "EDIT-ROLE": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "ADD": "Error en afegir el rol",
+                  "CHANGE-STATUS": "Error en canviar l'estat del rol",
+                  "EDIT": "Error en editar el rol",
+                  "FETCH-PERMISSIONS": "S'ha produït un error en obtenir els permisos"
+              },
+              "SUCCESS": {
+                  "ADD": "Rol afegit correctament",
+                  "EDIT": "Rol editat correctament"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ENABLE": {
+                          "ERROR-REQUIRED": "Heu de seleccionar l'estat del rol!",
+                          "NAME": "Estat del rol"
+                      },
+                      "NAME": {
+                          "ERROR-REQUIRED": "Heu d’omplir el nom!",
+                          "NAME": "Nom"
+                      },
+                      "PERMISSION": {
+                          "HEADERS": {
+                              "NAME": "Nom",
+                              "STATUS": "Estat"
+                          },
+                          "NAME": "Permisos",
+                          "NO-DATA": "No hi ha permisos per mostrar"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegir rol",
+                  "EDIT": "Editar rol"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-ROLES": "Error obtenint rols"
+      },
+      "PERMISSION": {
+          "ADD": "No teniu permís per afegir rol!",
+          "CHANGE-STATUS": "No teniu permís per canviar l'estat del rol!",
+          "DELETE": "No teniu permís per eliminar el rol!",
+          "EDIT": "No teniu permís per editar el rol!",
+          "PAGE": "No té permís per accedir a la secció de rols!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Afegir nou rol",
+              "DELETE": "Esborrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "LP": "#",
+              "NAME": "Nom",
+              "OPTIONS": "Opcions",
+              "PERMISSIONS": "Permisos",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "Sense rols a mostrar"
+      }
+  },
+  "ADMIN-USER": {
+      "DIALOG": {
+          "DELETE-USER": {
+              "ERROR": {
+                  "DELETE": "Error esborrant usuari"
+              },
+              "MSG": "Segur que vol esborrar l'usuari: {{value}}?",
+              "SUCCESS": {
+                  "DELETE": "Usuari esborrat correctament"
+              }
+          },
+          "EDIT-USER": {
+              "BUTTON": {
+                  "BACK": "esquena",
+                  "NEXT": "Pròxim",
+                  "NO": "Cancel·lar",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "ADD": "Error afegint usuari",
+                  "CHANGE-STATUS": "Error en canviar l'estat de l'usuari",
+                  "EDIT": "Error editant usuari",
+                  "EQUAL-PASSWORDS": "Ambdues contrassenyes han de coincidir!",
+                  "FETCH-GROUPS": "S'ha produït un error en obtenir els grups",
+                  "FETCH-PAGES": "Error en recuperar les pàgines",
+                  "FETCH-ROLE-STATIONS": "S'ha produït un error en recuperar les funcions de l'estació",
+                  "FETCH-ROLES": "S'ha produït un error en recuperar les funcions"
+              },
+              "SUCCESS": {
+                  "ADD": "Usuari afegit correctament",
+                  "EDIT": "Usuari editat correctament"
+              },
+              "TABLE": {
+                  "ACTION": {
+                      "SELECT-ALL": "Seleccionar tot",
+                      "UNSELECT-ALL": "Desmarca-ho tot"
+                  },
+                  "INPUT": {
+                      "BADGE-NUMBER": {
+                          "ERROR-REQUIRED": "Heu d'omplir el número del distintiu!",
+                          "NAME": "Número de distintiu"
+                      },
+                      "EMAIL": {
+                          "ERROR-PATTERN": "Heu d’emplenar el correu electrònic en el format correcte!",
+                          "ERROR-REQUIRED": "Heu d'omplir el correu electrònic!",
+                          "NAME": "E-mail"
+                      },
+                      "FIRST-NAME": {
+                          "ERROR-REQUIRED": "Heu d’omplir el nom!",
+                          "NAME": "Nom"
+                      },
+                      "LAST-NAME": {
+                          "ERROR-REQUIRED": "Heu d’omplir el cognom",
+                          "NAME": "Cognom"
+                      },
+                      "PASSWORD": {
+                          "ERROR-PATTERN": "La contrasenya ha de tenir el format correcte!",
+                          "ERROR-REQUIRED": "Heu d'omplir la contrasenya!",
+                          "NAME": "Contrasenya"
+                      },
+                      "PASSWORD-CONFIRM": {
+                          "ERROR-CONFIRM": "Ambdues contrassenyes han de coincidir!",
+                          "ERROR-PATTERN": "La contrasenya ha de tenir el format correcte!",
+                          "ERROR-REQUIRED": "Heu d'omplir la contrasenya de confirmació!",
+                          "NAME": "Confirma la contrassenya"
+                      },
+                      "PHONE-NUMBER": {
+                          "NAME": "Número de telèfon"
+                      },
+                      "ROLE": {
+                          "ENGINEER": "Enginyer",
+                          "MAINTENANCE": "Manteniment",
+                          "NO-DATA": "Cap paper per mostrar",
+                          "OPERATOR": "Operador",
+                          "QUALITY": "Qualitat",
+                          "TEARDOWN 1": "Desmuntatge 1",
+                          "TEARDOWN 2": "Desmuntatge 2",
+                          "TEARDOWN 3": "Desmuntatge 3",
+                          "TITLE": "Rol"
+                      },
+                      "STATION": {
+                          "NAME": "Estació",
+                          "NO-DATA": "No hi ha estació per mostrar"
+                      },
+                      "USER-DEFAULT-PAGE": {
+                          "NAME": "Pàgina predeterminada de l'usuari",
+                          "NO-DATA": "--- No hi ha pàgines ---",
+                          "NONE": "--- Cap pàgina predeterminada ---"
+                      },
+                      "USER-ENABLE": {
+                          "ERROR-REQUIRED": "Heu de seleccionar l'estat de l'usuari!",
+                          "NAME": "Estat de l'usuari"
+                      },
+                      "USER-GROUP": {
+                          "NAME": "Grup de l'usuari",
+                          "NO-DATA": "--- Cap grup ---",
+                          "NONE": "--- Cap grup ---"
+                      },
+                      "USER-ID": {
+                          "ERROR-REQUIRED": "Heu d'omplir l'identificador d'usuari!",
+                          "NAME": "ID d'usuari"
+                      },
+                      "USER-NAME": {
+                          "ERROR-REQUIRED": "Heu d'omplir el nom d'usuari!",
+                          "NAME": "Nom d'usuari"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegir usuari",
+                  "EDIT": "Editar usuari"
+              }
+          }
+      },
+      "ERROR": {
+          "FETCH-USERS": "Error obtenint usuaris"
+      },
+      "PERMISSION": {
+          "ADD": "No teniu permís per afegir usuari!",
+          "CHANGE-STATUS": "No teniu permís per canviar l'estat d'usuari!",
+          "DELETE": "No teniu permís per eliminar l'usuari!",
+          "EDIT": "No teniu permís per editar l'usuari",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Afegir nou usuari",
+              "DELETE": "Esborrar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "DEFAULT-PAGE": "Pàgina per defecte",
+              "EMAIL": "E-mail",
+              "FULL-NAME": "Nom complet",
+              "GROUP": "Grup",
+              "LOGIN": "Iniciar Sessió",
+              "LP": "#",
+              "OPTIONS": "Opcions",
+              "PHONE-NUMBER": "Número de telèfon",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "Sense usuaris a mostrar"
+      }
+  },
+  "ADVANCED-FILTERS": {
+      "BUTTONS": {
+          "ADAPT-NORMAL-FILTERS": "Adaptar als filtres normals"
+      },
+      "CATEGORIES": {
+          "CONDITION": "Condició",
+          "FILTERS-SCHEMA": "Filtres desats",
+          "NORMAL-FILTERS": "Filtres normals",
+          "OPERATION": "Operació",
+          "TRASH": "Paperera"
+      },
+      "TRASH-MSG": "Voleu suprimir tots els elements?",
+      "VALUES": {
+          "BOOL-VALUE": "Valor booleà",
+          "CRITERIA": "Criteris",
+          "DATE-TIME-VALUE": "Data & hora",
+          "DATE-VALUE": "Valor de la data",
+          "DOUBLE-ARRAY": "Matriu de valors dobles",
+          "DOUBLE-VALUE": "Valor de tipus doble",
+          "INTEGER-ARRAY": "Matriu de valors enters",
+          "INTEGER-VALUE": "Valor enter",
+          "LOGIC-ARRAY": "Matriu de valors lògics",
+          "LOGIC-VALUE": "Valor lògic",
+          "MODEL-ARRAY": "Matriu de models",
+          "MODEL-VALUE": "Model",
+          "PROCESS-STATUS-ARRAY": "Matriu d'estats del procés",
+          "PROCESS-STATUS-VALUE": "Estat del procés",
+          "PROCESS-TYPE-ARRAY": "Matriu de tipus de processos",
+          "PROCESS-TYPE-VALUE": "Tipus de procés",
+          "RES-DEF-ARRAY": "Matriu de definicions de resultats",
+          "RES-DEF-VALUE": "Definició del resultat",
+          "SHIFT-ARRAY": "Matriu de torns",
+          "SHIFT-VALUE": "Torn",
+          "STATION-ARRAY": "Matriu d’estacions",
+          "STATION-TYPE-ARRAY": "Matriu de tipus d’estacions",
+          "STATION-TYPE-VALUE": "Tipus d’estació",
+          "STATION-VALUE": "Estació",
+          "TIME-VALUE": "Valor del temps",
+          "VALUE": "Valor",
+          "VALUE-ARRAY": "Matriu de valors"
+      }
+  },
+  "ALERT": {
+      "CUSTOM-OPTIONS": {
+          "BUTTON": {
+              "CONFIRM-ALL": "Confirmar totes les alertes"
+          },
+          "TITLE": "Opcions personalitzades"
+      },
+      "DIALOG": {
+          "ACKNOWLEDGE-ALERT": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Confirmar"
+              },
+              "INPUT": {
+                  "ALERT-OBJECT": {
+                      "NAME": "Objecte d'alerta:"
+                  },
+                  "ALERT-TYPE": {
+                      "NAME": "Tipús d'alerta:"
+                  }
+              },
+              "MSG": {
+                  "ALL": "Segur que vol confirmar totes les alertes?",
+                  "SINGLE": "Segur que vol confirmar la alerta?"
+              },
+              "TITLE": "Confirmar alerta"
+          }
+      },
+      "ERROR": {
+          "CONFIRM-ALERT": "Error confirmant alerta",
+          "FETCH-ALERTS": "Error obtenint alertes"
+      },
+      "FILTER-OPTIONS": {
+          "INPUT": {
+              "ALERT-TYPE": {
+                  "NAME": "Buscar objecte d'alerta"
+              }
+          },
+          "TITLE": "Opcions de filtratge"
+      },
+      "MANAGEMENT": {
+          "ALERT-TYPES": {
+              "TABLE": {
+                  "HEADER": {
+                      "ALERT-TYPE": "Tipus d'alerta",
+                      "ALERT-TYPE-OBJECT": "Objecte tipus alerta",
+                      "DESC": "Descipció",
+                      "LP": "#",
+                      "STATUS": "Estat"
+                  },
+                  "NO-DATA": "No hi ha tipus d'alertes per mostrar"
+              }
+          },
+          "BUTTON": {
+              "CANCEL": "Cancel·la els canvis",
+              "SAVE": "Guardar canvis"
+          },
+          "CHANGED-IGNORE": {
+              "MSG": "Voleu sortir de la pàgina quan no hàgiu desat els canvis?",
+              "NO": "No",
+              "TITLE": "S'ha canviat d'ignorar",
+              "YES": "Sí"
+          },
+          "DIALOG": {
+              "CANCEL-CHANGES": "Voleu cancel·lar tots els canvis?",
+              "SAVE-CHANGES": "Voleu desar tots els canvis?"
+          },
+          "ERROR": {
+              "CHANGE-STATUS": "S'ha produït un error en canviar l'estat del tipus d'alerta",
+              "FETCH-ALERTS-IGNORE": "S'ha produït un error en obtenir les alertes que ignoren les dades",
+              "SAVE-NEW-DATA": "S'ha produït un error en desar els estats"
+          },
+          "LOADING": {
+              "CHANGE-STATUS": "S'està canviant l'estat...",
+              "FETCH-ALERTS-IGNORE": "L'obtenció d'alertes ignoren les dades",
+              "SAVE-NEW-DATA": "S'estan desant dades..."
+          },
+          "PERMISSION": {
+              "CHANGE": "No teniu permís per ignorar les alertes de canvi!"
+          },
+          "SCREEN": {
+              "ALERT-TYPES": "Tipus d'alerta",
+              "STATION-RESULTS": "Estacions"
+          },
+          "STATION-RESULTS": {
+              "TABLE": {
+                  "HEADER": {
+                      "RESULT": "Resultat",
+                      "STATION": "Estació"
+                  },
+                  "NO-DATA": "No hi ha tipus d'estació",
+                  "TOOLTIP": {
+                      "RES-DEF": "Estació: {{stationTypeName}}\nDefinició del resultat: {{resDefName}}",
+                      "RES-DEF-AND-ALERT-TYPE": "Estació: {{stationTypeName}}\nDefinició del resultat: {{resDefName}}\nTipus d'alerta: {{alertTypeName}}",
+                      "STATION-TYPE": "Estació: {{stationTypeName}}",
+                      "STATION-TYPE-AND-ALERT-TYPE": "Estació: {{stationTypeName}}\nTipus d'alerta: {{alertTypeName}}"
+                  }
+              }
+          },
+          "TITLE": "Seleccioneu la pantalla"
+      },
+      "PERMISSION": {
+          "CONFIRM-ALERT": "No té permís per confirmar l'alerta!",
+          "CONFIRM-ALERT-ALL": "No teniu permís per confirmar les alertes!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "REDIRECT": {
+          "ERROR": {
+              "BAD-PARAMETER-FORMAT": "Format incorrecte per al paràmetre: {{value}}",
+              "FETCH-ALERTS-HISTORY-DATA": "S'ha produït un error en obtenir les dades de l'historial d'alertes",
+              "UNDEFINED-ACTION": "L'acció per a l'identificador de l'historial d'alertes no està definida",
+              "WRONG-HISTORY-ID": "Identificador d'element de l'historial incorrecte!"
+          },
+          "LOADING": {
+              "FETCH-ALERTS-HISTORY-DATA": "S'estan obtenint dades de l'historial d'alertes..."
+          },
+          "MSG": "S'està redirigint per analitzar la pàgina de l'element de l'historial d'alertes..."
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancel·lar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Esborrar filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CONFIRM-ALERT": "Confirmar alerta"
+          },
+          "HEADER": {
+              "ALER-TYPE": "Tipús d'alerta",
+              "ALERT-CONFIRM-DATETIME": "Alerta confirmada data i hora",
+              "ALERT-CONFIRM-USER": "Alerta confirmada usuari",
+              "ALERT-DETECT-DATETIME": "Alerta detectada data i hora",
+              "ALERT-OBJECT": "Objecte d'alerta",
+              "ALERT-STATION": "Alerta en estació",
+              "ALERT-TYPE-OBJECT": "Objecte tipus alerta"
+          },
+          "NO-DATA": "No hi ha alertes a mostrar"
+      },
+      "TOOLTIP": {
+          "SHOW": "Mostra informació per al tipus d'alerta: {{alertType}}"
+      }
+  },
+  "ANDON": {
+      "AVAILABILITY": "Disponibilitat",
+      "AVG-CT": "Mitjana temps de cicle",
+      "CHART": {
+          "PRODUCTION": {
+              "AXIS-Y-0": "Producció [pcs]",
+              "AXIS-Y-1": "Mitjana TC [s]",
+              "SERIES-0": "NOK",
+              "SERIES-1": "OK",
+              "SERIES-2": "Total",
+              "SERIES-3": "Objectiu",
+              "SERIES-4": "MITJ TC"
+          },
+          "STATION": {
+              "NAME": "Nom d'estació"
+          }
+      },
+      "DOWNTIME": "Temps d'inactivitat",
+      "IN-CT": "Dins de temps de cicle",
+      "MODEL-FORMAT": "Model: {{value}}",
+      "NOK": "NOK",
+      "OEE": "OEE",
+      "OK": "OK",
+      "OUT-CT": "Fora de temps de cicle",
+      "QUALITY": "Qualitat",
+      "SHIFTS-0": "Torn actual",
+      "SHIFTS-1": "Torn - 1",
+      "SHIFTS-2": "Torn - 2",
+      "TIME-FORMAT": "{{value}} min",
+      "USAGE": "Ús",
+      "WORKING-TIME": "Temps d'activitat"
+  },
+  "CHANGEOVER": {
+      "ERROR": {
+          "FETCH-MODELS": "Error obtenint models",
+          "FETCH-STATIONS": "Error obtenint estacions"
+      },
+      "INPUT": {
+          "SEARCH": {
+              "NAME": "Cerca estació..."
+          }
+      },
+      "PERMISSION": {
+          "CHANGEOVER": "No té permís per el canvi de model!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SUCCESS": {
+          "CHANGEOVER": "Canvi de model fet correctament"
+      },
+      "TABLE": {
+          "ALL": {
+              "STATION-DESC": "Totes les estacions en línia",
+              "STATION-NAME": "Tots",
+              "STATION-TYPE": "Tots"
+          },
+          "BUTTON": {
+              "ALL": "Estableixi nou model",
+              "SINGLE": "Estableixi nou model"
+          },
+          "HEADER": {
+              "CURRENT-MODEL": "Model actual",
+              "MODEL-STATUS": "Estat del model",
+              "OPTIONS": "Opcions",
+              "REQUESTED-MODEL": "Model demanat",
+              "STATION-DESC": "Descripció de l'estació",
+              "STATION-NAME": "Nom de l'estació",
+              "STATION-TYPE": "Tipús d'estació"
+          },
+          "INPUT": {
+              "LINE": {
+                  "NAME": "Revisió de línia",
+                  "NO-DATA": "--- Sense revisions ---"
+              },
+              "STATION": {
+                  "NAME": "Revisió d'estació",
+                  "NO-DATA": "--- Sense revisions ---"
+              }
+          },
+          "NO-DATA": "Sense estacions a mostrar",
+          "PLC-ONLY": "Només el PLC pot canviar de model en aquesta estació"
+      }
+  },
+  "CONFIGURATOR": {
+      "COMPONENTS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar components"
+          },
+          "SUCCESS": {
+              "SAVE": "Components desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou component"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del component",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els components de la línia",
+                  "NAME": "Nom del component"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions"
+              },
+              "NO-DATA": "No hi ha components per mostrar"
+          },
+          "TITLE": "Components"
+      },
+      "DOWNTIMES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els temps d'inactivitat"
+          },
+          "SUCCESS": {
+              "SAVE": "Els temps d'inactivitat s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegiu temps d'inactivitat nou"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del temps d'inactivitat",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir els possibles temps morts de la línia",
+                  "NAME": "Nom del temps d'inactivitat",
+                  "NUMBER": "Número de temps d'inactivitat",
+                  "PLANNED": "Defineix si el temps d'inactivitat està previst o no",
+                  "STATION-TYPE": "Nom de l'estació que pot enviar el temps d'inactivitat"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opcions",
+                  "PLANNED": "Està previst",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No hi ha temps d'inactivitat per mostrar"
+          },
+          "TITLE": "Temps morts"
+      },
+      "FAULTS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els errors"
+          },
+          "SUCCESS": {
+              "SAVE": "Els errors s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova falla"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció de la falla",
+                  "DESCRIPTION": "Aquest full serveix per definir les possibles falles de la línia",
+                  "NAME": "Nom de la falla",
+                  "NUMBER": "Número de l'avaria",
+                  "STATION-TYPE": "Nom de l'estació que pot enviar l'error"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opcions",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "Sense errors per mostrar"
+          },
+          "TITLE": "Falles"
+      },
+      "FEEDERS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els alimentadors"
+          },
+          "SUCCESS": {
+              "SAVE": "Els alimentadors s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou alimentador"
+              },
+              "DESCRIPTION": {
+                  "COMPONENT": "Nom del component",
+                  "DESC": "Descripció de l'alimentador",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els alimentadors de la línia",
+                  "ENABLE": "Defineix si l'alimentador està habilitat",
+                  "EXT-ID": "Identificació externa",
+                  "EXT-NAME": "Nom extern",
+                  "NAME": "Nom de l'alimentador",
+                  "STATION": "Nom de l'estació",
+                  "STATION-TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "COMPONENT": "Component",
+                  "DESC": "Descripció",
+                  "ENABLE": "Activa",
+                  "EXT-ID": "Identificació externa",
+                  "EXT-NAME": "Nom extern",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "STATION": "Estació",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No hi ha alimentadors per mostrar"
+          },
+          "TITLE": "Alimentadors"
+      },
+      "GLOBAL": {
+          "BUTTON": {
+              "DELETE": "Suprimeix",
+              "DISCARD-CHANGES": "Descartar els canvis",
+              "EXPORT": "Exporta",
+              "EXPORT-ALL": "Exporta totes les dades",
+              "IMPORT": "Importar",
+              "NEXT": "Pròxim",
+              "OK": "D'acord",
+              "PREV": "Anterior",
+              "RESTORE": "Restaurar",
+              "SAVE-CHANGES": "Guardar canvis"
+          },
+          "INPUT": {
+              "NEW": "[NOU]"
+          },
+          "MSG": {
+              "CHANGED-DATA": {
+                  "BUTTON": {
+                      "CANCEL": "Cancel · lar",
+                      "DISCARD": "Descartar i sortir",
+                      "SAVE": "Guardar i sortir"
+                  },
+                  "MSG": "Vols cancel·lar i no canviar de pàgina, descartar els canvis i sortir o desar i sortir?",
+                  "TITLE": "S'han canviat les dades!"
+              }
+          }
+      },
+      "MAIN": {
+          "TABLE": {
+              "HEADER": {
+                  "ID": "#",
+                  "NAME": "Nom",
+                  "NUMBER": "Número"
+              },
+              "NO-DATA": "No hi ha elements del configurador per mostrar",
+              "TYPE": {
+                  "BIG": "Gran",
+                  "SMALL": "Canvia a una taula petita"
+              }
+          }
+      },
+      "MODELS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els models"
+          },
+          "SUCCESS": {
+              "SAVE": "Models desats correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un model nou"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del model",
+                  "DESCRIPTION": "Aquesta fitxa serveix per definir els models del projecte",
+                  "ENABLED": "Defineix si el model pot passar per la línia o no",
+                  "ID": "Número del model",
+                  "NAME": "Nom del model",
+                  "NUMBER": "Número del model"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "NUMBER": "Número",
+                  "OPTIONS": "Opcions"
+              },
+              "NO-DATA": "No hi ha models per mostrar"
+          },
+          "TITLE": "Models"
+      },
+      "PARAMETERS-BIT": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar el bit de paràmetres"
+          },
+          "SUCCESS": {
+              "SAVE": "El bit de paràmetres s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou bit de paràmetre"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor per defecte del paràmetre",
+                  "DESC": "Descripció del paràmetre",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir la configuració dels paràmetres singulars",
+                  "EDITABLED": "Defineix si el paràmetre es pot modificar",
+                  "ENABLED": "Defineix si el paràmetre està habilitat",
+                  "NAME": "Nom del paràmetre",
+                  "PARAMETERS-GROUP": "Nom del grup de paràmetres al qual pertany el paràmetre",
+                  "PLC-ORDER": "Posició de la matriu de paràmetres on el PLC envia el resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "UNIT": "Unitat del paràmetre"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor per defecte",
+                  "DESC": "Descripció",
+                  "EDITABLED": "Editable",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PARAMETERS-GROUP": "Grup de paràmetres",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha bit de paràmetres per mostrar"
+          },
+          "TITLE": "Paràmetres (bit)"
+      },
+      "PARAMETERS-DEC": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els paràmetres decimals"
+          },
+          "SUCCESS": {
+              "SAVE": "Els paràmetres decimals s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou paràmetre decimal"
+              },
+              "DESCRIPTION": {
+                  "COEFFICIENT": "Coeficient que cal aplicar al paràmetre",
+                  "DEFAULT-VALUE": "Valor per defecte del paràmetre",
+                  "DESC": "Descripció del paràmetre",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir la configuració dels paràmetres singulars",
+                  "EDITABLED": "Defineix si el paràmetre es pot modificar",
+                  "ENABLED": "Defineix si el paràmetre està habilitat",
+                  "MAX-VALUE": "Valor màxim acceptat per al paràmetre",
+                  "MIN-VALUE": "Valor mínim acceptat per al paràmetre",
+                  "NAME": "Nom del paràmetre",
+                  "OFFSET": "Offset que s'ha d'aplicar al paràmetre",
+                  "PARAMETERS-GROUP": "Nom del grup de paràmetres al qual pertany el paràmetre",
+                  "PLC-ORDER": "Posició de la matriu de paràmetres on el PLC envia el resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "UNIT": "Unitat del paràmetre"
+              },
+              "HEADER": {
+                  "COEFFICIENT": "Coeficient",
+                  "DEFAULT-VALUE": "Valor per defecte",
+                  "DESC": "Descripció",
+                  "EDITABLED": "Editable",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "MAX-VALUE": "Valor màxim",
+                  "MIN-VALUE": "Valor mínim",
+                  "NAME": "Nom",
+                  "OFFSET": "Offset",
+                  "OPTIONS": "Opcions",
+                  "PARAMETERS-GROUP": "Grup de paràmetres",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha paràmetres decimals per mostrar"
+          },
+          "TITLE": "Paràmetres (decimal)"
+      },
+      "PARAMETERS-ENUM": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els paràmetres enumeració"
+          },
+          "SUCCESS": {
+              "SAVE": "La enumeració de paràmetres s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou paràmetre enumeració"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor per defecte del paràmetre",
+                  "DESC": "Descripció del paràmetre",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir la configuració dels paràmetres singulars",
+                  "EDITABLED": "Defineix si el paràmetre es pot modificar",
+                  "ENABLED": "Defineix si el paràmetre està habilitat",
+                  "ENUM-DEF": "Definició del paràmetre enum",
+                  "NAME": "Nom del paràmetre",
+                  "PARAMETERS-GROUP": "Nom del grup de paràmetres al qual pertany el paràmetre",
+                  "PLC-ORDER": "Posició de la matriu de paràmetres on el PLC envia el resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "UNIT": "Unitat del paràmetre"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor per defecte",
+                  "DESC": "Descripció",
+                  "EDITABLED": "Editable",
+                  "ENABLED": "Habilitat",
+                  "ENUM-DEF": "Definició enumeració",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PARAMETERS-GROUP": "Grup de paràmetres",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha enumeració de paràmetres per mostrar",
+              "TOGGLE": {
+                  "DISABLE": "Amaga els valors int",
+                  "ENABLE": "Mostra els valors int"
+              }
+          },
+          "TITLE": "Paràmetres (enum)"
+      },
+      "PARAMETERS-GROUPS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els grups de paràmetres"
+          },
+          "SUCCESS": {
+              "SAVE": "Els grups de paràmetres s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un grup de paràmetres nou"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del grup de paràmetres",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir grups de paràmetres",
+                  "ENABLED": "Defineix si el grup de paràmetres està habilitat",
+                  "NAME": "Nom del grup de paràmetres",
+                  "STATION-TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No hi ha grups de paràmetres per mostrar"
+          },
+          "TITLE": "Grups de paràmetres"
+      },
+      "PARAMETERS-INT": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els paràmetres enters"
+          },
+          "SUCCESS": {
+              "SAVE": "Els paràmetres sencers s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un paràmetre enter nou"
+              },
+              "DESCRIPTION": {
+                  "COEFFICIENT": "Coeficient que cal aplicar al paràmetre",
+                  "DEFAULT-VALUE": "Valor per defecte del paràmetre",
+                  "DESC": "Descripció del paràmetre",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir la configuració dels paràmetres singulars",
+                  "EDITABLED": "Defineix si el paràmetre es pot modificar",
+                  "ENABLED": "Defineix si el paràmetre està habilitat",
+                  "MAX-VALUE": "Valor màxim acceptat per al paràmetre",
+                  "MIN-VALUE": "Valor mínim acceptat per al paràmetre",
+                  "NAME": "Nom del paràmetre",
+                  "OFFSET": "Offset que s'ha d'aplicar al paràmetre",
+                  "PARAMETERS-GROUP": "Nom del grup de paràmetres al qual pertany el paràmetre",
+                  "PLC-ORDER": "Posició de la matriu de paràmetres on el PLC envia el resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "UNIT": "Unitat del paràmetre"
+              },
+              "HEADER": {
+                  "COEFFICIENT": "Coeficient",
+                  "DEFAULT-VALUE": "Valor per defecte",
+                  "DESC": "Descripció",
+                  "EDITABLED": "Editable",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "MAX-VALUE": "Valor màxim",
+                  "MIN-VALUE": "Valor mínim",
+                  "NAME": "Nom",
+                  "OFFSET": "Offset",
+                  "OPTIONS": "Opcions",
+                  "PARAMETERS-GROUP": "Grup de paràmetres",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha paràmetres enters per mostrar",
+              "TOGGLE": {
+                  "DISABLE": "Amaga els valors d'enumeració",
+                  "ENABLE": "Mostra els valors d'enumeració"
+              }
+          },
+          "TITLE": "Paràmetres (enter)"
+      },
+      "PARAMETERS-STR": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar la cadena de paràmetres"
+          },
+          "SUCCESS": {
+              "SAVE": "La cadena de paràmetres s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una cadena de paràmetres nova"
+              },
+              "DESCRIPTION": {
+                  "DEFAULT-VALUE": "Valor per defecte del paràmetre",
+                  "DESC": "Descripció del paràmetre",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir la configuració dels paràmetres singulars",
+                  "EDITABLED": "Defineix si el paràmetre es pot modificar",
+                  "ENABLED": "Defineix si el paràmetre està habilitat",
+                  "MAX-VALUE": "Valor màxim acceptat per al paràmetre",
+                  "MIN-VALUE": "Valor mínim acceptat per al paràmetre",
+                  "NAME": "Nom del paràmetre",
+                  "PARAMETERS-GROUP": "Nom del grup de paràmetres al qual pertany el paràmetre",
+                  "PLC-ORDER": "Posició de la matriu de paràmetres on el PLC envia el resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "UNIT": "Unitat del paràmetre"
+              },
+              "HEADER": {
+                  "DEFAULT-VALUE": "Valor per defecte",
+                  "DESC": "Descripció",
+                  "EDITABLED": "Editable",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "MAX-VALUE": "Valor màxim",
+                  "MIN-VALUE": "Valor mínim",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PARAMETERS-GROUP": "Grup de paràmetres",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha cap cadena de paràmetres per mostrar"
+          },
+          "TITLE": "Paràmetres (cadena)"
+      },
+      "PROCESS-TYPES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els tipus de procés"
+          },
+          "SUCCESS": {
+              "SAVE": "Els tipus de procés s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou tipus de procés"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquesta fitxa serveix per definir els diferents tipus de processos que poden realitzar les estacions de la línia",
+                  "NAME": "Nom del tipus de procés"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions"
+              },
+              "NO-DATA": "No hi ha tipus de procés per mostrar"
+          },
+          "TITLE": "Tipus de processos"
+      },
+      "PROCESSES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar processos"
+          },
+          "SUCCESS": {
+              "SAVE": "Els processos s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un procés nou"
+              },
+              "DESCRIPTION": {
+                  "BIT-NUMBER": "Número de bits del procés",
+                  "DESCRIPTION": "Aquest full serveix per definir tots els processos de la línia",
+                  "NAME": "Nom del procés",
+                  "PLC-ORDER": "Ordre del procés",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBSTATION": "Nom de la subestació"
+              },
+              "HEADER": {
+                  "BIT-NUMBER": "Número de bit",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBSTATION": "Subestació"
+              },
+              "NO-DATA": "No hi ha processos per mostrar"
+          },
+          "TITLE": "Processos"
+      },
+      "RESULT-ATT-PARAM-DEFS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar les definicions dels paràmetres del resultat"
+          },
+          "SUCCESS": {
+              "SAVE": "Les definicions dels paràmetres del resultat att s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou resultat a la definició del paràmetre att"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquest full s'utilitza per definir els atributs dels resultats. \nPer atributs entenem els límits",
+                  "HIGH-CONTROL-LIMIT": "Paràmetre que és el HCL del resultat",
+                  "HIGH-CONTROL-LIMIT-GROUP": "Grup de paràmetres que és l'HCL del resultat",
+                  "HIGH-LIMIT": "Paràmetre que és el límit alt del resultat",
+                  "HIGH-LIMIT-GROUP": "Grup de paràmetres que és el límit alt del resultat",
+                  "LOW-CONTROL-LIMIT": "Paràmetre que és el LCL del resultat",
+                  "LOW-CONTROL-LIMIT-GROUP": "Grup de paràmetres que és el LCL del resultat",
+                  "LOW-LIMIT": "Paràmetre que és el límit inferior del resultat",
+                  "LOW-LIMIT-GROUP": "Grup de paràmetres que és el límit inferior del resultat",
+                  "PROCESS": "Nom del procés per al resultat",
+                  "RES-DEF": "Nom del resultat",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "SUBSTATION": "Nom de la subestació"
+              },
+              "HEADER": {
+                  "HIGH-CONTROL-LIMIT": "Límit de control alt",
+                  "HIGH-CONTROL-LIMIT-GROUP": "Grup límit de control alt",
+                  "HIGH-LIMIT": "Límit alt",
+                  "HIGH-LIMIT-GROUP": "Grup de límit alt",
+                  "ID": "Id",
+                  "LOW-CONTROL-LIMIT": "Límit de control baix",
+                  "LOW-CONTROL-LIMIT-GROUP": "Grup límit de control baix",
+                  "LOW-LIMIT": "Límit baix",
+                  "LOW-LIMIT-GROUP": "Grup límit baix",
+                  "OPTIONS": "Opcions",
+                  "PROCESS": "Procés",
+                  "RES-DEF": "Definició del resultat",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBSTATION": "Subestació"
+              },
+              "NO-DATA": "No hi ha cap resultat a les definicions de paràmetres per mostrar"
+          },
+          "TITLE": "Resultats amb paràmetres"
+      },
+      "RESULT-DEFS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar les definicions dels resultats"
+          },
+          "SUCCESS": {
+              "SAVE": "Les definicions dels resultats s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova definició de resultat"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del resultat",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els resultats de la línia",
+                  "LIMIT-TYPE": "Defineix d'on provenen els límits del resultat",
+                  "NAME": "Nom del resultat",
+                  "PLC-ORDER": "Posició de la matriu de resultats on el resultat és enviat per PLC",
+                  "PROCESS": "Procés on es genera el resultat",
+                  "PROCESS-TYPE": "Tipus de procés on es genera el resultat",
+                  "STATION-TYPE": "Tipus d'estació on es genera el resultat",
+                  "SUBSTATION": "Subestació on es genera el resultat",
+                  "UNIT": "Unitat del resultat",
+                  "VALUE-TYPE": "Tipus de resultat"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ID": "Id",
+                  "LIMIT-TYPE": "Tipus de límit",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PLC-ORDER": "Comanda PLC",
+                  "PROCESS": "Procés",
+                  "PROCESS-TYPE": "Tipus de procés",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBSTATION": "Subestació",
+                  "UNIT": "Unitat",
+                  "VALUE-TYPE": "Tipus de valor"
+              },
+              "NO-DATA": "No hi ha definicions de resultats per mostrar"
+          },
+          "TITLE": "Definicions de resultats"
+      },
+      "REWORK-DEF-PROCESSES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els processos de definició de reelaboració"
+          },
+          "SUCCESS": {
+              "SAVE": "Els processos de definició de reelaboració s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou procés de definició de reelaboració"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquest full s'utilitza per definir diferents processos de reelaboració que es poden fer quan es torna a treballar una peça",
+                  "PROCESS": "Nom del procés per a la reelaboració",
+                  "REWORK-DEF": "Nom de la reelaboració",
+                  "REWORK-DEF-PROCESS-TYPE": "Defineix com utilitzar el procés en la definició de reelaboració",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "SUBSTATION": "Nom de la subestació"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "OPTIONS": "Opcions",
+                  "PROCESS": "Procés",
+                  "REWORK-DEF": "Definició de reelaboració",
+                  "REWORK-DEF-PROCESS-TYPE": "Tipus de procés de definició de reelaboració",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBSTATION": "Subestació"
+              },
+              "NO-DATA": "No hi ha processos de definició de reelaboració per mostrar"
+          },
+          "TITLE": "Processos de definició de reelaboració"
+      },
+      "REWORK-DEFS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar les definicions de reelaboració"
+          },
+          "SUCCESS": {
+              "SAVE": "Les definicions de reelaboració s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova definició de reelaboració"
+              },
+              "DESCRIPTION": {
+                  "AUTOREWORK": "Durant la descàrrega, el sistema detecta si hi ha un treball automàtic disponible, de manera que l'operador no ha de fer cap acció (no és necessari treure la peça de la línia)",
+                  "DESC": "Descripció de la reelaboració",
+                  "DESCRIPTION": "Aquest full serveix per definir les diferents reelaboracions que podeu tenir a la línia",
+                  "ENABLED": "Defineix si el retreball està activat o desactivat",
+                  "NAME": "Nom de la reelaboració",
+                  "STATION-TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "AUTOREWORK": "Treball automàtic",
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No hi ha definicions de reelaboració per mostrar"
+          },
+          "TITLE": "Reelaborar definicions"
+      },
+      "SHIFTS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar el torn"
+          },
+          "SUCCESS": {
+              "SAVE": "El canvi s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou torn"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del torn",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els desplaçaments de la línia",
+                  "END-TIME": "Hora de finalització del torn",
+                  "NAME": "Nom del torn",
+                  "START-TIME": "Hora d'inici del torn",
+                  "WEEKEND": "Defineix si el torn està habilitat el cap de setmana"
+              },
+              "HEADER": {
+                  "END-TIME": "Fi del temps",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "START-TIME": "L'hora d'inici",
+                  "WEEKEND": "Cap de setmana"
+              },
+              "NO-DATA": "No hi ha canvis per mostrar"
+          },
+          "TITLE": "Torns"
+      },
+      "STATION-TYPES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els tipus d'estació"
+          },
+          "SUCCESS": {
+              "SAVE": "Els tipus d'estació s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou tipus d'estació"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del tipus d'estació",
+                  "DESCRIPTION": "Aquesta fitxa serveix per definir grups d'estacions amb la finalitat d'agrupar estacions amb les mateixes característiques",
+                  "ENABLED": "Habilita/Desactiva el tipus d'estació",
+                  "FUNCTION": "Defineix si l'estació és per a prova o per a muntatge",
+                  "IS-LAST-ON-THE-LINE": "Defineix si una estació és l'última de la línia. \nS'utilitza per comptar les parts que van sortir de la línia",
+                  "IS-LOAD-REQUIRED": "Cal carregar abans de descarregar",
+                  "NAME": "Nom del tipus d'estació",
+                  "SOURCE": "Font del tipus d'estació"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "FUNCTION": "Funció",
+                  "ID": "Id",
+                  "IS-LAST-ON-THE-LINE": "És l'últim a la línia",
+                  "IS-LOAD-REQUIRED": "Es requereix càrrega",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "SOURCE": "Font"
+              },
+              "NO-DATA": "No hi ha tipus d'estació per mostrar"
+          },
+          "TITLE": "Tipus d'estacions"
+      },
+      "STATIONS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar les emissores"
+          },
+          "SUCCESS": {
+              "SAVE": "Les estacions s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una estació nova"
+              },
+              "DESCRIPTION": {
+                  "BLOCKED": "Defineix si l'estació està bloquejada",
+                  "CHANGEOVER-TYPE": "Nom del tipus de canvi",
+                  "CYCLE-NUMBER": "Número de cicle de l'estació",
+                  "DESC": "Descripció de l'estació",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir estacions singulars",
+                  "ENABLED": "Habilita/Desactiva l'estació",
+                  "EXT-ID": "Identificador extern de l'estació",
+                  "EXT-NAME": "Nom extern de l'estació",
+                  "NAME": "Nom de l'estació",
+                  "TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "BLOCKED": "Bloquejat",
+                  "CHANGEOVER-TYPE": "Tipus de canvi",
+                  "CYCLE-NUMBER": "Número de cicle",
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "EXT-ID": "Identificació externa",
+                  "EXT-NAME": "Nom extern",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "TYPE": "Tipus"
+              },
+              "NO-DATA": "No hi ha estacions per mostrar"
+          },
+          "TITLE": "Estacions"
+      },
+      "STATIONS-CHANGEOVER-ORDER": {
+          "DELETE": "Esteu segur que voleu suprimir la fila d'ordre de canvi d'estació?",
+          "ERROR": {
+              "DELETE": "S'ha produït un error en suprimir l'ordre de canvi d'estació",
+              "SAVE": "S'ha produït un error en desar l'ordre de canvi d'estació"
+          },
+          "SUCCESS": {
+              "DELETE": "L'ordre de canvi d'estació s'ha suprimit correctament",
+              "SAVE": "L'ordre de canvi d'estació s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova ordre de canvi d'estació"
+              },
+              "DESCRIPTION": {
+                  "CHANGEOVER-STATION": "Nom de l'estació de canvi",
+                  "CHANGEOVER-STATION-TYPE": "Nom del tipus d'estació de canvi",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir l'ordre de canvi de totes les estacions de la línia",
+                  "STATION": "Nom de l'estació",
+                  "STATION-TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "CHANGEOVER-STATION": "Estació de canvi",
+                  "CHANGEOVER-STATION-TYPE": "Tipus d'estació de canvi",
+                  "ID": "Id",
+                  "OPTIONS": "Opcions",
+                  "STATION": "Estació",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No es mostra cap ordre de canvi d'estacions"
+          },
+          "TITLE": "Ordre de canvi d'estacions"
+      },
+      "STATIONS-ORDER": {
+          "DELETE": "Esteu segur que voleu suprimir la fila d'ordre de l'estació?",
+          "ERROR": {
+              "DELETE": "S'ha produït un error en suprimir l'ordre de l'estació",
+              "SAVE": "S'ha produït un error en desar l'ordre de les estacions"
+          },
+          "SUCCESS": {
+              "DELETE": "La comanda de l'estació s'ha suprimit correctament",
+              "SAVE": "La comanda d'estacions s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova comanda d'estació"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquest full serveix per definir tots els processos de la línia",
+                  "NEXT-STATION": "Estació que va darrere",
+                  "NEXT-STATION-TYPE": "Tipus d'estació que va després",
+                  "PREV-STATION": "Estació que va abans",
+                  "PREV-STATION-TYPE": "Tipus d'estació que va abans"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "NEXT-STATION": "Propera estació",
+                  "NEXT-STATION-TYPE": "Següent tipus d'estació",
+                  "OPTIONS": "Opcions",
+                  "PREV-STATION": "Estació anterior",
+                  "PREV-STATION-TYPE": "Tipus d'estació anterior"
+              },
+              "NO-DATA": "No hi ha cap ordre d'estacions per mostrar"
+          },
+          "TITLE": "Ordre de les estacions"
+      },
+      "SUBBARCODES": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar els codis de barres secundaris"
+          },
+          "SUCCESS": {
+              "SAVE": "Els subcodis de barres s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un codi de barres secundari nou"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció del component",
+                  "DESCRIPTION": "Aquesta fitxa s'utilitza per definir components que estan vinculats a una carcassa en estacions de muntatge",
+                  "ENABLED": "Defineix si el component està habilitat o no",
+                  "NAME": "Nom del component",
+                  "PLC-ORDER": "Posició de la matriu on s'envia la sol·licitud del component",
+                  "REQUEST-TYPE": "Petició del component",
+                  "STATION-TYPE": "Nom del tipus d'estació",
+                  "SUBBARCODE-TYPE": "Tipus de subcodi de barres"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PLC-ORDER": "Comanda PLC",
+                  "REQUEST-TYPE": "Tipus de sol·licitud",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "SUBBARCODE-TYPE": "Tipus de codi de barres secundari"
+              },
+              "NO-DATA": "No hi ha subcodis de barres per mostrar"
+          },
+          "TITLE": "Subcodis de barres"
+      },
+      "SUBSTATIONS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar les subestacions"
+          },
+          "SUCCESS": {
+              "SAVE": "Les subestacions s'han desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova subestació"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció de la subestació",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir subestacions des d'una estació",
+                  "ENABLED": "Defineix si el component està habilitat o no",
+                  "NAME": "Nom de la subestació",
+                  "PLC-ORDER": "Ordre de la subestació",
+                  "STATION-TYPE": "Nom del tipus d'estació"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLED": "Habilitat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions",
+                  "PLC-ORDER": "Comanda PLC",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "NO-DATA": "No hi ha subestacions per mostrar"
+          },
+          "TITLE": "Subestacions"
+      },
+      "UNITS": {
+          "ERROR": {
+              "SAVE": "S'ha produït un error en desar la unitat"
+          },
+          "SUCCESS": {
+              "SAVE": "La unitat s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix una nova unitat"
+              },
+              "DESCRIPTION": {
+                  "DESC": "Descripció de la unitat",
+                  "DESCRIPTION": "Aquest full s'utilitza per definir totes les unitats de la línia",
+                  "ENABLE-STATUS": "Defineix si la unitat està habilitada o no",
+                  "NAME": "Nom de la unitat"
+              },
+              "HEADER": {
+                  "DESC": "Descripció",
+                  "ENABLE-STATUS": "Habilita l'estat",
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions"
+              },
+              "NO-DATA": "No hi ha unitats per mostrar"
+          },
+          "TITLE": "Unitats"
+      },
+      "VALUES-TYPE-ENUM-DEF": {
+          "DELETE": "Esteu segur que voleu suprimir la fila de definició d'enum del tipus de valor?",
+          "ERROR": {
+              "DELETE": "S'ha produït un error en suprimir la definició d'enumeració del tipus de valor",
+              "SAVE": "S'ha produït un error en desar el tipus de valor enum def"
+          },
+          "SUCCESS": {
+              "DELETE": "La definició d'enumeració del tipus de valor s'ha suprimit correctament",
+              "SAVE": "El tipus de valor enum def s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou tipus de valor enum def"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els valors tipus enum def de la línia i els seus valors",
+                  "NAME": "Tipus de valor enum def nom"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "NAME": "Nom",
+                  "OPTIONS": "Opcions"
+              },
+              "NO-DATA": "No hi ha valors tipus enum def per mostrar"
+          },
+          "TITLE": "Els valors tipus enum def"
+      },
+      "VALUES-TYPE-ENUM-DEF-VALUE": {
+          "DELETE": "Esteu segur que voleu suprimir la fila de valor d'enum del tipus de valor?",
+          "ERROR": {
+              "DELETE": "S'ha produït un error en suprimir el valor enum del tipus de valor",
+              "SAVE": "S'ha produït un error en desar el valor enum del tipus de valor"
+          },
+          "SUCCESS": {
+              "DELETE": "El valor d'enumeració del tipus de valor s'ha suprimit correctament",
+              "SAVE": "El valor d'enumeració del tipus de valor s'ha desat correctament"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "ADD-NEW-ITEM": "Afegeix un nou tipus de valor enum valor"
+              },
+              "DESCRIPTION": {
+                  "DESCRIPTION": "Aquest full s'utilitza per definir tots els valors tipus enum",
+                  "INT": "Valor del tipus Int",
+                  "NAME": "Enum definició nom",
+                  "STR": "Valor del tipus Str"
+              },
+              "HEADER": {
+                  "ID": "Id",
+                  "INT": "Valor int",
+                  "NAME": "Definició enumeració",
+                  "OPTIONS": "Opcions",
+                  "STR": "valor Str"
+              },
+              "NO-DATA": "No hi ha cap valor de tipus enum valor per mostrar"
+          },
+          "TITLE": "Els valors tipus enum value"
+      }
+  },
+  "CONNECTION-ERROR": {
+      "BUTTON": "Torna-ho a provar",
+      "MSG": "Error de connexió al servidor..."
+  },
+  "CT": {
+      "CHART": {
+          "PIE": {
+              "NAME": "Suma",
+              "SERIES-0": "Total dins de temps",
+              "SERIES-1": "Total fora de temps",
+              "SERIES-2": "Cap"
+          },
+          "PRODUCTION": {
+              "NAME": "Producció [pcs]",
+              "SERIES-0": "Temps de cicle",
+              "SERIES-1": "Esperar inici",
+              "SERIES-2": "Temps de màquina",
+              "SERIES-3": "Esperar finalització",
+              "SERIES-4": "Objectiu",
+              "TITLE": "Anàlisi del temps de cicle"
+          }
+      },
+      "ERROR": {
+          "FETCH-CT": "Error obtenint dades de temps de cicle"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "Voleu restaurar els filtres originals?",
+          "OPTIONS": {
+              "FIRST": "Restaura els filtres originals abans de canviar la pàgina",
+              "SECOND": "Mantenir els filtres canviats en la següent pàgina"
+          },
+          "TITLE": "Filtres canviats"
+      },
+      "PERMISSION": {
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Esborrar filtres",
+          "TITLE": "Buscar opcions de temps de cicle"
+      },
+      "TABLE": {
+          "HEADER": {
+              "CYCLE-TIME": "Temps de cicle",
+              "DEVIATION": "Desviació",
+              "GROUP": "Nom de grup",
+              "IN-TIME-COUNT": "Durant el cicle",
+              "MACHINE-TIME": "Temps de màquina",
+              "OUT-TIME-COUNT": "Fora de cicle",
+              "TARGET": "Objectiu",
+              "TOTAL-COUNT": "Recompte total",
+              "WAIT-IN-TIME": "Esperar inici",
+              "WAIT-OUT-TIME": "Esperar finalització"
+          },
+          "NO-DATA": "Sense dades de temps de cicle a mostrar"
+      }
+  },
+  "DASHBOARD": {
+      "ACTION": {
+          "DOWNLOAD": {
+              "TITLE": "Feu clic per descarregar dades o informe"
+          }
+      },
+      "BAR-CHART": {
+          "SUBTITLE": "Mitja: {{value}}",
+          "SUBTITLE-2": "Objectiu: {{value}}",
+          "TITLE": {
+              "LINE": "Temps Cicle Línia"
+          }
+      },
+      "ERROR": {
+          "FETCH-BAR-CHART": "Error en obtenir les dades del gràfic de barres",
+          "FETCH-BARCODE-LIST": "Error en obtenir la llista de codis de barres de la peça",
+          "FETCH-HISTORY": "Error en obtenir els resultats del dashboard",
+          "FETCH-PIE-CHART": "Error en obtenir les dades del gràfic de sectors"
+      },
+      "PIE-CHART": {
+          "SERIES-0": "Percentatge",
+          "SUBTITLE": "Total {{value}} ",
+          "TITLE": {
+              "LINE": "Rendiment de la línia",
+              "STATION": "Rendiment de l'estació"
+          }
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Cercar"
+          },
+          "CHANGE-FILTER-TYPE": "Canvia el tipus de filtre",
+          "CLEAN-FILTERS": "Eliminar filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "BARCODE-DATA": "Feu clic per mostrar les dades del codi de barres",
+              "PART-DATA": "Feu clic per mostrar les dades de la part",
+              "STATION-DATA": "Feu clic per mostrar les dades de l'estació"
+          },
+          "HEADER": {
+              "BARCODE": "Codi de barres",
+              "DATE-TIME": "Data i Hora",
+              "GLOBAL-RESULT": "Resultat global",
+              "MODEL": "Model",
+              "OPTION": "Opció",
+              "S-NO": "Num.",
+              "STATION": "Estació"
+          },
+          "INTERRUPTION-CAUSE": "Causa de la interrupció: {{value}}",
+          "NO-DATA": "No hi ha historial de producció a mostrar",
+          "RESULT-ERROR": "Error de resultat: {{value}}"
+      }
+  },
+  "DASHBOARD-PART": {
+      "ERROR": {
+          "FETCH-BARCODE-LIST": "Error obtenint la llista de codis de barres de peces",
+          "FETCH-RESULT-LIST": "Error obtenint els resultats de la peça",
+          "WRONG-PART": "ID de peça invàlid"
+      },
+      "INTERRUPTION-CAUSE": "Causa de la interrupció",
+      "MULTIBARCODE": {
+          "DESC": "Descripció",
+          "NAME": "Codi de barres"
+      },
+      "TABLE": {
+          "HEADER": {
+              "HIGH-LIMIT": "Límit superior",
+              "LOGIC-RESULT": "Resultat lògic",
+              "LOW-LIMIT": "Límit inferior",
+              "PROCESS-VARIABLE": "Variable de procés",
+              "RESULT": "Resultat",
+              "S-NO": "Num.",
+              "UNIT": "Unitat"
+          },
+          "NO-DATA": "No hi ha resultats a mostrar"
+      },
+      "TOOLBAR": {
+          "SHOW-BARCODE-DATA": "Feu clic per mostrar les dades del codi de barres",
+          "SHOW-STATION-DATA": "Feu clic per mostrar les dades de l'estació"
+      }
+  },
+  "DASHBOARD-STATION": {
+      "ACTION": {
+          "RESULT-TYPE": {
+              "ALL": "Feu clic per mostrar tots els resultats",
+              "PASS": "Feu clic per mostrar només els resultats de la passada"
+          }
+      },
+      "CHART": {
+          "BOX": {
+              "NAME": "Box plot"
+          },
+          "BOX-PLOT-FOR-TIME-GROUPS": {
+              "SERIES-0": "Interval de columnes",
+              "SERIES-1": "Trama de caixa",
+              "TITLE": "Box plot per a grups de temps",
+              "X-AXIS-0": "Grup",
+              "Y-AXIS-0": "Interval"
+          },
+          "CYCLE-TIME": {
+              "NAME": "Anàlisi del temps de cicle",
+              "TABLE": {
+                  "HEADER": {
+                      "F2F": "Floor to floor"
+                  }
+              }
+          },
+          "HISTOGRAM": {
+              "PLOTS-0": "Límit inferior",
+              "PLOTS-1": "Límit superior",
+              "PLOTS-2": "Mitjana",
+              "SERIES-0": "Dades",
+              "SERIES-1": "Histograma",
+              "SERIES-2": "Gauss",
+              "TITLE": "Histograma",
+              "X-AXIS-0": "Histograma",
+              "X-AXIS-1": "Dades",
+              "Y-AXIS-0": "Dades",
+              "Y-AXIS-1": "Histograma",
+              "Y-AXIS-2": "Campana de Gauss"
+          },
+          "LAST-50": {
+              "SERIES-0": "Resultat",
+              "SERIES-1": "Límit baix",
+              "SERIES-2": "Límit alt"
+          },
+          "PARETO": {
+              "SERIES-0": "Recompte total",
+              "TITLE": "Gràfic de pareto de peces fallides"
+          },
+          "PROCESS-VARIABLE": {
+              "SERIES-0": "Valor del resultat",
+              "SERIES-1": "Límit inferior",
+              "SERIES-2": "Límit superior",
+              "SERIES-3": "Límit de control inferior",
+              "SERIES-4": "Límit de control superior",
+              "SERIES-5": "Mitjana mòbil ({{value}})",
+              "TITLE": "Gràfic de variables de procés (nom: {{name}}, unitat: {{unit}})"
+          },
+          "STATISTIC-VARIABLE": {
+              "SERIES-0": "Valor del resultat",
+              "SERIES-1": "Valor mitjà",
+              "SERIES-2": "-3σ",
+              "SERIES-3": "-2σ",
+              "SERIES-4": "-1σ",
+              "SERIES-5": "1σ",
+              "SERIES-6": "2σ",
+              "SERIES-7": "3σ",
+              "TITLE": "Gràfic estadístic del procés (nom: {{name}}, unitat: {{unit}})"
+          },
+          "VIOLIN": {
+              "NAME": "Gràfic de violí"
+          }
+      },
+      "DIALOG": {
+          "MOVING-AVERAGE": {
+              "BUTTON": {
+                  "NO": "Tanca",
+                  "YES": "Canviar"
+              },
+              "TITLE": "Mitjana mòbil"
+          }
+      },
+      "ERROR": {
+          "FETCH-PARETO-DATA": "Error obtenint les dades de pareto",
+          "FETCH-RESULTS-DEF": "S'ha produït un error en obtenir la llista de definició de resultats",
+          "FETCH-SEQUENCE-DATA": "Error en obtenir els temps de les seqüències",
+          "FETCH-STATION-RESULTS": "S'ha produït un error en obtenir les dades del resultat de l'estació",
+          "WRONG-STATION": "L'identificador de l'estació no és vàlid!"
+      },
+      "SCREEN": {
+          "STATION-CYCLE-TIME": "Temps de cicle de seqüència",
+          "STATION-DATA": "Dades de l’estació",
+          "STATION-DATA-GROUP": "Dades de l'estació agrupades",
+          "STATION-PARETO": "Pareto de la estació",
+          "STATION-STATISTIC": "Estadística de l'estació"
+      },
+      "SEQUENCE": {
+          "TABLE": {
+              "AVG-TIME": "Temps mitjà",
+              "MAX-TIME": "Temps màxim",
+              "MED-TIME": "Mediana",
+              "MIN-TIME": "Temps mínim",
+              "S-NO": "#",
+              "STEP-NAME": "Noms de pas"
+          }
+      },
+      "STATISTIC": {
+          "CG": "Cg",
+          "CGK": "Cgk",
+          "CP": "Cp",
+          "CPK": "Cpk",
+          "FIRST-QUARTILE": "1r quartil",
+          "HIGH-CONTROL-LIMIT": "Límit de control alt",
+          "LOW-CONTROL-LIMIT": "Límit de control baix",
+          "MAX": "Màxim",
+          "MEAN": "Valor mitjà",
+          "MEDIAN": "Valor mitjà",
+          "MIN": "Mínim",
+          "NUMBER-OF-SAMPLES": "Nombre de mostres",
+          "STD-DEV": "Desviació estàndar",
+          "THIRD-QUARTILE": "3r quartil",
+          "TITLE": "Dades estadístiques"
+      },
+      "TABLE": {
+          "HEADER": {
+              "LAST-50-CHART": "Darrers 50 [gràfic]",
+              "LAST-50-PERCENTAGE": "Darrers 50 [%]",
+              "LAST-50-RESULTS": "Darrers 50 [P/F]",
+              "PARAMETER": "Paràmetre",
+              "S-NO": "Num."
+          },
+          "NO-DATA": "No hi ha resultats a mostrar"
+      }
+  },
+  "DIALOG": {
+      "CONFIRM": {
+          "BUTTON-NO": "No",
+          "BUTTON-YES": "Sí",
+          "MESSAGE": "Confirmar última operació",
+          "TITLE": "Confirmació de l'operació"
+      },
+      "ERROR": {
+          "BUTTON": "Confirmar",
+          "MESSAGE": "S'ha produït un error en comunicar-se amb la base de dades!",
+          "TITLE": "Error d'operació"
+      },
+      "MULTI-DECISION": {
+          "BUTTON-FIRST": "No",
+          "BUTTON-SECOND": "Potser",
+          "BUTTON-THIRD": "Sí",
+          "MESSAGE": "Heu de seleccionar la vostra decisió",
+          "TITLE": "Seleccioni el pas següent"
+      },
+      "SUCCESS": {
+          "BUTTON": "OK",
+          "MESSAGE": "Comunicació establerta amb èxit amb la base de dades!",
+          "TITLE": "Operació realitzada correctament"
+      },
+      "WAITING": {
+          "MESSAGE": "Connectant amb la base de dades...",
+          "TITLE": "Espereu, si us plau"
+      }
+  },
+  "DOWNTIME": {
+      "CHART": {
+          "COUNT-GRAPH": {
+              "SERIES-0": "Recompte total",
+              "TITLE": "Gràfic de pareto de recompte d'ocurrències de temps d'inactivitat"
+          },
+          "DURATION-GRAPH": {
+              "SERIES-0": "Temps de durada total",
+              "TITLE": "Gràfic de pareto de durada de temps d'inactivitat"
+          }
+      },
+      "ERROR": {
+          "FETCH-DOWNTIMES": "Error en obtenir l'historial de temps d'inactivitat"
+      },
+      "PERMISSION": {
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancel·lar",
+              "YES": "Cercar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "SELECT-SCREEN": {
+          "SCREEN": {
+              "DATA": "Pantalla de dades",
+              "PARETO-COUNT": "Gràfic de Pareto per recompte",
+              "PARETO-DURATION-TIME": "Gràfic de Pareto per temps de durada"
+          },
+          "TITLE": "Seleccioni la pantalla"
+      },
+      "TABLE": {
+          "DESC": "Descripció:",
+          "HEADER": {
+              "DOWNTIME-ACTIVE": "Actiu",
+              "DOWNTIME-DURATION": "Durada",
+              "DOWNTIME-INACTIVE": "Inactiu",
+              "DOWNTIME-NAME": "Nom del temps d'inactivitat",
+              "MODEL": "Model",
+              "PLANNED": "Planificat",
+              "SOURCE": "Font",
+              "STATION": "Estació"
+          },
+          "NO-DATA": "No hi ha temps d'inactivitat a mostrar"
+      }
+  },
+  "EXPORT-DATA": {
+      "ERROR": {
+          "BAD-EXCEL-TEMPLATE": "Heu de seleccionar la plantilla excel",
+          "BAD-EXPORT-FILE-TYPE": "Heu de seleccionar el tipus de fitxer d'exportació",
+          "BAD-REPORT-TYPE": "Heu de seleccionar el tipus d'informe",
+          "EXPORT-CSV": "S'ha produït un error en generar el fitxer CSV",
+          "EXPORT-CSV-NO-DATA": "No hi ha dades per exportar en el temps seleccionat",
+          "EXPORT-EXCEL": "S'ha produït un error en generar el fitxer Excel",
+          "EXPORT-REPORT": "S'ha produït un error en generar el fitxer d'informe",
+          "GENERATE-FILE": "S'ha produït un error en exportar les dades",
+          "UNDEFINED-ACTION": "Tipus de dades d'exportació no definit"
+      },
+      "SECTION": {
+          "EXPORT-DATA-CONFIGURATION": {
+              "BUTTON": {
+                  "NEXT": "Exportar dades",
+                  "PREV": "esquena"
+              },
+              "INPUT": {
+                  "EXCEL-TEMPLATE": {
+                      "DESC": "Descripció de la plantilla: {{value}}",
+                      "ERROR": "Si us plau, trieu una plantilla d'excel",
+                      "NAME": "Seleccioneu la plantilla del fitxer excel",
+                      "NO-DATA": "--- No hi ha plantilles d'excel ---",
+                      "SELECT": "--- Seleccioneu la plantilla d'excel ---"
+                  },
+                  "EXPORT-FILE-TYPE": {
+                      "ERROR": "Si us plau, trieu un tipus de fitxer d'exportació",
+                      "NAME": "Seleccioneu el tipus de fitxer d'exportació",
+                      "SELECT": "--- Seleccioneu el tipus de fitxer d'exportació ---",
+                      "TYPE-CSV": "CSV",
+                      "TYPE-EXCEL": "Excel",
+                      "TYPE-PDF": "PDF"
+                  },
+                  "REPORT-TEMPLATE": {
+                      "DESC": "Descripció de la plantilla: {{value}}",
+                      "ERROR": "Si us plau, trieu una plantilla d'informe",
+                      "NAME": "Seleccioneu la plantilla d'informe",
+                      "NO-DATA": "--- No hi ha plantilles d'informes ---",
+                      "SELECT": "--- Seleccioneu la plantilla d'informe ---"
+                  }
+              },
+              "TITLE": "Exporta la configuració de dades"
+          },
+          "SETTING-FILTERS": {
+              "ADVANCED-FILTERS": {
+                  "MSG": "(Informació important: els filtres avançats no poden funcionar per a alguns informes!)"
+              },
+              "BUTTON": {
+                  "CHANGE-FILTER-TYPE": "Canvia el tipus de filtre",
+                  "NEXT": "Pròxim"
+              },
+              "TITLE": "Establiment de filtres"
+          }
+      },
+      "STEP": {
+          "EXPORT-DATA-CONFIGURATION": "Exporta la configuració de dades",
+          "SETTING-FILTERS": "Establiment de filtres"
+      },
+      "WAITING": {
+          "CLOSE": "Amaga el diàleg",
+          "MSG": "S'està generant el fitxer en curs...<br/>Espereu o tanqueu el diàleg d'espera i, quan el fitxer ja estigui, es baixarà automàticament"
+      }
+  },
+  "FAULT": {
+      "CHART": {
+          "COUNT-GRAPH": {
+              "SERIES-0": "Recompte total",
+              "TITLE": "Gràfic de Pareto de recompte de fallades"
+          },
+          "DURATION-GRAPH": {
+              "SERIES-0": "Temps de durada total",
+              "TITLE": "Gràfic de Pareto de durada de fallades"
+          }
+      },
+      "ERROR": {
+          "FETCH-FAULTS": "S'ha produït un error en obtenir l'historial d'errors"
+      },
+      "PERMISSION": {
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SEARCH-OPTIONS": {
+          "BUTTON": {
+              "NO": "Cancel·lar",
+              "YES": "Cercar"
+          },
+          "CLEAN-FILTERS": "Eliminar filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "SELECT-SCREEN": {
+          "SCREEN": {
+              "DATA": "Pantalla de dades",
+              "PARETO-COUNT": "Gràfic de Pareto per recompte",
+              "PARETO-DURATION-TIME": "Gràfic de Pareto per temps de durada"
+          },
+          "TITLE": "Seleccioni la pantalla"
+      },
+      "TABLE": {
+          "DESC": "Descripció:",
+          "HEADER": {
+              "FAULT-ACTIVE": "Actiu",
+              "FAULT-DURATION": "Durada",
+              "FAULT-INACTIVE": "Inactiu",
+              "FAULT-NAME": "Nom de la falla",
+              "FAULT-NUMBER": "Número de fallada",
+              "MODEL": "Model",
+              "SOURCE": "Font",
+              "STATION": "Estació"
+          },
+          "NO-DATA": "No hi ha cap error a mostrar"
+      }
+  },
+  "FILTER-BOX": {
+      "ALERT-TYPE": {
+          "NAME-LM": "Tipus d'alerta",
+          "NO-DATA": "--- Sense tipus d'alerta ---"
+      },
+      "BARCODE": {
+          "CLEAR": "Esborrar",
+          "NAME-LP": "Codi de barres"
+      },
+      "DATE-FROM": {
+          "NAME": "Data d'inici"
+      },
+      "DATE-TO": {
+          "NAME": "Data de finalització"
+      },
+      "DOWNTIME": {
+          "NAME-LM": "Temps d'inactivitat",
+          "NAME-LP": "Temps d'inactivitat",
+          "NO-DATA": "--- Sense temps d'inactivitat ---"
+      },
+      "FAULT": {
+          "NAME-LM": "Fallades",
+          "NAME-LP": "Fallada",
+          "NO-DATA": "--- Sense fallades ---"
+      },
+      "FILTER-DATE-TYPE": {
+          "NAME-LP": "Tipus de data per filtrar",
+          "NO-DATA": "--- Sense tipus data per filtrar ---"
+      },
+      "FILTER-SCHEMA": {
+          "ADD": "Afegir nou esquema de filtres",
+          "APPLY": "Aplicar l'esquema de filtres seleccionat",
+          "DELETE": "Eliminar l'esquema de filtres seleccionat",
+          "DIALOG": {
+              "ADD": {
+                  "BUTTON": {
+                      "NO": "Canel·lar",
+                      "YES": "Guardar"
+                  },
+                  "ERROR": {
+                      "ADD": "Error a l'afegir l'esquema de filtre",
+                      "FILTERS": "Error a l'entrada dels filtres"
+                  },
+                  "SUCCESS": "Esquema de filtre afegit correctament!",
+                  "TABLE": {
+                      "INPUT": {
+                          "NAME": {
+                              "ERROR-REQUIRED": "Heu d'omplir el nom!",
+                              "NAME": "Nom"
+                          },
+                          "PUBLIC": {
+                              "ERROR-REQUIRED": "Heu de seleccionar el mode de l'esquema de filtres!",
+                              "NAME": "Mode d'esquema de filtres"
+                          }
+                      }
+                  },
+                  "TITLE": "Afegir esquema de filtres"
+              },
+              "DELETE": {
+                  "ERROR": {
+                      "DELETE": "Error a l'eliminar l'esquema del filtre"
+                  },
+                  "MSG": "Està segur que vol eliminar l'esquema del filtre: {{value}}?",
+                  "SUCCESS": {
+                      "DELETE": "L'esquema de filtre s'ha eliminat correctament!"
+                  }
+              },
+              "EDIT": {
+                  "ERROR": "Error a l'editar l'esquema de filtre",
+                  "MSG": "Està segur que vol actualitzar l'esquema del filtre: {{value}}?",
+                  "SUCCESS": "L'esquema del filtra s'ha editat correctament!",
+                  "TITLE": "Editar l'esquema del filtre"
+              }
+          },
+          "NAME": {
+              "NORMAL": "{{value}}",
+              "PUBLIC": "[COMPARTIR] {{value}}"
+          },
+          "NAME-LP": "Esquema del filtre",
+          "NO-DATA": "--- No hi ha esquemes guardats ---",
+          "NO-SELECT": "--- Seleccioni l'esquema de filtre ---",
+          "UPDATE": "Actualitzar l'esquema del filtre seleccionat"
+      },
+      "FILTER-TYPE": {
+          "NAME-LP": "Tipus de filtre",
+          "NO-DATA": "--- Sense tipus de filtre ---"
+      },
+      "GLOBAL-RESULT": {
+          "NAME-LM": "Resultats globals",
+          "NO-DATA": "--- No hi ha resultats globals ---"
+      },
+      "MODEL": {
+          "NAME-LM": "Models",
+          "NO-DATA": "--- Sense models ---"
+      },
+      "PRODUCTION-PLAN": {
+          "NAME-LM": "Estat del pla de producció",
+          "NAME-LP": "Estat del pla de producció",
+          "NO-DATA": "--- Sense estats del pla de producció ---"
+      },
+      "RESULT-DEF": {
+          "NAME-LM": "Definicions de resultats",
+          "NAME-LP": "Definició del resultat",
+          "NO-DATA": "--- Sense definicions de resultats ---"
+      },
+      "SHIFT": {
+          "NAME-LM": "Torns",
+          "NAME-LP": "Torn",
+          "NO-DATA": "--- Sense torns ---"
+      },
+      "STATION": {
+          "NAME-LM": "Estacions",
+          "NAME-LP": "Estació",
+          "NO-DATA": "--- Sense estacions ---"
+      },
+      "STATION-TYPE": {
+          "NAME-LM": "Tipus d’estacions",
+          "NAME-LP": "Tipus d’estació",
+          "NO-DATA": "--- Sense tipus d'estació ---"
+      },
+      "DEVICE": {
+        "NAME-LM": "Dispositius",
+        "NAME-LP": "Dispositiu",
+        "NO-DATA": "--- Sense dispositius ---"
+      }
+  },
+  "FTQ": {
+      "CHART": {
+          "PIE": {
+              "NAME": "Suma",
+              "SERIES-0": "Total OK",
+              "SERIES-1": "Total NOK",
+              "SERIES-2": "Cap"
+          },
+          "PRODUCTION": {
+              "NAME": "Producció [pcs]",
+              "SERIES-0": "NOK",
+              "SERIES-1": "OK",
+              "SERIES-2": "Total",
+              "SERIES-3": "Objectiu",
+              "TITLE": "Anàlisi FTQ"
+          }
+      },
+      "ERROR": {
+          "FETCH-FTQ": "Error en obtenir les dades FTQ"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "Voleu restaurar els filtres originals?",
+          "OPTIONS": {
+              "FIRST": "Restaura els filtres originals abans de canviar la pàgina",
+              "SECOND": "Conserveu els filtres modificats a la pàgina següent"
+          },
+          "TITLE": "Els filtres han canviat"
+      },
+      "PERMISSION": {
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Cercar"
+          },
+          "CLEAN-FILTERS": "Eliminar els filtres",
+          "TITLE": "Opcions de cerca FTQ",
+          "TITLE_TO_ENERGY": "Opcions de cerca d'Energia"
+      },
+      "TABLE": {
+          "HEADER": {
+              "DEVIATION": "Desviació",
+              "FTQ": "FTQ [%]",
+              "GROUP": "Nom del grup",
+              "PARTS-NOK": "Peces NOK",
+              "PARTS-OK": "Peces OK",
+              "PARTS-TOTAL": "Total de peces",
+              "TARGET": "Objectiu"
+          },
+          "NO-DATA": "No hi ha dades FTQ per mostrar"
+      }
+  },
+  "GAGE-RR": {
+      "BARCODE": {
+          "BUTTON": {
+              "NEXT": "Pròxim",
+              "PREV": "esquena"
+          },
+          "ERROR": {
+              "BARCODES-COUNT": "En el temps seleccionat no hi ha codis de barres! \nCanvieu l'hora i torneu-ho a provar",
+              "FETCH-BARCODES": "Error en obtenir codis de barres"
+          },
+          "INPUT": {
+              "BARCODE": {
+                  "LABEL": "{{barcode}} (Quantitat: {{quantity}})"
+              }
+          },
+          "TITLE": "Seleccioneu codis de barres per calcular ({{value}} / 10)"
+      },
+      "CALCULATION": {
+          "BUTTON": {
+              "DISABLE": "x",
+              "ENABLE": "+",
+              "GENERATE-PDF": "Generar PDF",
+              "SAVE": "Desa"
+          },
+          "ERROR": {
+              "FETCH-CALCULATION": "Error en obtenir el càlcul",
+              "FETCH-CALCULATION-DATA": "Error en obtenir dades de càlcul"
+          },
+          "RAW-TABLE": {
+              "FOOTER": {
+                  "PART-AVG": "Mitjana peça"
+              },
+              "HEADER": {
+                  "GROUP": "Grup",
+                  "TRIAL": "Prova"
+              },
+              "ROW": {
+                  "AVERAGE": "Mitjana",
+                  "RANGE": "Rang"
+              }
+          },
+          "TAB": {
+              "CHARTS": "Gràfics",
+              "PDF-PREVIEW": "Previsualitza el PDF",
+              "RAW-DATA": "Dades en brut"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "GAGE-RR": "Gage R&R",
+                  "HIGH-LIMIT": "HL",
+                  "LOW-LIMIT": "LL",
+                  "LP": "#",
+                  "PAGE": "Pàgina",
+                  "RESULT-NAME": "Nom del resultat",
+                  "UNIT": "Unitat"
+              },
+              "NO-DATA": "No hi ha càlcul per mostrar"
+          }
+      },
+      "CHART": {
+          "COMPONENTS-OF-VARIATION": {
+              "SERIES-0": "Contribució",
+              "SERIES-1": "Estudi de variació",
+              "SERIES-2": "Tolerància",
+              "TITLE": "Components de variació [%]"
+          },
+          "PART-GROUP-INTERACTION": {
+              "SERIES-0": "Mitja ({{group}})",
+              "SERIES-1": "{{group}}",
+              "TITLE": "Peça * grup interacció [{{unitName}}]"
+          },
+          "RANGE-CHART-BY-GROUP": {
+              "SERIES-0": "Mitja",
+              "SERIES-1": "Mitjana",
+              "SERIES-2": "Max",
+              "TITLE": "Gràfic de rang per grup [{{unitName}}]"
+          },
+          "RESPONSE-BY-GROUP": {
+              "SERIES-0": "Mitja",
+              "SERIES-1": "Núvol de Punts",
+              "TITLE": "Resposta per grup [{{unitName}}]"
+          },
+          "RESPONSE-BY-PART": {
+              "SERIES-0": "Mitja",
+              "SERIES-1": "Núvol de Punts",
+              "TITLE": "Resposta per peça [{{unitName}}]"
+          },
+          "TIME-DIFFERENCE-BETWEEN-TESTS": {
+              "TITLE": "Diferència de temps entre tests [min]"
+          },
+          "TREND-CHART-BY-PART": {
+              "TITLE": "Gràfic de tendència per peça [{{unitName}}]"
+          },
+          "XBAR-CHART-BY-GROUP": {
+              "SERIES-0": "Mitja",
+              "SERIES-1": "Min",
+              "SERIES-2": "Mitjana",
+              "SERIES-3": "Max",
+              "TITLE": "Gràfic de barres per grup [{{unitName}}]"
+          }
+      },
+      "CONFIG-BARCODE": {
+          "BUTTON": {
+              "CLEAR-ALL": "Esborra-ho tot",
+              "NEXT": "Calcular",
+              "NO-GROUP-FOR-BARCODE": "Definiu \"Sense grup\" per a tots els elements d'aquesta columna",
+              "PREV": "Enrere",
+              "SHOW-PART-DATA": "Mostra les dades de la peça"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "Heu d'omplir tots els camps obligatoris",
+              "FETCH-PART-DATES": "Error en obtenir les dates de la peça"
+          },
+          "INFO": {
+              "DEFAULT-GROUP-NAME": "--- Cap grup {{groupId}} ---",
+              "GROUP-COUNT": "Grup {{groupId}} ({{groupName}}): {{count}}"
+          },
+          "INPUT": {
+              "GROUP": {
+                  "NO-SELECT": "--- Cap grup ---",
+                  "NONE": "--- Cap grup {{groupId}} ---"
+              }
+          },
+          "TITLE": "Seleccioneu grups per a codis de barres",
+          "TOOLTIP": {
+              "PART-INFO": "Estació: {{stationName}}\nResultat global: {{globalResult}}"
+          }
+      },
+      "CONFIGURATION": {
+          "BUTTON": {
+              "NEXT": "Següent",
+              "PREV": "Enrere"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "Heu d'omplir tots els camps obligatoris"
+          },
+          "INPUT": {
+              "END-DATETIME": {
+                  "LABEL": "Data de finalització"
+              },
+              "MODEL": {
+                  "LABEL": "Model",
+                  "NO-DATA": "--- Sense models ---"
+              },
+              "START-DATETIME": {
+                  "LABEL": "Data d'inici"
+              },
+              "STATION-TYPE": {
+                  "LABEL": "Tipus d’estació",
+                  "NO-DATA": "--- Sense tipus d'estació ---"
+              }
+          },
+          "TITLE": "Configuració"
+      },
+      "DIALOG": {
+          "EDIT-LIMIT": {
+              "BUTTON": {
+                  "NO": "Tanca",
+                  "RESTORE-PRODUCTION": "Restaura el límit de producció",
+                  "RESTORE-TEMPLATE": "Restaura el límit de plantilla",
+                  "YES": "Desa"
+              },
+              "INPUT": {
+                  "HIGH-LIMIT": {
+                      "LABEL": "Límit alt"
+                  },
+                  "LOW-LIMIT": {
+                      "LABEL": "Límit baix"
+                  },
+                  "NAME": {
+                      "LABEL": "Nom"
+                  }
+              },
+              "TITLE": "Canvia els límits"
+          },
+          "SAVE": {
+              "BUTTON": {
+                  "BACK-TO-TEMPLATE": "Torna a desar la plantilla",
+                  "CANCEL": "Cancel·lar",
+                  "NEW-GAGE-RR": "Nou",
+                  "NEW-TEMPLATE": "Nou",
+                  "SAVE-GAGE-RR": "Desa Gage R&R",
+                  "SAVE-TEMPLATE": "Desa la plantilla",
+                  "SKIP-TEMPLATE": "Omet desar la plantilla"
+              },
+              "DESCRIPTION": {
+                  "GAGE-RR": "A Gage-RR es guarda la llista de tests amb l'ordre dels tests i la plantilla usada",
+                  "TEMPLATE": "A la plantilla es guarden la llista de resultats i els valors dels límits canviats manualment"
+              },
+              "ERROR": {
+                  "ADD-CALCULATION": "Error en afegir el càlcul",
+                  "ADD-TEMPLATE": "Error en afegir la plantilla de càlcul",
+                  "EDIT-CALCULATION": "Error en modificar el càlcul",
+                  "EDIT-TEMPLATE": "Error en modificar la plantilla de càlcul"
+              },
+              "INPUT": {
+                  "CALCULATION-DESC": {
+                      "LABEL": "Nom del càlcul"
+                  },
+                  "TEMPLATE-DESC": {
+                      "LABEL": "Descripció de la plantilla"
+                  },
+                  "TEMPLATE-NAME": {
+                      "LABEL": "Nom de la plantilla"
+                  },
+                  "TEMPLATE-STATUS": {
+                      "LABEL": "Estat de la plantilla"
+                  }
+              },
+              "SECTION": {
+                  "SAVE-GAGE-RR": "Desa gage R&R",
+                  "SAVE-TEMPLATE": "Desa la plantilla"
+              },
+              "SUCCESS": {
+                  "ADD-CALCULATION": "El càlcul s'ha afegit correctament",
+                  "EDIT-CALCULATION": "El càlcul s'ha modificat correctament"
+              },
+              "TITLE": "Deseu les dades"
+          },
+          "SELECT-REPORT-TYPE": {
+              "BUTTON": {
+                  "CLOSE": "Cancel · lar",
+                  "SAVE": "Generar"
+              },
+              "INPUT": {
+                  "REPORT-TYPE": {
+                      "NAME": "Seleccioneu el tipus d'informe",
+                      "OPTION": {
+                          "EXTENDED": "Complet",
+                          "PRIMARY": "Curt"
+                      }
+                  }
+              },
+              "TITLE": "Tipus d'informe"
+          }
+      },
+      "ERROR": {
+          "BAD-HISTORY-ID": "L'historial seleccionat té un ID incorrecte",
+          "DIFFERENT-NAMES": "Els grups han de tenir noms diferents",
+          "ONE-GROUP-REQUIRED": "Heu de seleccionar un o més grups"
+      },
+      "GROUP": {
+          "BUTTON": {
+              "NEXT": "Següent",
+              "PREV": "Enrere"
+          },
+          "INPUT": {
+              "GROUP": {
+                  "LABEL": "Nom del grup {{groupNumber}}",
+                  "OPTIONAL": " (Opcional)"
+              }
+          },
+          "TITLE": "Nom dels grups"
+      },
+      "HISTORY": {
+          "BUTTON": {
+              "NEXT": "Nou gage R&R"
+          },
+          "DIALOG": {
+              "DELETE": {
+                  "ERROR": "Error en suprimir el càlcul gage R&R",
+                  "MSG": "Esteu segur que voleu suprimir el càlcul: {{value}}?",
+                  "SUCCESS": "Gage R&R eliminat correctament"
+              }
+          },
+          "ERROR": {
+              "FETCH-CALCULATION-DATA": "Error en obtenir les dades de gage R&R",
+              "FETCH-CALCULATION-HISTORY": "Error en obtenir l'històric de càlculs de gage R&R",
+              "MANY-GROUPS": "Hi ha massa grups. \nEl nombre màxim de grups és de 3",
+              "WRONG-RESULT-DEF-ID": "El resultat seleccionat té un error: ID de definició del resultat"
+          },
+          "FILTERS": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Cerca"
+              },
+              "CLEAN-FILTERS": "Esborra els filtres",
+              "SEARCH-OPTIONS": "Opcions de cerca"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "DELETE": "Suprimeix",
+                  "LOAD": "Càrrega"
+              },
+              "HEADER": {
+                  "DESCRIPTION": "Descripció",
+                  "END-DATETIME": "Data de finalització",
+                  "MODEL": "Model",
+                  "OPTION": "Opció",
+                  "SAVE-DATETIME": "Desa la data i hora",
+                  "START-DATETIME": "Data d'inici",
+                  "STATION-TYPE": "Tipus d’estació",
+                  "TEMPLATE": "Plantilla"
+              },
+              "NO-DATA": "No hi ha històrics desats per mostrar"
+          },
+          "TITLE": "Històric"
+      },
+      "PDF": {
+          "FOOTER": {
+              "PAGE": "Pàgina {{page}} de {{pages}}"
+          },
+          "GAGE-DATA": {
+              "STATISTIC-TABLE": {
+                  "GENERATED-DATE": "Data dels càlculs"
+              }
+          },
+          "GLOBAL-DATA": {
+              "BARCODE-TABLE": {
+                  "HEADER": {
+                      "BARCODE": "Codi de barres",
+                      "ID": "ID",
+                      "TITLE": {
+                          "BARCODE": "Dades del codi de barres",
+                          "TRIALS": "Assajos"
+                      }
+                  }
+              },
+              "GROUP-TABLE": {
+                  "HEADER": {
+                      "BARCODE": "Grup",
+                      "ID": "ID",
+                      "TITLE": {
+                          "GROUP": "Dades del grup"
+                      }
+                  }
+              },
+              "TITLE": "Dades globals"
+          },
+          "MAIN-PAGE": {
+              "COPYRIGHT": "© 2020 - {{currentYear}}",
+              "TABLE": {
+                  "GENERATED-BY": "Generat per",
+                  "GENERATED-DATE": "Data  dels càlculs",
+                  "MODEL": "Model",
+                  "STATION": "Estació"
+              },
+              "TITLE": "Gage R"
+          },
+          "MESSAGE": {
+              "GENERATE": "S'està generant un fitxer d'informe PDF...",
+              "GENERATE-PAGE": "S'està generant la pàgina de resultats {{page}} de {{pages}}...",
+              "INFORMATION-PAGES": "S'està generant pàgines d'informació...",
+              "LOAD-DATA": "S'estan carregant les dades que falten...",
+              "PREPARE-FILE": "S'està preparant el fitxer pdf...",
+              "SAVE-FILE": "S'està desant el fitxer..."
+          },
+          "RESULT-TABLE": {
+              "LIMIT": {
+                  "BAD": "[VALUE] >= {{fail}}",
+                  "GOOD": "[VALUE] < {{warning}}",
+                  "WARNING": "[VALUE] >= {{warning}} AND [VALUE] < {{fail}}"
+              },
+              "TITLE": "Taula de resultats ({{number}} de {{count}})"
+          }
+      },
+      "STEP": {
+          "BARCODE": "Codis de barres",
+          "CALCULATION": "Càlculs",
+          "CONFIG-BARCODE": "Configureu els codis de barres",
+          "CONFIGURATION": "Configuració",
+          "GROUP": "Grups",
+          "HISTORY": "Històric",
+          "TEMPLATE": "Plantilla"
+      },
+      "TEMPLATE": {
+          "BUTTON": {
+              "NEXT": "Següent",
+              "PREV": "Enrere"
+          },
+          "ERROR": {
+              "FETCH-TEMPLATES": "S'ha produït un error en obtenir plantilla del Gage R&R"
+          },
+          "INPUT": {
+              "DESCRIPTION": {
+                  "LABEL": "Descripció:"
+              },
+              "TEMPLATE": {
+                  "LABEL": "Plantilla",
+                  "NO-DATA": "--- No hi ha plantilles ---",
+                  "NO-SELECT": "--- Plantilla sense ús ---"
+              }
+          },
+          "TITLE": "Seleccioneu una plantilla"
+      }
+  },
+  "GENERAL": {
+      "BOOL-STATE": {
+          "FALSE": "Fals",
+          "TRUE": "Cert"
+      },
+      "CLEAN-FILTERS": {
+          "MSG": "Vols filtres nets?",
+          "TITLE": "Filtres actius"
+      },
+      "DECISION": {
+          "NO": "No",
+          "YES": "Sí"
+      },
+      "ENABLE": {
+          "NO": "Inhabilitar",
+          "YES": "Habilitar"
+      },
+      "ENABLE-STATE": {
+          "DISABLE": "Inactiu",
+          "ENABLE": "Actiu"
+      },
+      "LOADING-DATA": "S'estan carregant dades...",
+      "LOADING-DATA-COUNT": "S'estan carregant les dades... (S'han carregat: {{value}}/{{total}} elements)",
+      "LOCK": {
+          "NO": "Desbloquejat",
+          "YES": "Bloquejat"
+      },
+      "MAIN-PAGE": "Vés a la pàgina principal",
+      "MANY-DATA": {
+          "MSG": "Vols continuar carregant dades?",
+          "TITLE": "Moltes dades"
+      },
+      "REFRESH-BACKEND-DATA": "S'estan actualitzant les dades del backend...",
+      "SELECT-INPUT": {
+          "SEARCH": "Cerca",
+          "SELECT-UNSELECT-ALL": "Seleccioneu/Desseleccioneu-ho tot"
+      },
+      "SHARED-STATE": {
+          "NORMAL": "Normal",
+          "SHARED": "Public"
+      }
+  },
+  "GLOBAL-SERVICE": {
+      "ADVANCED-FILTERS-NOT-SUPPORT": {
+          "DESC": "Aquesta secció no admet filtres avançats. \nEls filtres es canvien automàticament a filtres normals",
+          "NAME": "No s'admeten els filtres avançats"
+      },
+      "ERROR": {
+          "FETCH-APP-DATA": "S'ha produït un error en obtenir les dades de l'aplicació",
+          "FETCH-FILTER-SCHEMA": "Error en obtenir l'esquema dels filtres"
+      }
+  },
+  "HISTORY": {
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Buscar"
+          },
+          "CLEAN-FILTERS": "Esborrar filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "TABLE": {
+          "HEADERS": {
+              "APP-ID": "Identificador de l'aplicació",
+              "APP-STARTED": "S'ha iniciat l'aplicació",
+              "AUTO-RUNNING": "Funcionament automàtic",
+              "BARCODE-NAME": "Codi de barres",
+              "CHECKSUM": "Checksum",
+              "COMPONENTS": "Components",
+              "CONTROL-LOGICS": "Bits de control",
+              "CYCLE-ID": "Id de cicle",
+              "DATE-TIME": "Data & Temps",
+              "ERROR-CODE": "Codi d'error",
+              "ERROR-MSG": "Missatge d'error",
+              "GLOBAL-RESULT": "Resultat global",
+              "HIGH-LIMITS": "Límits alts",
+              "HISTORY-ID": "Id",
+              "INTERRUPTION-CAUSE": "Causa de la interrupció",
+              "IP": "IP",
+              "LOG-LEVEL": "Nivell de registre",
+              "LOG-MESSAGE": "Missatge de registre",
+              "LOW-LIMITS": "Límits baixos",
+              "MODEL-ID": "Id de model",
+              "MODEL-NUMBER": "Número de model",
+              "MODEL-VERSION": "Versió del model",
+              "MODEL-VERSIONS": "Versions de model",
+              "OEE-PARAMS": "Paràmetres",
+              "OEE-TABLE": "Taula",
+              "PORT": "Port",
+              "PROCESS-STATUS": "Estat del procés",
+              "REPEAT-ATTEMPTS": "Repetiu els intents",
+              "REQUEST": "Sol·licitud",
+              "RESPONSE": "Resposta",
+              "RESULTS": "Resultats",
+              "REWORK-BITS": "Bits de reelaboració",
+              "STATION-NAME": "Estació",
+              "STRING-RESULTS": "Resultats de strings",
+              "TIME-EXECUTION": "Temps d'execució [ms]",
+              "TYPE": "Tipus"
+          }
+      },
+      "TABS": {
+          "APP": {
+              "ERROR": {
+                  "FETCH": "S'ha produït un error en obtenir l'historial d'aplicacions"
+              },
+              "NAME": "App",
+              "NO-DATA": "No hi ha historial d'aplicacions per mostrar"
+          },
+          "CHECKING-COMPONENT": {
+              "ERROR": {
+                  "FETCH": "Error en obtenir la comprovació de l'historial de components"
+              },
+              "NAME": "Comprovació del component",
+              "NO-DATA": "No es mostra l'historial de components de comprovació"
+          },
+          "CHECKING-LOT": {
+              "ERROR": {
+                  "FETCH": "Error durant la recuperació de l'historial de lot"
+              },
+              "NAME": "S'està revisant el lot",
+              "NO-DATA": "No hi ha cap historial de lot que es mostri"
+          },
+          "CHECKING-PART": {
+              "ERROR": {
+                  "FETCH": "S'ha produït un error en obtenir l'historial de permisos de comprovació"
+              },
+              "NAME": "Part de comprovació",
+              "NO-DATA": "No s'ha de comprovar l'historial de peces per mostrar"
+          },
+          "LOADING-COMPONENT": {
+              "ERROR": {
+                  "FETCH": "Error en obtenir la càrrega de l'historial de components"
+              },
+              "NAME": "S'està carregant el component",
+              "NO-DATA": "No es mostra l'historial de components de càrrega"
+          },
+          "LOADING-LOT": {
+              "ERROR": {
+                  "FETCH": "Error durant la recuperació de l'historial de lots"
+              },
+              "NAME": "Carregant lot",
+              "NO-DATA": "No hi ha historial de lots de càrrega per mostrar"
+          },
+          "LOADING-PART": {
+              "ERROR": {
+                  "FETCH": "S'ha produït un error en obtenir el historial de càrrega"
+              },
+              "NAME": "Part de càrrega",
+              "NO-DATA": "No hi ha historial de peces de càrrega per mostrar"
+          },
+          "OEE": {
+              "ERROR": {
+                  "FETCH": "Error en obtenir l'historial OEE"
+              },
+              "NAME": "OEE",
+              "NO-DATA": "No hi ha historial de l'OEE per mostrar"
+          },
+          "SOCKET": {
+              "ERROR": {
+                  "FETCH": "S'ha produït un error en recuperar l'historial de sockets"
+              },
+              "NAME": "Endoll",
+              "NO-DATA": "No hi ha historial de socket per mostrar"
+          },
+          "UNLOADING": {
+              "ERROR": {
+                  "FETCH": "Error en recuperar el historial de descàrregues"
+              },
+              "NAME": "Descàrrega",
+              "NO-DATA": "No hi ha historial de descàrregues per mostrar"
+          }
+      }
+  },
+  "LANGUAGE": {
+      "ca": "Català",
+      "en": "Anglès",
+      "es": "Espanyol",
+      "pl": "Polonès",
+      "SELECT": "Trieu l'idioma"
+  },
+  "MAIN-MENU": {
+      "ACCESS-MANAGEMENT": "Gestió d’accessos",
+      "AIR-COMPRESSED-ANDON": "Andon d'aire comprimit",
+      "ALERTS": "Alertes",
+      "ALERTS-HISTORY": "Alertes",
+      "ALERTS-MANAGEMENT": "Gestió",
+      "ANDON": "Andon",
+      "APPLICATION": "Aplicació",
+      "CHANGEOVER": "Canvi de model",
+      "CONFIGURATOR": "Configurador",
+      "CYCLE-TIMES": "Temps de cicle",
+      "DASHBOARD": "Panell",
+      "DEBUG": "Depurar",
+      "DEBUG-OPC": "OPC",
+      "DOWNTIMES": "Temps d'inactivitat",
+      "ENERGY-MODULE": "Mòdul d'energia",
+      "ENERGY-ANDON": "Andon d'energia",
+      "ENERGY-PRODUCTION": "Consum Producció",
+      "EXCEL-TEMP": "Plantilles Excel",
+      "FAULTS": "Fallades",
+      "FTQ": "FTQ",
+      "GAGE-RR": "Gage R&R",
+      "GROUP-MANAGEMENT": "Gestió del grup",
+      "MANAGEMENT": "Gestió",
+      "MENU-MANAGEMENT": "Gestió de menús",
+      "MES-BOM": "BOM",
+      "MES-PRODUCTION-PLAN": "Pla de producció",
+      "MODELS": "Models",
+      "NELSON-RULES-ANALYZE": "Nelson governa",
+      "OEE": "OEE",
+      "OEE-STATION": "OEE per estació",
+      "PARAMETERS": "Paràmetres",
+      "PARAMETERS-MANAGEMENT": "Paràmetres",
+      "PARTS": "Peces",
+      "PERMISSION-MANAGEMENT": "Gestió de permisos",
+      "PERMISSION-PRODUCTION": "Producció de permís",
+      "PERMISSION-WEB": "Permisos web",
+      "PRODUCTION-ROLE": "Paper de producció",
+      "PRODUCTION-USER": "Usuari de producció",
+      "REPORT-TEMPLATES": "Plantilles d'informes",
+      "REWORK-INS": "Instruccions per la reelaboració",
+      "ROLE-MANAGEMENT": "Gestió de rols",
+      "SETTINGS": "Configuració",
+      "STATIONS": "Estacions",
+      "STATS": "Estadística",
+      "TOOLS": "Eines",
+      "USER-MANAGEMENT": "Gestió d’usuaris"
+    },
+  "MES-BOM": {
+      "BOM-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nom",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "BOM-DESC": {
+                      "LABEL": "Descripció de la BOM"
+                  },
+                  "BOM-ENABLE": {
+                      "LABEL": "Habilitació de BOM"
+                  },
+                  "BOM-MODEL": {
+                      "LABEL": "Model"
+                  },
+                  "BOM-NAME": {
+                      "LABEL": "Nom BOM"
+                  },
+                  "BOM-VERSION": {
+                      "LABEL": "Versió BOM"
+                  }
+              }
+          }
+      },
+      "BOM-STRUCTURE": {
+          "BOM-NAME": "BOM"
+      },
+      "BUTTON": {
+          "ADD-BOM": "Afegeix una nova BOM",
+          "ADD-COMPONENT": "Afegeix un nou component",
+          "DELETE-BOM": "Suprimeix BOM",
+          "DELETE-COMPONENT": "Suprimeix el component",
+          "DISCARD-BOM-CHANGES": "Descarta els canvis de BOM",
+          "DUPLICATE-BOM": "Duplicar",
+          "EDIT-BOM": "Edita BOM",
+          "EDIT-COMPONENT": "Edita el component",
+          "SAVE-BOM": "Desa BOM"
+      },
+      "COMPONENT-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nom",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "ALARM-LEVEL": {
+                      "LABEL": "Nivell d'alarma"
+                  },
+                  "BARCODE-PATTERN": {
+                      "LABEL": "Patró de codi de barres"
+                  },
+                  "COMPONENT": {
+                      "LABEL": "Component"
+                  },
+                  "CONSUMPTION": {
+                      "LABEL": "El consum"
+                  },
+                  "IS-IDENTIFIABLE": {
+                      "LABEL": "És identificable"
+                  }
+              }
+          }
+      },
+      "DIALOG": {
+          "COMPONENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancelar",
+                  "SAVE": "Desa"
+              },
+              "ERROR": {
+                  "BAD-ALARM-LEVEL": "Heu de configurar el nivell d'alarma!",
+                  "BAD-BARCODE-PATTERN": "Heu d'establir un patró de codi de barres!",
+                  "BAD-COMPONENT-ID": "Heu de seleccionar el component!",
+                  "BAD-CONSUMPTION": "Cal configurar el consum!",
+                  "BAD-IS-IDENTIFIABLE": "Heu de posar una bandera identificable!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nom per a un element addicional amb valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor per a un element addicional amb nom: {{value}}",
+                              "NO-UNIQUE-NAMES": "Totes les dades addicionals han de tenir noms únics!"
+                          },
+                          "LABEL": "Dades addicionals",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Afegeix dades addicionals",
+                                  "DELETE": "Suprimeix"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nom",
+                                  "OPTIONS": "Opcions",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "Sense dades addicionals!"
+                          }
+                      },
+                      "ALARM-LEVEL": {
+                          "LABEL": "Nivell d'alarma"
+                      },
+                      "BARCODE-PATTERN": {
+                          "LABEL": "Patró de codi de barres"
+                      },
+                      "COMPONENT": {
+                          "LABEL": "Component",
+                          "NO-DATA": "--- Sense components ---"
+                      },
+                      "CONSUMPTION": {
+                          "LABEL": "El consum"
+                      },
+                      "IS-IDENTIFIABLE": {
+                          "LABEL": "És identificable"
+                      },
+                      "LOT-LIST": {
+                          "ERROR": {
+                              "MISSING-BARCODE-PATTERN": "Falta el patró de codi de barres per a l'article del lot (Descripció: {{desc}}, quantitat: {{quantitat}})",
+                              "MISSING-DESC": "Falta la descripció de l'element del lot (patró de codi de barres: {{barcodePattern}}, quantitat: {{quantity}})",
+                              "MISSING-QUANTITY": "Falta quantitat per a l'article del lot (Descripció: {{desc}}, patró de codi de barres: {{barcodePattern}})"
+                          },
+                          "LABEL": "Llista de lots",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Afegeix lot",
+                                  "DELETE": "Suprimeix"
+                              },
+                              "HEADER": {
+                                  "BARCODE-PATTERN": "Patró de codi de barres",
+                                  "DESC": "Descripció",
+                                  "OPTIONS": "Opcions",
+                                  "QUANTITY": "Quantitat"
+                              },
+                              "NO-DATA": "No hi ha gaires!"
+                          }
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegeix un component",
+                  "DUPLICATE": "Component duplicat",
+                  "EDIT": "Edita el component"
+              }
+          },
+          "DELETE-BOM": "Voleu suprimir la BOM: {{value}}?",
+          "DELETE-COMPONENT": "Voleu suprimir un component (patró de codi de barres: {{value}}) de la BOM actual?",
+          "DISCARD-BOM-CHANGES": "Voleu descartar tots els canvis a la BOM?",
+          "MANAGEMENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancel · lar",
+                  "SAVE": "Continua"
+              },
+              "ERROR": {
+                  "BAD-BOM-ENABLE": "Heu d'activar BOM!",
+                  "BAD-BOM-NAME": "Heu d'establir el nom de la BOM!",
+                  "BAD-MODEL-ID": "Has de triar el model!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nom per a un element addicional amb valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor per a un element addicional amb nom: {{value}}",
+                              "NO-UNIQUE-NAMES": "Totes les dades addicionals han de tenir noms únics!"
+                          },
+                          "LABEL": "Dades addicionals",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Afegeix dades addicionals",
+                                  "DELETE": "Suprimeix"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nom",
+                                  "OPTIONS": "Opcions",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "Sense dades addicionals!"
+                          }
+                      },
+                      "BOM-DESC": {
+                          "LABEL": "Descripció"
+                      },
+                      "BOM-ENABLE": {
+                          "LABEL": "Activa"
+                      },
+                      "BOM-NAME": {
+                          "LABEL": "Nom"
+                      },
+                      "MODEL": {
+                          "LABEL": "Model",
+                          "NO-DATA": "--- Sense models ---"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegeix BOM",
+                  "DUPLICATE": "Duplicar BOM",
+                  "EDIT": "Edita BOM"
+              }
+          },
+          "SAVE-BOM-CHANGES": "Voleu desar tots els canvis a la BOM?"
+      },
+      "ERROR": {
+          "CHANGE-STATUS-BOM": "S'ha produït un error en canviar l'estat de la BOM",
+          "DUPLICATE-EMPTY-BOM": "No es pot duplicar la BOM buida!",
+          "FETCH-BOM-DATA": "S'ha produït un error en obtenir les dades de la BOM",
+          "FETCH-BOM-LIST": "S'ha produït un error en obtenir la llista de BOM",
+          "SAVE-NEW-DATA": "S'ha produït un error en desar dades noves"
+      },
+      "LOADING": {
+          "CHANGE-STATUS": "S'està canviant l'estat en curs...",
+          "DATA": "S'estan carregant les dades de la BOM...",
+          "LIST": "S'està carregant la llista de BOM...",
+          "SAVING": "S'estan desant dades noves..."
+      },
+      "LOT-LIST": {
+          "TABLE": {
+              "HEADER": {
+                  "BARCODE-PATTERN": "Patró de codi de barres",
+                  "DESC": "Descipció",
+                  "QUANTITY": "Quantitat"
+              },
+              "NO-DATA": "No hi ha gaire a mostrar!"
+          }
+      },
+      "MESSAGE": {
+          "EDITED-BOM": {
+              "MESSAGE": "Has editat BOM! \nQuè vols fer?",
+              "OPTION": {
+                  "NO": "Descartar BOM i sortir",
+                  "YES": "Quedat aquí"
+              },
+              "TITLE": "BOM editat"
+          }
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No teniu permís per canviar l'estat de la BOM!",
+          "MODIFY": "No teniu permís per modificar BOM!"
+      },
+      "SECTION": {
+          "BOM-DATA": "Dades de BOM",
+          "BOM-STRUCTURE": "Estructura BOM",
+          "COMPONENT-DATA": "Dades dels components",
+          "LOT-LIST": "Llista de lots"
+      },
+      "TABLE": {
+          "HEADER": {
+              "BOM-NAME": "Nom",
+              "BOM-STATE": "Estat",
+              "BOM-VERSION": "Versió",
+              "LP": "#",
+              "MODEL": "Model",
+              "OPTIONS": "Opcions"
+          },
+          "INPUT": {
+              "VERSION": "ver. \n{{value}}"
+          },
+          "NO-DATA": "No hi ha BOM per mostrar!",
+          "TOOLTIP": {
+              "BOM-NAME": "Mostra el nom de la BOM: {{value}}"
+          }
+      },
+      "TITLE": "Llista de BOM"
+  },
+  "MES-PROD-PLAN": {
+      "DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "NAME": "Nom",
+                  "VALUE": "Valor"
+              },
+              "INPUT": {
+                  "BOM-NAME": "BOM",
+                  "PRODUCTION-PLAN-NAME": "Nom del pla",
+                  "QUANTITY": "Quantitat"
+              },
+              "NO-DATA": "No hi ha dades del pla de producció per mostrar!"
+          },
+          "TITLE": "Dades del pla de producció"
+      },
+      "DIALOG": {
+          "CANCEL-PRODUCTION-PLAN": "Voleu cancel·lar el pla de producció: {{value}}?",
+          "MANAGEMENT": {
+              "BUTTON": {
+                  "CLOSE": "Cancel · lar",
+                  "SAVE": "Desa"
+              },
+              "ERROR": {
+                  "BAD-BOM-ID": "Heu de seleccionar BOM!",
+                  "BAD-PROD-PLAN-NAME": "Heu de definir el nom del pla de producció!",
+                  "BAD-QUANTITY": "Heu d'establir la quantitat del pla de producció!"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "ADDITIONAL-DATA": {
+                          "ERROR": {
+                              "MISSING-NAME": "Falta el nom per a un element addicional amb valor: {{value}}",
+                              "MISSING-VALUE": "Falta un valor per a un element addicional amb nom: {{value}}",
+                              "NO-UNIQUE-NAMES": "Totes les dades addicionals han de tenir noms únics!"
+                          },
+                          "LABEL": "Dades addicionals",
+                          "TABLE": {
+                              "BUTTON": {
+                                  "ADD": "Afegeix dades addicionals",
+                                  "DELETE": "Suprimeix"
+                              },
+                              "HEADER": {
+                                  "NAME": "Nom",
+                                  "OPTIONS": "Opcions",
+                                  "VALUE": "Valor"
+                              },
+                              "NO-DATA": "Sense dades addicionals!"
+                          }
+                      },
+                      "BOM": {
+                          "LABEL": "BOM",
+                          "NO-DATA": "--- Sense BOM ---"
+                      },
+                      "PROD-PLAN-NAME": {
+                          "LABEL": "Nom del pla"
+                      },
+                      "QUANTITY": {
+                          "LABEL": "Quantitat"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegeix un pla de producció",
+                  "DUPLICATE": "Pla de producció duplicat",
+                  "EDIT": "Edita el pla de producció"
+              }
+          },
+          "START-PRODUCTION-PLAN": "Voleu començar el pla de producció: {{value}}? \nEl pla de producció actiu actual s'aturarà!",
+          "STOP-PRODUCTION-PLAN": "Voleu aturar el pla de producció: {{value}}?"
+      },
+      "ERROR": {
+          "CHANGE-ORDER-PRODUCTION-PLAN": "S'ha produït un error en canviar l'ordre del pla de producció",
+          "CHANGE-STATUS-PRODUCTION-PLAN": "S'ha produït un error en canviar l'estat del pla de producció",
+          "DUPLICATE-EMPTY-PROD-PLAN": "No es pot duplicar el pla de producció buit!",
+          "FETCH-PRODUCTION-PLAN-DATA": "S'ha produït un error en obtenir les dades del pla de producció",
+          "FETCH-PRODUCTION-PLAN-LIST": "S'ha produït un error en obtenir la llista del pla de producció",
+          "SAVE-NEW-DATA": "S'ha produït un error en desar dades noves"
+      },
+      "HISTORY": {
+          "TABLE": {
+              "HEADER": {
+                  "DATETIME": "Data i hora",
+                  "STATUS": "Estat"
+              },
+              "NO-DATA": "No hi ha cap historial del pla de producció per mostrar!"
+          },
+          "TITLE": "Història del pla de producció"
+      },
+      "LOADING": {
+          "CHANGE-ORDER": "Canvi d'ordre en curs...",
+          "CHANGE-STATUS": "S'està canviant l'estat en curs...",
+          "DATA": "S'estan carregant les dades del pla de producció...",
+          "LIST": "S'està carregant la llista del pla de producció...",
+          "SAVING": "S'estan desant dades noves..."
+      },
+      "MAIN": {
+          "BUTTON": {
+              "ADD": "Afegeix un nou pla de producció",
+              "CANCEL": "Cancel · lar",
+              "CLEAN-FILTER": "Netegeu els filtres",
+              "DUPLICATE": "Duplicar",
+              "EDIT": "Edita",
+              "START": "Començar",
+              "STOP": "Atura"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "ACTION": "Acció",
+                  "BOM-NAME": "BOM",
+                  "CURRENT-STATUS": "Estat actual",
+                  "CURRENT-STATUS-DATETIME": "Estat datahora",
+                  "MODEL": "Model",
+                  "OPTIONS": "Opcions",
+                  "ORDER": "Ordre",
+                  "PRODUCTION-PLAN-NAME": "Nom del pla",
+                  "QUANTITY": "Quantitat"
+              },
+              "NO-DATA": "No hi ha cap pla de producció per mostrar!",
+              "TOOLTIP": {
+                  "BOM-NAME": "Nom de la Llista de Materials: {{value}}",
+                  "PRODUCTION-PLAN-NAME": "Mostra el pla de producció: {{value}}"
+              }
+          },
+          "TITLE": "Llistat de plans de producció"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No teniu permís per canviar el pla de producció d'estat!",
+          "MODIFY": "No teniu permís per modificar el pla de producció!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tanca",
+              "YES": "Cerca"
+          },
+          "CLEAN-FILTERS": "Netegeu els filtres",
+          "TITLE": "Opcions de cerca"
+      }
+  },
+  "MODELS": {
+      "DIALOG": {
+          "DUPLICATE-MODEL": {
+              "BUTTON": {
+                  "NO": "Tancar",
+                  "YES": "Duplicar"
+              },
+              "ERROR": {
+                  "BAD-BASE-MODEL": "Model de base dolent",
+                  "BAD-MODEL-NAME": "Nom de model nou incorrecte",
+                  "DUPLICATE-MODEL": "S'ha produït un error en crear el model nou"
+              },
+              "FIELD": {
+                  "BASE-MODEL": "Model base",
+                  "MODEL-DESC": "Descripció del nou model",
+                  "MODEL-ENABLE": "Activació del nou model",
+                  "MODEL-NAME": "Nom del model nou",
+                  "MODEL-NUMBER": "Nou número de model",
+                  "NO-BASE-MODEL": "--- Sense models ---"
+              },
+              "SUCCESS": {
+                  "DUPLICATE": "Model duplicat amb èxit"
+              },
+              "TITLE": "Model duplicat"
+          },
+          "EDIT-MODEL": {
+              "BUTTON": {
+                  "NO": "Tancar",
+                  "YES": "Editar"
+              },
+              "ERROR": {
+                  "BAD-MODEL-NAME": "Heu d'escriure el nom del model!",
+                  "EDIT-MODEL": "Error en editar el model"
+              },
+              "FIELD": {
+                  "MODEL-DESC": "Descripció del model",
+                  "MODEL-ENABLE": "Activació del model",
+                  "MODEL-NAME": "Nom del model",
+                  "MODEL-NUMBER": "Número de model"
+              },
+              "SUCCESS": {
+                  "EDIT": "Model editat correctament"
+              },
+              "TITLE": "Editar model"
+          }
+      },
+      "ERROR": {
+          "CHANGE-MODEL-STATUS": "Error en canviar l'estat del model",
+          "FETCH-MODELS": "S'ha produït un error en obtenir els models"
+      },
+      "INPUT": {
+          "SEARCH": {
+              "NAME": "Cercar el model..."
+          }
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No té permís per canviar l'estat del model!",
+          "CREATE-MODEL": "No té permís per crear un model!",
+          "EDIT-MODEL": "No té permís per crear un model!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "DUPLICATE": "Duplicar",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "ID": "#",
+              "MODEL": "Model",
+              "MODEL-DESC": "Descripció del model",
+              "MODEL-MODIFY": "Darrera modificació",
+              "MODEL-STATE": "Estat del model",
+              "OPTIONS": "Opcions"
+          },
+          "NO-DATA": "No hi ha models a mostrar"
+      }
+  },
+  "NELSON-RULES": {
+      "CALCULATION": {
+          "BUTTON": {
+              "DISABLE": "x",
+              "ENABLE": "+",
+              "GENERATE-PDF": "Generar PDF",
+              "SAVE": "Desa"
+          },
+          "ERROR": {
+              "FETCH-CALCULATION": "S'ha produït un error en obtenir el càlcul",
+              "FETCH-CALCULATION-DATA": "S'ha produït un error en obtenir les dades de càlcul"
+          },
+          "TAB": {
+              "ANALYZE": "Analitzar",
+              "PDF-PREVIEW": "Vista prèvia del PDF"
+          },
+          "TABLE": {
+              "HEADER": {
+                  "LP": "#",
+                  "NR1": "[NR1]\nUna mostra està totalment fora de control",
+                  "NR2": "[NR2]\nExisteix algun biaix prolongat",
+                  "NR3": "[NR3]\nExisteix una tendència",
+                  "NR4": "[NR4]\nAquesta gran oscil·lació està més enllà del soroll",
+                  "NR5": "[NR5]\nHi ha una tendència mitjana que les mostres estiguin mitjanament fora de control",
+                  "NR6": "[NR6]\nHi ha una forta tendència a que les mostres estiguin lleugerament fora de control",
+                  "NR7": "[NR7]\nAmb 1 desviació estàndard, s'esperaria una major variació",
+                  "NR8": "[NR8]\nSaltar de dalt a baix mentre es perd la primera banda de desviació estàndard rarament és aleatori",
+                  "RESULT-DEF-NAME": "Nom definitiu del resultat"
+              },
+              "NO-DATA": "No hi ha definicions de resultats per mostrar"
+          }
+      },
+      "CONFIGURATION": {
+          "BUTTON": {
+              "NEXT": "Pròxim",
+              "PREV": "esquena"
+          },
+          "ERROR": {
+              "ALL-FIELDS-REQUIRED": "Heu d'omplir tots els camps obligatoris!"
+          },
+          "INPUT": {
+              "END-DATETIME": {
+                  "LABEL": "Data de finalització"
+              },
+              "MODEL": {
+                  "LABEL": "Model",
+                  "NO-DATA": "--- Sense models ---"
+              },
+              "START-DATETIME": {
+                  "LABEL": "Data d'inici"
+              },
+              "STATION-TYPE": {
+                  "LABEL": "Tipus d'estació",
+                  "NO-DATA": "--- Sense tipus d'estació ---"
+              }
+          },
+          "TITLE": "Configuració"
+      },
+      "DIALOG": {
+          "SAVE": {
+              "BUTTON": {
+                  "BACK-TO-TEMPLATE": "Torna per desar la plantilla",
+                  "CANCEL": "Cancel · lar",
+                  "NEW-NELSON-RULES": "Nou",
+                  "NEW-TEMPLATE": "Nou",
+                  "SAVE-NELSON-RULES": "Salva les regles de Nelson",
+                  "SAVE-TEMPLATE": "Desa la plantilla",
+                  "SKIP-TEMPLATE": "Omet desar la plantilla"
+              },
+              "DESCRIPTION": {
+                  "NELSON-RULES": "A les regles de Nelson es guarda la configuració de l'anàlisi i la plantilla utilitzada",
+                  "TEMPLATE": "A la plantilla s'està desant la llista de resultats"
+              },
+              "ERROR": {
+                  "ADD-CALCULATION": "S'ha produït un error en afegir el càlcul",
+                  "ADD-TEMPLATE": "S'ha produït un error en afegir la plantilla de càlcul",
+                  "EDIT-CALCULATION": "S'ha produït un error en modificar el càlcul",
+                  "EDIT-TEMPLATE": "S'ha produït un error en modificar la plantilla de càlcul"
+              },
+              "INPUT": {
+                  "CALCULATION-DESC": {
+                      "LABEL": "Nom del càlcul"
+                  },
+                  "TEMPLATE-DESC": {
+                      "LABEL": "Descripció de la plantilla"
+                  },
+                  "TEMPLATE-NAME": {
+                      "LABEL": "Nom de la plantilla"
+                  },
+                  "TEMPLATE-STATUS": {
+                      "LABEL": "Estat de la plantilla"
+                  }
+              },
+              "SECTION": {
+                  "SAVE-NELSON-RULES": "Salvem les regles de Nelson",
+                  "SAVE-TEMPLATE": "Desa la plantilla"
+              },
+              "SUCCESS": {
+                  "ADD-CALCULATION": "El càlcul s'ha afegit correctament",
+                  "EDIT-CALCULATION": "Càlcul modificat correctament"
+              },
+              "TITLE": "Guarda les dades"
+          }
+      },
+      "ERROR": {
+          "BAD-HISTORY-ID": "L'historial seleccionat té una identificació incorrecta"
+      },
+      "HISTORY": {
+          "BUTTON": {
+              "NEXT": "Les noves regles de Nelson"
+          },
+          "DIALOG": {
+              "DELETE": {
+                  "ERROR": "S'ha produït un error en suprimir les dades de càlcul de regles Nelson",
+                  "MSG": "Esteu segur que voleu suprimir el càlcul: {{value}}?",
+                  "SUCCESS": "Les regles de Nelson s'han eliminat correctament"
+              }
+          },
+          "ERROR": {
+              "FETCH-CALCULATION-DATA": "S'ha produït un error en obtenir les dades de càlcul de les regles de Nelson",
+              "FETCH-CALCULATION-HISTORY": "S'ha produït un error en obtenir l'historial de càlcul de les regles de Nelson",
+              "WRONG-RESULT-DEF-ID": "El resultat seleccionat té un ID de definició de resultat incorrecte"
+          },
+          "FILTERS": {
+              "BUTTON": {
+                  "NO": "Cancel · lar",
+                  "YES": "Cerca"
+              },
+              "CLEAN-FILTERS": "Netegeu els filtres",
+              "SEARCH-OPTIONS": "Opcions de cerca"
+          },
+          "TABLE": {
+              "BUTTON": {
+                  "DELETE": "Suprimeix",
+                  "LOAD": "Carrega"
+              },
+              "HEADER": {
+                  "DESCRIPTION": "Descripció",
+                  "END-DATETIME": "Data de finalització",
+                  "MODEL": "Model",
+                  "OPTION": "Opció",
+                  "SAVE-DATETIME": "Guarda data",
+                  "START-DATETIME": "Data d'inici",
+                  "STATION-TYPE": "Tipus d'estació",
+                  "TEMPLATE": "Plantilla"
+              },
+              "NO-DATA": "No hi ha historials desats per mostrar"
+          },
+          "TITLE": "Història"
+      },
+      "PDF": {
+          "FOOTER": {
+              "PAGE": "Pàgina {{page}} de {{pages}}"
+          },
+          "INFO-PAGE": {
+              "DATA": {
+                  "NR1": {
+                      "DESC": "Un punt és més de 3 desviacions estàndard de la mitjana",
+                      "ID": "NR1",
+                      "NAME": "Una mostra està totalment fora de control"
+                  },
+                  "NR2": {
+                      "DESC": "Nou (o més) punts seguits estan al mateix costat de la mitjana",
+                      "ID": "NR2",
+                      "NAME": "Existeix algun biaix prolongat"
+                  },
+                  "NR3": {
+                      "DESC": "Sis (o més) punts seguits augmenten (o disminueixen) contínuament",
+                      "ID": "NR3",
+                      "NAME": "Existeix una tendència"
+                  },
+                  "NR4": {
+                      "DESC": "Catorze (o més) punts seguits s'alternen en direcció, augmentant i després decreixent",
+                      "ID": "NR4",
+                      "NAME": "Aquesta gran oscil·lació està més enllà del soroll"
+                  },
+                  "NR5": {
+                      "DESC": "Dos (o tres) de cada tres punts seguits són més de 2 desviacions estàndard de la mitjana en la mateixa direcció",
+                      "ID": "NR5",
+                      "NAME": "Hi ha una tendència mitjana que les mostres estiguin mitjanament fora de control"
+                  },
+                  "NR6": {
+                      "DESC": "Quatre (o cinc) de cada cinc punts seguits són més d'1 desviació estàndard de la mitjana en la mateixa direcció",
+                      "ID": "NR6",
+                      "NAME": "Hi ha una forta tendència a que les mostres estiguin lleugerament fora de control"
+                  },
+                  "NR7": {
+                      "DESC": "Quinze punts seguits estan tots dins d'una desviació estàndard de la mitjana a banda i banda de la mitjana",
+                      "ID": "NR7",
+                      "NAME": "Amb 1 desviació estàndard, s'esperaria una major variació"
+                  },
+                  "NR8": {
+                      "DESC": "Existeixen vuit punts seguits, però cap dins d'una desviació estàndard de la mitjana, i els punts es troben en ambdues direccions des de la mitjana",
+                      "ID": "NR8",
+                      "NAME": "Saltar de dalt a baix mentre es perd la primera banda de desviació estàndard rarament és aleatori"
+                  }
+              },
+              "TABLE": {
+                  "HEADER": {
+                      "DESC": "Descipció",
+                      "ID": "ID",
+                      "NAME": "Nom"
+                  }
+              },
+              "TITLE": "Pàgina d'informació"
+          },
+          "MAIN-PAGE": {
+              "COPYRIGHT": "© 2020 - {{currentYear}}",
+              "TABLE": {
+                  "DATE-FROM": "Data d'inici",
+                  "DATE-TO": "Data de finalització",
+                  "GENERATED-BY": "Generat per",
+                  "GENERATED-DATE": "Data generada",
+                  "MODEL": "Model",
+                  "STATION-TYPE": "Tipus d'estació"
+              },
+              "TITLE": "Informe de control de processos\nutilitzant el mètode Nelson Rules"
+          },
+          "MESSAGE": {
+              "GENERATE": "S'està generant un fitxer d'informe pdf...",
+              "INFORMATION-PAGES": "S'estan generant pàgines d'informació...",
+              "SAVE-FILE": "S'està desant el fitxer..."
+          },
+          "RESULT-PAGE": {
+              "TITLE": "Taula de resultats ({{number}} de {{count}})"
+          }
+      },
+      "STEP": {
+          "CALCULATION": "Càlculs",
+          "CONFIGURATION": "Configuració",
+          "HISTORY": "Història",
+          "TEMPLATE": "Plantilla"
+      },
+      "TEMPLATE": {
+          "BUTTON": {
+              "NEXT": "Pròxim",
+              "PREV": "esquena"
+          },
+          "ERROR": {
+              "FETCH-TEMPLATES": "S'ha produït un error en obtenir plantilles de regles Nelson"
+          },
+          "INPUT": {
+              "DESCRIPTION": {
+                  "LABEL": "Descripció:"
+              },
+              "TEMPLATE": {
+                  "LABEL": "Plantilla",
+                  "NO-DATA": "--- Sense plantilles ---",
+                  "NO-SELECT": "--- No s'utilitza plantilla ---"
+              }
+          },
+          "TITLE": "Seleccioneu la plantilla"
+      }
+  },
+  "OEE": {
+      "CHART": {
+          "PRODUCTION": {
+              "SERIES-0": "Disponibilitat [%]",
+              "SERIES-1": "Rendiment [%]",
+              "SERIES-2": "Qualitat [%]",
+              "SERIES-3": "OEE [%]",
+              "TITLE": "Anàlisi OEE"
+          }
+      },
+      "ERROR": {
+          "FETCH-OEE": "Error en obtenir les dades OEE"
+      },
+      "EXIT-EXISTS-FILTERS": {
+          "MSG": "Voleu restaurar els filtres originals?",
+          "OPTIONS": {
+              "FIRST": "Restaura els filtres originals abans de canviar la pàgina",
+              "SECOND": "Conserveu els filtres modificats a la pàgina següent"
+          },
+          "TITLE": "S'han canviat els filtres"
+      },
+      "PERMISSION": {
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Cercar"
+          },
+          "CLEAN-FILTERS": "Elimina filtres",
+          "TITLE": "Opcions de cerca OEE"
+      },
+      "TABLE": {
+          "HEADER": {
+              "AVAILABILITY": "Disponibilitat [%]",
+              "AVG-CT": "Temps de cicle mitjà [s]",
+              "AVG-IDEAL-CT": "Temps de cicle ideal mitjà [s]",
+              "COUNT-NOK": "Recompte NOK",
+              "COUNT-OK": "Recompte OK",
+              "GROUP": "Nom del grup",
+              "OEE": "OEE [%]",
+              "PERFORMANCE": "Rendiment [%]",
+              "PLANNED-DOWNTIME": "Temps d'inactivitat planificat [s]",
+              "PLANNED-PRODUCTION-TIME": "Temps de producció previst (s)",
+              "PRODUCTION-TIME": "Temps de producció [s]",
+              "QUALITY": "Qualitat [%]",
+              "TOTAL-COUNT": "Recompte total",
+              "TOTAL-DOWNTIME": "Temps total d'inactivitat [s]",
+              "TOTAL-TIME": "Temps total [s]"
+          },
+          "NO-DATA": "No hi ha dades OEE a mostrar"
+      }
+  },
+  "OEE-STATION": {
+      "CHART": {
+          "AVAILABILITY": "Disponibilitat",
+          "DATA": "Dades",
+          "IN-CYCLE": "En cicle",
+          "NO-CHART": "El gràfic no existeix per a la línia, seleccioneu l'estació...",
+          "OEE": "OEE",
+          "OVERVIEW": "Visió general",
+          "PERFORMANCE": "Rendiment",
+          "PRODUCTION": "Producció",
+          "QUALITY": "Qualitat",
+          "TITLE": "OEE"
+      },
+      "ERROR": {
+          "FETCH-OEE": "S'ha produït un error en obtenir les dades OEE"
+      },
+      "PERMISSION": {
+          "PAGE": "No tens permís per a aquesta secció!"
+      },
+      "SIDENAV": {
+          "BUTTON": {
+              "NO": "Tanca",
+              "YES": "Cerca"
+          },
+          "CLEAN-FILTERS": "Netegeu els filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "TABLE": {
+          "HEADER": {
+              "AVAILABILITY": "Disponibilitat",
+              "LP": "#",
+              "OEE": "OEE",
+              "PERFORMANCE": "Rendiment",
+              "QUALITY": "Qualitat",
+              "STATION": "Estació"
+          },
+          "NO-DATA": "No hi ha dades d'OEE per mostrar",
+          "SPECIAL": {
+              "LINE": {
+                  "DESC": "Tota la línia",
+                  "NAME": "Línia"
+              }
+          }
+      },
+      "TABLE-DATA": {
+          "SECTION": {
+              "AVAILABILITY": {
+                  "FIELD": {
+                      "PLANNED-PRODUCTION-TIME": {
+                          "TITLE": "Producció planificada",
+                          "VALUE": "{{value}}"
+                      },
+                      "PRODUCTION-TIME": {
+                          "TITLE": "Producció",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              },
+              "PERFORMANCE": {
+                  "FIELD": {
+                      "CT": {
+                          "TITLE": "CT calc",
+                          "VALUE": "{{value}}"
+                      },
+                      "CT-THEORY": {
+                          "TITLE": "teoria TC",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              },
+              "QUALITY": {
+                  "FIELD": {
+                      "OK": {
+                          "TITLE": "D'acord",
+                          "VALUE": "{{value}}"
+                      },
+                      "TOTAL": {
+                          "TITLE": "Total",
+                          "VALUE": "{{value}}"
+                      }
+                  }
+              }
+          }
+      }
+  },
+  "PARAMETERS": {
+      "BUTTON": {
+          "EXPORT": "Exporta",
+          "IMPORT": "Importar"
+      },
+      "DIALOG": {
+          "PARAMETER-DETAILS": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Desa"
+              },
+              "MAX": "Valor màxim: {{value}}",
+              "MAX-LENGTH": "Longitud màxima: {{value}}",
+              "MAX-STRING": "Longitud màxima: {{value}}",
+              "MIN": "Valor mínim: {{value}}",
+              "MIN-LENGTH": "Durada mínima: {{value}}",
+              "MIN-STRING": "Durada mínima: {{value}}",
+              "NAME": "Valor incorrecte del paràmetre {{value}}",
+              "TYPE": "Tipus de paràmetre: {{value}}"
+          },
+          "SELECT-MODEL": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "SELECT-ALL": "Seleccionar tot",
+                  "UNSELECT-ALL": "Desmarca-ho tot",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "SAVE": "S'ha produït un error al desar els paràmetres"
+              },
+              "QUESTION": "Seleccioni els models on vulgueu canviar els paràmetres",
+              "SUCCESS": {
+                  "SAVE": "Els nous paràmetres s'han desat correctament"
+              },
+              "TITLE": "Seleccioneu models"
+          }
+      },
+      "ERROR": {
+          "BAD-FILE": "Fitxer seleccionat incorrectament",
+          "FETCH-GROUP-PARAMETERS": "S'ha produït un error en obtenir els paràmetres del grup",
+          "FETCH-MODEL": "S'ha produït un error en obtenir els models",
+          "FETCH-MODEL-REV": "S'ha produït un error en obtenir les revisions del model",
+          "FETCH-MODEL-REV-COMPARE": "Error al recuperar les revisions de comparació del model",
+          "FETCH-PARAMETERS": "S'ha produït un error en obtenir els paràmetres",
+          "FETCH-PARAMETERS-COMPARE": "S'ha produït un error en obtenir paràmetres per comparar",
+          "FETCH-STATIONS": "Error en obtenir les estacions"
+      },
+      "HEADER": {
+          "DATE-TIME": "Data i Hora",
+          "MODEL-DESC": "Descripció del model",
+          "MODEL-ID": "ID del model",
+          "MODEL-NAME": "Nom del model",
+          "MODEL-NUMBER": "Número de model",
+          "REVISION-NUMBER": "Número de revisió",
+          "USER-NAME": "Usuari"
+      },
+      "IMPORT": {
+          "CORRECT-COUNT": "Recompte de paràmetres importats correctes: {{correctCount}} <br/>",
+          "FAIL-COUNT": "Recompte de paràmetres importats amb error: {{failCount}} <br/>",
+          "FAIL-ITEMS": "Paràmetres de fallada: <br/> {{failItems}}",
+          "TITLE": "Detalls de la importació"
+      },
+      "INPUT": {
+          "MODEL": {
+              "NAME": "Model",
+              "NO-DATA": "--- Sense models ---"
+          },
+          "MODEL-REV": {
+              "NAME": "Revisió del model",
+              "NO-DATA": "--- No hi ha revisions del model ---"
+          },
+          "PARAMETER-GROUPS": {
+              "ALL": "Tots",
+              "NAME": "Grups de paràmetres",
+              "NO-DATA": "--- Sense grup de paràmetres ---"
+          },
+          "SEARCH-PARAMETERS": {
+              "NAME": "Cercar el nom del paràmetre"
+          },
+          "STATION": {
+              "NAME": "Estació",
+              "NO-DATA": "--- Sense estacions ---"
+          }
+      },
+      "PARAMETERS-TO-COMPARE": {
+          "TITLE": "Paràmetres a comparar"
+      },
+      "PARAMETERS-TO-EDIT": {
+          "TITLE": "Paràmetres a editar"
+      },
+      "PERMISSION": {
+          "CHANGE-PARAMETERS": "No té permís per canviar paràmetres!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "SEARCH-OPTIONS": {
+          "CLEAN-FILTERS": "Elimina filtres",
+          "TITLE": "Opcions de cerca"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CONFIRM-CHANGE": "D'acord",
+              "NO": "Tancar",
+              "SELECT-FILE": "Seleccioneu el fitxer",
+              "YES": "Desar canvis"
+          },
+          "DEFAULT": "Valor per defecte: {{value}}",
+          "DIALOG-TITLE": "Edita el paràmetre: {{value}}",
+          "HEADER": {
+              "GROUP-NAME": "Grup",
+              "NAME": "Nom",
+              "PLC-ORDER": "Comanda PLC",
+              "UNIT": "Unitat",
+              "VALUE": "Valor",
+              "VALUE-TYPE-NAME": "Tipus de valor"
+          },
+          "NO-DATA": "No hi ha paràmetres a mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripció: {{value}}",
+              "VALUE": "Valor: {{value}}"
+          }
+      },
+      "TITLE": {
+          "COMPARE": "Paràmetres a comparar",
+          "EDIT": "Paràmetres a editar [{{s1}} (Rev. {{s2}})]"
+      }
+  },
+  "PART": {
+      "BARCODE-HISTORY": {
+          "NO-DATA": "Sense elements històrics",
+          "TITLE": "Historial de cerques",
+          "TOOLTIP": "Feu clic per cercar l'element de l'historial"
+      },
+      "CUSTOM-DATA": {
+          "TABLE": {
+              "FIELD": {
+                  "CODE": "Codi",
+                  "CYCLE-ID": "Identificador de cicle",
+                  "DEF-DESC": "Descripció de la definició",
+                  "DEF-MODE": "Mode de definició",
+                  "MESSAGE": "Missatge",
+                  "PROPOSE-REWORK-NAME": "Proposi el nom de la reelaboració",
+                  "QUANTITY": "Quantitat",
+                  "REWORK-BITS": "Bits de reelaboració",
+                  "REWORK-DESC": "Descripció de la reelaboració",
+                  "REWORK-NAME": "Nom de la reelaboració",
+                  "REWORK-TYPE": "Tipus de reelaboració",
+                  "STATION": "Estació",
+                  "STATION-TYPE": "Tipus d’estació",
+                  "TIME-REWORK-WEB": "Temps de conversió automàtic proposat",
+                  "USER-NAME": "Nom d'usuari"
+              },
+              "HEADER": {
+                  "NAME": "Nom",
+                  "VALUE": "Valor"
+              },
+              "TOOLTIP": {
+                  "PART": "Identificador de la peça: {{partId}}",
+                  "SHOW-HIDE-MORE-DATA": "Feu clic per mostrar/amagar més dades",
+                  "SHOW-PART-DATA": "Feu clic per mostrar les dades de la part"
+              }
+          }
+      },
+      "DIALOG": {
+          "CHANGE-STATUS": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Canvia l'estat"
+              },
+              "ERROR": {
+                  "CHANGE-STATUS": "Error en canviar l'estat de la peça",
+                  "FETCH-DEF-MODES": "S'ha produït un error en obtenir les definicions dels modes",
+                  "FETCH-PROCESS-TYPES": "S'ha produït un error en obtenir els tipus de procés",
+                  "FETCH-PROCESSES": "S'ha produït un error en obtenir els processos",
+                  "FETCH-STATION-TYPES": "S'ha produït un error en obtenir els tipus d'estació",
+                  "FETCH-STATIONS": "Error en obtenir les estacions",
+                  "SELECT-DEF-MODE": "Heu de seleccionar el mode de definició!",
+                  "SELECT-DESC": "Heu d'escriure la descripció!",
+                  "SELECT-PROCESS": "Heu de seleccionar el procés!",
+                  "SELECT-PROCESS-TYPE": "Heu de seleccionar el tipus de procés!",
+                  "SELECT-STATION": "Heu de seleccionar l'estació!",
+                  "SELECT-STATION-TYPE": "Heu de seleccionar el tipus d'estació!"
+              },
+              "INPUT": {
+                  "DEF-MODE": {
+                      "NAME": "Seleccioneu el mode de definició",
+                      "NO-DATA": "--- Sense modes de definició ---"
+                  },
+                  "DESC": {
+                      "NAME": "Descripció del canvi d'estat"
+                  },
+                  "PROCESS": {
+                      "NAME": "Seleccioneu el procés",
+                      "NO-DATA": "--- Sense processos ---"
+                  },
+                  "PROCESS-TYPE": {
+                      "NAME": "Seleccioneu el tipus de procés",
+                      "NO-DATA": "--- Sense tipus de procés ---"
+                  },
+                  "PROCESSES": {
+                      "NAME": "Seleccioneu els processos que es passaran per alt",
+                      "NO-DATA": "--- Sense processos ---"
+                  },
+                  "STATION": {
+                      "NAME": "Seleccioni l'estació",
+                      "NO-DATA": "--- Sense estacions ---"
+                  },
+                  "STATION-TYPE": {
+                      "NAME": "Seleccioneu el tipus d'estació",
+                      "NO-DATA": "--- Sense tipus d'estació ---"
+                  }
+              },
+              "SUCCESS": {
+                  "CHANGE-STATUS": "Estat de la peça canviat correctament"
+              },
+              "TITLE": "Canviar l'estat de la peça"
+          },
+          "REWORK": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Afegeix una reelaboració"
+              },
+              "ERROR": {
+                  "ADD-REWORK": "S'ha produït un error en afegir la reelaboració",
+                  "BAD-FILE": "Arxiu buit o amb format incorrecte!",
+                  "DOWNLOAD-FILE": "Error en baixar el fitxer",
+                  "SELECT-REWORK": "Heu de seleccionar una reelaboració!"
+              },
+              "INPUT": {
+                  "BARCODE": {
+                      "NAME": "Codi de barres"
+                  },
+                  "REWORK": {
+                      "ERROR": "Trieu una reelaboració",
+                      "NAME": "Seleccioni la reelaboració",
+                      "NO-DATA": "--- Sense reelaboracions ---"
+                  },
+                  "REWORK-DESC": {
+                      "NAME": "Descripció de la reelaboració: {{value}}"
+                  }
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-BARCODE": "Heu de posar un codi de barres!",
+          "FETCH-BARCODE-LIST": "Error en obtenir els codis de barres de les peces",
+          "FETCH-PART-HISTORY": "Error en obtenir les dades de l'historial de peces",
+          "FETCH-PROCESS-DATA": "S'ha produït un error en obtenir les dades del procés",
+          "FETCH-REWORK-LIST": "S'ha produït un error en obtenir la llista de reelaboració",
+          "FETCH-STATION-LIST": "S'ha produït un error en obtenir la llista d'estacions",
+          "NO-REWORKS": "Llista de reelaboració buida"
+      },
+      "FILTER-OPTION": {
+          "INPUT": {
+              "GLOBAL-RESULT": {
+                  "ALL": "Tots els resultats globals",
+                  "NAME": "Resultat global"
+              },
+              "PROCESS-TYPE": {
+                  "ALL": "Tots els tipus de processos",
+                  "NAME": "Tipus de procés"
+              },
+              "REQUEST-TYPE": {
+                  "ALL": "Tots els tipus de sol·licituds",
+                  "NAME": "Tipus de sol·licitud"
+              },
+              "STATION": {
+                  "ALL": "Totes les estacions",
+                  "NAME": "Estació"
+              }
+          },
+          "TITLE": "Opcions de filtre"
+      },
+      "MULTI-BARCODE": {
+          "TABLE": {
+              "HEADER": {
+                  "BARCODE": "Codi de barres",
+                  "BARCODE-DESC": "Descripció"
+              }
+          },
+          "TITLE": "Codis de barres múltiples"
+      },
+      "PART-DATA": {
+          "BUTTON": {
+              "ACTION": "Acció",
+              "REWORK": "Reelaboració",
+              "SEARCH": "Cercar"
+          },
+          "INPUT": {
+              "PART-BARCODE": "Codi de barres de la peça"
+          },
+          "TITLE": "Dades de la peça"
+      },
+      "PART-STATUS": {
+          "TABLE": {
+              "HEADER": {
+                  "CURRENT-STATUS": "Estat actual",
+                  "DEF-MODE": "Mode de definició",
+                  "STATION-NAME": "Nom de l'estació"
+              }
+          },
+          "TITLE": "Estat de la peça"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No té permís per canviar l'estat!",
+          "PAGE": "No té permís per accedir a aquesta secció!",
+          "REWORK": "No té permís per la reelaboració!"
+      },
+      "SUCCESS": {
+          "ADD-REWORK": "Reelaboració afegida correctament"
+      },
+      "TABLE": {
+          "HEADER": {
+              "BARCODE": "Codi de barres",
+              "CYCLE-ID": "Identificador de cicle",
+              "GLOBAL-RESULT": "Resultat global",
+              "LP": "#",
+              "OPTIONS": "Opcions",
+              "PROCESS-TYPE": "Tipus de procés",
+              "REQUEST-TYPE": "Tipus de sol·licitud",
+              "STATION": "Estació",
+              "TIME": "Data i Hora"
+          },
+          "NO-DATA": "No hi ha dades a mostrar"
+      },
+      "UNLOAD-DATA": {
+          "TABLE": {
+              "HEADER": {
+                  "PROCESS-BIT-NUMBER": "Número de bit del procés",
+                  "PROCESS-NAME": "Nom del procés",
+                  "PROCESS-PLC-ORDER": "Ordre de procés al PLC",
+                  "PROCESS-STATUS": "Estat del procés"
+              }
+          }
+      }
+  },
+  "PERMISSION": {
+      "ACCESS_ADMIN_GROUP": "Accés a gestió de grups",
+      "ACCESS_ADMIN_GROUP_ADD": "Accés a gestió de grups - afegiu un grup",
+      "ACCESS_ADMIN_GROUP_CHANGE_GROUP_STATUS": "Accés a gestió de grups - canviar estat del grup",
+      "ACCESS_ADMIN_GROUP_DELETE": "Accés a gestió de grups - eliminar grup",
+      "ACCESS_ADMIN_GROUP_EDIT": "Accés a gestió de grups - editar grup",
+      "ACCESS_ADMIN_MENU": "Accés a la gestió de menús",
+      "ACCESS_ADMIN_MENU_CHANGE_MENU_STATUS": "Accés a la gestió de menús - canviar estat del menú",
+      "ACCESS_ADMIN_PERMISSION": "Accés a gestió de permisos",
+      "ACCESS_ADMIN_PERMISSION_CHANGE_PERMISSION_STATUS": "Accés a gestió de permisos - canviar estat del permís",
+      "ACCESS_ADMIN_ROLE": "Accés a gestió de rols",
+      "ACCESS_ADMIN_ROLE_ADD": "Accés a gestió de rols - afegir rol",
+      "ACCESS_ADMIN_ROLE_CHANGE_ROLE_STATUS": "Accés a gestió de rols - modificar estat del rol",
+      "ACCESS_ADMIN_ROLE_DELETE": "Accés a gestió de rols - eliminar rol",
+      "ACCESS_ADMIN_ROLE_EDIT": "Accés a gestió de rols - editar rol",
+      "ACCESS_ADMIN_USER": "Accés a gestió d'usuaris",
+      "ACCESS_ADMIN_USER_ADD": "Accés a gestió d'usuaris - afegir usuari",
+      "ACCESS_ADMIN_USER_CHANGE_USER_STATUS": "Accés a gestió d'usuaris - canviar estat d'usuari",
+      "ACCESS_ADMIN_USER_DELETE": "Accés a gestió d'usuaris - eliminar usuari",
+      "ACCESS_ADMIN_USER_EDIT": "Accés a gestió d'usuaris - editar usuari",
+      "ACCESS_ALERT_HISTORY": "Accés a la pàgina de previsualització d'alertes",
+      "ACCESS_ALERT_HISTORY_CONFIRM_ALL": "Accés a la pàgina de previsualització d'alertes: confirma-ho tot",
+      "ACCESS_ALERT_HISTORY_CONFIRM_ONE": "Accés a la pàgina de previsualització d'alertes: confirmeu-ne una",
+      "ACCESS_ALERT_MANAGEMENT": "Accés a la pàgina de gestió d'alertes",
+      "ACCESS_ALERT_MANAGEMENT_CHANGE": "Accés a la pàgina de gestió d'alertes: canvieu l'estat d'ignorar",
+      "ACCESS_ANDON": "Accés a la pàgina andon",
+      "ACCESS_CHANGEOVER": "Accés a la gestió de canvi de model",
+      "ACCESS_CHANGEOVER_MAKE_CHANGEOVER": "Accés a la gestió de canvi de model - executar canvi de model",
+      "ACCESS_CONFIGURATOR": "Accés a la pàgina del configurador",
+      "ACCESS_CYCLETIME": "Accés a la pàgina temps de cicle",
+      "ACCESS_DASHBOARD": "Accés a la pàgina del tauler",
+      "ACCESS_DASHBOARD_PART": "Accés a la pàgina de procés de la peça",
+      "ACCESS_DASHBOARD_STATION": "Accés a la pàgina de l'estació",
+      "ACCESS_DOWNTIME": "Accés a la pàgina de temps d'inactivitat",
+      "ACCESS_EXCEL_TEMPLATE": "Accés a la gestió de plantilles Excel",
+      "ACCESS_EXCEL_TEMPLATE_CREATE": "Accés a la gestió de plantilles d'Excel - crear plantilla nova",
+      "ACCESS_EXCEL_TEMPLATE_DELETE": "Accés a la gestió de plantilles d'Excel - eliminar plantilla",
+      "ACCESS_EXCEL_TEMPLATE_EDIT": "Accés a la gestió de plantilles d'Excel - editar plantilla",
+      "ACCESS_FAULT": "Accés a la pàgina de falles",
+      "ACCESS_FILTER_BOX_SHARED_ADD": "Accés a filtres compartits - afegir",
+      "ACCESS_FILTER_BOX_SHARED_DELETE": "Accés a filtres compartits - eliminar",
+      "ACCESS_FILTER_BOX_SHARED_UPDATE": "Accés a filtres compartits - editar",
+      "ACCESS_FTQ": "Accés a la pàgina FTQ",
+      "ACCESS_GAGE_RR": "Accés a Gage R&R",
+      "ACCESS_MANAGEMENT_PART": "Accés a la gestió de peces",
+      "ACCESS_MANAGEMENT_PART_CHANGE_PROCESS_TYPE": "Accés a la gestió de peces - canviar el tipus de procés",
+      "ACCESS_MANAGEMENT_PART_MAKE_REWORK": "Accés a la gestió de peces - fer rework",
+      "ACCESS_MES_BOM": "Accés a la pàgina BOM de gestió",
+      "ACCESS_MES_BOM_CREATE_UPDATE": "Accés a la BOM de gestió: crear / actualitzar",
+      "ACCESS_MES_BOM_ENABLE_DISABLE": "Accés a la BOM de gestió: activa / desactiva",
+      "ACCESS_MES_PRODUCTION_PLAN": "Accés a la pàgina del pla de producció de gestió",
+      "ACCESS_MES_PRODUCTION_PLAN_CHANGE_STATUS": "Accés al pla de producció de gestió: canvi d'estat",
+      "ACCESS_MES_PRODUCTION_PLAN_CREATE_UPDATE": "Accés al pla de producció de gestió: crear / actualitzar",
+      "ACCESS_MODEL": "Accés a la gestio de models",
+      "ACCESS_MODEL_CHANGE_STATUS": "Accés a la gestio de models - canviar l'estat del model",
+      "ACCESS_MODEL_CREATE_NEW": "Accés a la gestio de models - crear model nou",
+      "ACCESS_MODEL_EDIT": "Accés a la gestio de models - editar model",
+      "ACCESS_NELSON_RULES_ANALYZE": "Accés a la pàgina d'anàlisi de regles de Nelson",
+      "ACCESS_OEE": "Accés a la pàgina OEE",
+      "ACCESS_OEE_STATION": "Accés a la pàgina OEE per estació",
+      "ACCESS_OPC_DEBUG": "Accés a la pàgina de depuració d’OPC",
+      "ACCESS_PARAMETER": "Accés a la gestió de paràmetres",
+      "ACCESS_PARAMETER_SAVE": "Accés a la gestió de paràmetres - desar nou paràmetre",
+      "ACCESS_REPORT_TEMPLATE": "Accés a la pàgina de plantilla d'informe",
+      "ACCESS_REPORT_TEMPLATE_CREATE": "Accés a les plantilles d'informes de gestió: creeu una plantilla nova",
+      "ACCESS_REPORT_TEMPLATE_DELETE": "Accés a les plantilles d'informe de gestió: suprimir la plantilla",
+      "ACCESS_REPORT_TEMPLATE_EDIT": "Accés a les plantilles d'informe de gestió: edició de la plantilla",
+      "ACCESS_REWORK_MANAGEMENT": "Accés a la gestió de rework",
+      "ACCESS_REWORK_MANAGEMENT_CHANGE_FILE": "Accés a la gestió de rework - canviar fitxer",
+      "ACCESS_SETTING_APP": "Accés a la gestió d'opcions de l'aplicació",
+      "ACCESS_SETTING_APP_SAVE": "Accés a la gestió d'opcions de l'aplicació - guardar canvis",
+      "ACCESS_STATION": "Accés a la gestió d'estacions",
+      "ACCESS_STATION_CHANGE_STATUS": "Accés a la gestió d'estacions - canviar l'estat"
+  },
+  "REWORK-MANAGEMENT": {
+      "ERROR": {
+          "BAD-FILE-DATA": "Dades del fitxer incorrectes!",
+          "CHANGE-REWORK": "S'ha produït un error en modificar el fitxer de reelaboració",
+          "FETCH-REWORKS-FILE": "S'ha produït un error en obtenir fitxers de reelaboració"
+      },
+      "FILTER-OPTIONS": {
+          "INPUT": {
+              "SETTING-TYPE": {
+                  "ALL": "Tots",
+                  "NAME": "Tipus d’estació",
+                  "NO-DATA": "--- Sense tipus d'estació ---"
+              }
+          },
+          "TITLE": "Opcions de filtratge"
+      },
+      "PERMISSION": {
+          "CHANGE-FILE": "No té permís per canviar de fitxer!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "CHANGE-FILE": "Canviar fitxer"
+          },
+          "HEADER": {
+              "FILE-NAME": "Nom de l'arxiu",
+              "OPTIONS": "Opcions",
+              "REWORK-DESC": "Descripció de la reelaboració",
+              "REWORK-NAME": "Nom de la reelaboració",
+              "STATION-TYPE": "Tipus d’estació"
+          },
+          "NO-DATA": "No hi ha cap reelaboració a mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripció: {{value}}",
+              "FILE": "Fitxer: {{value}}"
+          }
+      }
+  },
+  "SETTING-EXCEL-TEMPLATES": {
+      "DIALOG": {
+          "DELETE": {
+              "ERROR": "S'ha produït un error en suprimir la plantilla Excel",
+              "MSG": "Esteu segur que voleu suprimir la plantilla: {{templateName}}?",
+              "SUCCESS": "La plantilla Excel s'ha suprimit correctament"
+          },
+          "EDIT": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "MODIFY-EXCEL-TEMPLATE": "Error en modificar la plantilla Excel"
+              },
+              "SUCCESS": {
+                  "MODIFY-EXCEL-TEMPLATE": "Plantilla Excel modificada amb èxit"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "TEMPLATE-DESC": {
+                          "NAME": "Descripció de la plantilla Excel"
+                      },
+                      "TEMPLATE-NAME": {
+                          "NAME": "Nom de la plantilla Excel"
+                      },
+                      "TEMPLATE-SELECT-RESULTS": {
+                          "NAME": "Seleccioneu les definicions de resultats que vulgueu a la plantilla"
+                      },
+                      "TEMPLATE-SHOW-LIMITS": {
+                          "NAME": "Mostrar límits"
+                      },
+                      "TEMPLATE-SHOW-LOGIC-RESULT": {
+                          "NAME": "Mostra el resultat lògic"
+                      },
+                      "TEMPLATE-SHOW-UNIT": {
+                          "NAME": "Mostra unitat"
+                      },
+                      "TEMPLATE-SHOW-VALUE": {
+                          "NAME": "Mostrar valor"
+                      },
+                      "TEMPLATE-STATUS": {
+                          "NAME": "Estat de la plantilla Excel"
+                      }
+                  }
+              },
+              "TITLE": {
+                  "ADD": "Afegir una plantilla Excel",
+                  "EDIT": "Editar la plantilla Excel"
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-TEMPLATE-ID": "Identificador de plantilla incorrecte!",
+          "FETCH-EXCEL-TEMPLATES": "S'ha produït un error en obtenir les plantilles Excel",
+          "FETCH-RESULT-DEFS": "Error en obtenir les definicions del resultat"
+      },
+      "PERMISSION": {
+          "ADD-EXCEL-TEMPLATE": "No té permís per crear plantilles Excel!",
+          "DELETE-EXCEL-TEMPLATE": "No té permís per esborrar plantilles Excel!",
+          "EDIT-EXCEL-TEMPLATE": "No té permís per editar plantilles Excel!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Afegir una nova plantilla Excel",
+              "DELETE": "Suprimir",
+              "EDIT": "Editar"
+          },
+          "HEADER": {
+              "DESC": "Descripció",
+              "NAME": "Nom",
+              "OPTIONS": "Opcions",
+              "SHOW-LIMITS": "Mostrar límits",
+              "SHOW-LOGIC-RESULT": "Mostra el resultat lògic",
+              "SHOW-UNIT": "Mostra unitat",
+              "SHOW-VALUE": "Mostrar valor",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "No hi ha plantilles Excel a mostrar"
+      }
+  },
+  "SETTING-REPORT-TEMPLATES": {
+      "DIALOG": {
+          "DELETE": {
+              "ERROR": "S'ha produït un error en suprimir la plantilla d'informe",
+              "MSG": "Esteu segur que voleu suprimir la plantilla: {{templateName}}?",
+              "SUCCESS": "La plantilla d'informe s'ha eliminat correctament"
+          },
+          "EDIT": {
+              "BUTTON": {
+                  "NO": "Cancel · lar",
+                  "YES": "Desa"
+              },
+              "ERROR": {
+                  "GLOBAL-SECTION-IN-SUPPORT": "No es pot posar la secció global al quadre de suport",
+                  "MODIFY-REPORT-TEMPLATE": "S'ha produït un error en modificar la plantilla d'informe"
+              },
+              "SUCCESS": {
+                  "MODIFY-REPORT-TEMPLATE": "La plantilla d'informe s'ha modificat correctament"
+              },
+              "TABLE": {
+                  "INPUT": {
+                      "PDF-FILE": {
+                          "NAME": "Fitxer PDF"
+                      },
+                      "TEMPLATE-DESC": {
+                          "NAME": "Descripció de la plantilla d'informe"
+                      },
+                      "TEMPLATE-NAME": {
+                          "NAME": "Nom de la plantilla d'informe"
+                      },
+                      "TEMPLATE-SELECT-RESULTS": {
+                          "NAME": "Seleccioneu les definicions de resultats que voleu a la plantilla"
+                      },
+                      "TEMPLATE-STATUS": {
+                          "NAME": "Estat de la plantilla d'informe"
+                      }
+                  },
+                  "SECTION": {
+                      "SECTION": {
+                          "GLOBAL": "[Global]",
+                          "SECTION-TYPE": "Tipus de secció",
+                          "TITLE": "Secció"
+                      },
+                      "SUPPORT": {
+                          "ITEM": {
+                              "TWO-COLUMN-LAYOUT": "Distribució de dues columnes"
+                          },
+                          "TITLE": "Suport"
+                      },
+                      "TRASH": {
+                          "DELETE-ALL": "Vols suprimir tots els elements?",
+                          "TITLE": "Paperera"
+                      },
+                      "TYPE": {
+                          "TITLE": "Tipus"
+                      }
+                  }
+              },
+              "TOOLTIP": {
+                  "ITEM-INFO": {
+                      "PREVIEW-IMG": "Imatge de vista prèvia"
+                  },
+                  "REPEATABLE": "La secció és repetible",
+                  "SHOW-SECTIONS": "Mostra les seccions d'aquest tipus"
+              }
+          }
+      },
+      "ERROR": {
+          "BAD-TEMPLATE-ID": "ID de plantilla incorrecte!",
+          "FETCH-REPORT-TEMPLATES": "S'ha produït un error en recuperar les plantilles d'informe",
+          "FETCH-RESULT-DEFS": "S'ha produït un error en obtenir les definicions dels resultats"
+      },
+      "PERMISSION": {
+          "ADD-REPORT-TEMPLATE": "No teniu permís per crear plantilles d'informes!",
+          "DELETE-REPORT-TEMPLATE": "No teniu permís per suprimir plantilles d'informes!",
+          "EDIT-REPORT-TEMPLATE": "No teniu permís per editar plantilles d'informes!",
+          "PAGE": "No tens permís per a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "ADD": "Afegeix una nova plantilla d'informe",
+              "DELETE": "Suprimeix",
+              "EDIT": "Edita"
+          },
+          "HEADER": {
+              "DESC": "Descripció",
+              "NAME": "Nom",
+              "NUMBER-OF-CHILDS": "Nombre de fills",
+              "OPTIONS": "Opcions",
+              "STATUS": "Estat"
+          },
+          "NO-DATA": "No hi ha plantilles d'informes per mostrar"
+      }
+  },
+  "SETTINGS": {
+      "DIALOG": {
+          "SAVE-DIALOG": {
+              "BUTTON": {
+                  "NO": "Cancel·lar",
+                  "YES": "Desar"
+              },
+              "ERROR": {
+                  "SAVE": "Error en desar la configuració"
+              },
+              "NEW-DATA": "Nova llista de configuracions:",
+              "QUESTION": "Vol canviar la configuració?",
+              "SUCCESS": {
+                  "SAVE": "La nova configuració s'ha desat correctament"
+              },
+              "TITLE": "Desar configuració nova"
+          }
+      },
+      "ERROR": {
+          "FETCH-SETTINGS": "S'ha produït un error en obtenir la configuració"
+      },
+      "FILTER-OPTIONS": {
+          "BUTTON": {
+              "NO": "Tancar",
+              "YES": "Desar canvis"
+          },
+          "INPUT": {
+              "SEARCH-SETTINGS": {
+                  "NAME": "Cercar el nom de la configuració"
+              },
+              "SETTING-GROUPS": {
+                  "ALL": "Tots",
+                  "NAME": "Grups de configuració",
+                  "NO-DATA": "--- Sense grups de configuració ---"
+              }
+          },
+          "TITLE": "Opcions de filtratge"
+      },
+      "PERMISSION": {
+          "CHANGE-SETTINGS": "No té permís per canviar la configuració!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "HEADER": {
+              "GROUP-NAME": "Grup",
+              "NAME": "Nom",
+              "UNIT": "Unitat",
+              "VALUE": "Valor"
+          },
+          "NO-DATA": "No hi ha cap configuració a mostrar",
+          "TOOLTIP": {
+              "DESCRIPTION": "Descripció: {{value}}",
+              "VALUE": "Valor: {{value}}"
+          }
+      },
+      "TITLE": {
+          "COMPARE": "Configuració actual",
+          "EDIT": "Configuració nova"
+      }
+  },
+  "STATION-INSTRUCTION": {
+      "ERROR": {
+          "FILE": "Arxiu buit o format de fitxer incorrecte!",
+          "STATION": "El nom de l'estació no és vàlid!"
+      },
+      "MODEL": "Model: [{{modelId}}] {{modelName}} (Rev. {{modelRev}})",
+      "STATION": "Estació: {{value}}"
+  },
+  "STATION-MANAGEMENT": {
+      "ERROR": {
+          "CHANGE-STATION-STATUS": "S'ha produït un error en canviar l'estat de l'estació",
+          "FETCH-STATIONS": "Error en obtenir les estacions"
+      },
+      "INPUT": {
+          "SEARCH-STATION": "Cercar el nom de l'estació"
+      },
+      "PERMISSION": {
+          "CHANGE-STATUS": "No té permís per canviar l'estat!",
+          "PAGE": "No té permís per accedir a aquesta secció!"
+      },
+      "TABLE": {
+          "BUTTON": {
+              "STATION-INSTRUCTON": "Mostra les instruccions de l'estació"
+          },
+          "HEADER": {
+              "STATION-DESC": "Descripció de l'estació",
+              "STATION-FUNCTION": "Funció de l'estació",
+              "STATION-ID": "Identificador de l'estació",
+              "STATION-INSTRUCTON": "Pàgina d'instruccions",
+              "STATION-NAME": "Nom de l'estació",
+              "STATION-STATUS": "Estat de l'estació",
+              "STATION-TYPE": "Tipus d’estació"
+          },
+          "NO-DATA": "No hi ha cap estació per mostrar"
+      }
+  },
+  "UPPER-BEAM": {
+      "ADVANCED-FILTERS": "Filtres avançats: actius",
+      "AUTO-REFRESH": {
+          "TITLE": {
+              "START": "Feu clic per iniciar l'actualització automàtica de dades",
+              "STOP": "Feu clic per aturar l'actualització automàtica de dades"
+          }
+      },
+      "BARCODE": "Codi de barres: {{value}}",
+      "DATE-FROM": "Des de la data: {{value}}",
+      "DATE-TIME": "Dia i Hora: {{value}}",
+      "DATE-TO": "Fins data: {{value}}",
+      "DEVICE": "Dispositiu: {{value}}",
+      "DEVICES": "Dispositius: {{value}}",
+      "GLOBAL-RESULT": "Resultat global: {{value}}",
+      "GLOBAL-RESULTS": "Resultats globals: {{value}}",
+      "GROUP-DATE-TYPE": "Tipus de data del grup: {{value}}",
+      "GROUP-TYPE": "Tipus de grup: {{value}}",
+      "LINE-DATA": {
+          "TITLE": "Feu clic per mostrar les dades de la línia"
+      },
+      "MODEL": "Model: [{{modelId}}] {{modelName}}",
+      "MODELS": "Models: {{value}}",
+      "PARAMETER": "Paràmetre: {{value}}",
+      "PROD-PLAN-STATUS": "Estat del pla de producció: {{value}}",
+      "PROD-PLAN-STATUSES": "Estat del pla de producció: {{value}}",
+      "RELOAD-DATA": {
+          "TITLE": "Feu clic per actualitzar les dades de la pàgina"
+      },
+      "SEARCH": {
+          "TITLE": "Feu clic per obrir el menú de filtres"
+      },
+      "SHIFT": "Torn: {{value}}",
+      "SHIFTS": "Torns: {{value}}",
+      "STATION": "Estació: {{value}}",
+      "STATIONS": "Estacions: {{value}}"
+  },
+  "USER-CHANGE-PASSWORD": {
+      "BUTTON": {
+          "NO": "Tancar",
+          "YES": "Canvi"
+      },
+      "ERROR": {
+          "CHANGE-PASSWORD": "Error en canviar la contrasenya",
+          "EQUAL-PASSWORDS": "La contrasenya de confirmació ha de ser igual que la original!"
+      },
+      "INPUTS": {
+          "NEW-PASSWORD": {
+              "NAME": "Nova contrasenya"
+          },
+          "NEW-PASSWORD-CONFIRM": {
+              "NAME": "Confirmar nova contrasenya"
+          },
+          "OLD-PASSWORD": {
+              "NAME": "Contrasenya antiga"
+          }
+      },
+      "TITLE": "Canviar contrasenya d'usuari"
+  },
+  "USER-FORGOT-PASSWORD": {
+      "BUTTON": {
+          "HAVE-TOKEN": "Tens token? Clica aquí!",
+          "NO": "Cancel·lar",
+          "YES": "Envia el token"
+      },
+      "ERROR": {
+          "FORGOT-PASSWORD": "Acció d'error: ha oblidat la contrasenya"
+      },
+      "INPUT": {
+          "LOGIN": {
+              "NAME": "Nom d'usuari"
+          }
+      },
+      "TITLE": "Contrasenya oblidada"
+  },
+  "USER-LOGIN": {
+      "BUTTON": {
+          "FORGOT-PASSWORD": "Ha oblidat la contrasenya?",
+          "SIGN-IN": "Inicïi sessió"
+      },
+      "ERROR": {
+          "CONNECTION": "Error de connexió!",
+          "EMPTY-USER-OR-PASSWORD": "Introdueixi el nom d'usuari i la contrasenya",
+          "INVALID-USER-OR-PASSWORD": "Nom d'usuari o contrasenya incorrectes!"
+      },
+      "INPUT": {
+          "PASSWORD": {
+              "NAME": "Contrasenya"
+          },
+          "USERNAME": {
+              "NAME": "Nom d'usuari"
+          }
+      },
+      "LOGIN-MESSAGE": "Iniciant sessió...",
+      "SUCCESS": {
+          "LOGIN": "S'ha registrat correctament"
+      }
+  },
+  "USER-MENU": {
+      "CHANGE-LANGUAGE": "Canviar d'idioma",
+      "CHANGE-PASSWORD": "Canvia la contrasenya",
+      "LOGOUT": "Tancar sessió",
+      "REFRESH-BACKEND-CACHE": "Actualitza les dades del backend",
+      "REFRESH-CACHE": "Actualitzar les dades de l'aplicació",
+      "WELCOME-USER": "Benvingut, {{value}}"
+  },
+  "USER-RESET-PASSWORD": {
+      "BUTTON": {
+          "NO": "Cancel·lar",
+          "YES": "Canviar la contrasenya"
+      },
+      "ERROR": {
+          "EQUAL-PASSWORDS": "La contrasenya de confirmació ha de ser igual que la original!",
+          "RESET-PASSWORD": "Acció d'error: restabliment de la contrasenya"
+      },
+      "INPUT": {
+          "NEW-PASSWORD": {
+              "NAME": "Nova contrasenya"
+          },
+          "NEW-PASSWORD-CONFIRM": {
+              "NAME": "Confirmar nova contrasenya"
+          },
+          "TOKEN": {
+              "NAME": "Token"
+          },
+          "USERNAME": {
+              "NAME": "Nom d'usuari"
+          }
+      },
+      "SUCCESS": {
+          "CHANGE-PASSWORD": "La contrasenya s'ha canviat correctament!"
+      },
+      "TITLE": "Restablir la contrasenya"
+  },
+  "USER-TOKEN": {
+      "EXPIRED": "El token d'autorització ha caducat. Torni a iniciar la sessió..."
+  }
+}
